@@ -530,9 +530,30 @@ html[data-uf=abar] :is(section,footer) :not(.nofx):not(.nofx *):not(svg):not(svg
 @supports (corner-shape:squircle){.ply{corner-shape:squircle;border-radius:50px}.pap{corner-shape:squircle;border-radius:24px}}
 .pg.r .cs::before{background:linear-gradient(270deg,rgba(0,0,10,var(--sh,0)),rgba(0,0,10,calc(var(--sh,0)*.15)) 70%,transparent)}
 .pg.r .bk::before{background:linear-gradient(90deg,rgba(0,0,10,var(--sh,0)),transparent 70%)}
+
+.gate-o{position:fixed;inset:0;z-index:999;display:grid;place-items:center;padding:24px;color:#fff;background:radial-gradient(90% 70% at 50% 30%,rgba(29,50,166,.85),rgba(5,11,43,.97));backdrop-filter:blur(26px) saturate(1.6);-webkit-backdrop-filter:blur(26px) saturate(1.6);transition:opacity .7s ease,visibility .7s,transform .9s cubic-bezier(.2,.8,.2,1)}
+html:not(.gate) .gate-o{opacity:0;visibility:hidden;transform:scale(1.06);pointer-events:none}
+.gate-c{text-align:center;max-width:420px;display:flex;flex-direction:column;align-items:center;gap:14px;animation:gin 1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes gin{from{opacity:0;transform:translateY(24px) scale(.96)}}
+.gate-l{width:84px;height:84px;border-radius:30px;display:grid;place-items:center;background:linear-gradient(145deg,rgba(255,255,255,.25),rgba(255,255,255,.06));border:1px solid rgba(255,255,255,.35);box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 20px 50px rgba(5,11,43,.6),0 0 60px rgba(255,111,31,.3);animation:gfl 3.6s ease-in-out infinite}
+@keyframes gfl{50%{transform:translateY(-8px)}}
+.gate-l svg{width:52%;height:52%}
+.gate-c h2{margin:6px 0 0;font-size:clamp(24px,6vw,32px);font-weight:900}
+.gate-c p{margin:0;opacity:.75;font-size:14px}
+.gate-b{margin-top:10px;display:inline-flex;align-items:center;gap:10px;padding:14px 28px;border-radius:24px;border:1px solid rgba(255,255,255,.4);color:#0B1646;font:inherit;font-size:16px;font-weight:800;cursor:pointer;background:linear-gradient(135deg,#FFA25E,#FF6F1F);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 14px 40px rgba(255,111,31,.5);transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
+.gate-b:hover{transform:scale(1.06)}.gate-b:active{transform:scale(.95)}
+.gate-b svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.gate-s{background:none;border:0;color:#fff;opacity:.6;font:inherit;font-size:13px;cursor:pointer;text-decoration:underline;text-underline-offset:4px;padding:6px}
+.gate-s:hover{opacity:1}
+@supports (corner-shape:squircle){.gate-l{corner-shape:squircle;border-radius:46px}.gate-b{corner-shape:squircle;border-radius:36px}}
+html.gate{overflow:hidden}
+html.gate .hero2 *,html.gate .hero2 *::before,html.gate .hero2 *::after{animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce){.gate-c,.gate-l{animation:none}}
 </style>
 </head>
 <body>
+<script>document.documentElement.classList.add('gate')</script>
+<div class="gate-o nofx" id="gate" role="dialog" aria-label="ورود به هویت بصری نوما"><div class="gate-c"><span class="gate-l"><svg><use href="#nlogo"/></svg></span><h2>هویت بصری جدید نوما</h2><p>با موسیقی وارد شوید؛ تجربه‌ٔ کامل با صداست.</p><button type="button" class="gate-b" id="gateGo"><span>ورود با موسیقی</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg></button><button type="button" class="gate-s" id="gateSkip">ورود بدون موسیقی</button></div></div>
 <svg width="0" height="0" style="position:absolute"><defs>
 <symbol id="nlogo" viewBox="0 0 428 493"><g fill="currentColor"><path d="M76.7 389.7L90.0 375.7L97.3 369.7L104.7 365.0L113.0 360.7L123.3 356.7L140.7 352.7L156.7 352.0L177.0 355.0L196.0 361.0L229.0 374.7L239.7 377.7L251.0 379.3L262.3 379.3L275.3 376.7L282.3 373.3L287.7 369.7L295.0 361.7L279.0 364.0L259.3 363.0L243.7 359.0L233.0 355.0L203.0 340.0L184.3 333.0L163.0 329.0L150.0 329.0L141.3 330.0L129.0 333.0L117.0 338.0L104.3 346.0L97.3 352.0L92.0 357.7L84.0 368.7L79.0 379.7Z"/><path d="M348.0 0.0L347.0 0.0L268.0 83.7L268.3 84.3L310.0 84.3L311.0 85.0L310.7 269.3L131.3 90.0L127.7 89.3L77.0 89.7L77.0 356.0L90.0 341.7L105.0 329.7L123.3 320.7L129.7 318.7L142.0 316.7L143.7 315.7L143.7 197.3L144.3 197.0L330.7 383.7L382.0 384.0L382.7 383.3L382.7 85.7L384.0 84.3L427.7 84.3L427.7 83.3Z"/><path d="M98.7 428.0L98.3 464.0L99.0 464.7L103.7 464.7L104.7 463.7L104.7 440.3L105.3 439.7L124.0 463.7L125.3 464.7L129.7 464.3L130.0 428.3L129.3 427.7L124.0 428.0L124.0 452.0L123.3 452.7L104.7 428.0Z"/><path d="M99.3 390.0L100.7 390.3L119.7 384.7L133.0 382.7L154.0 382.3L175.7 384.7L213.7 392.7L223.0 393.7L237.3 393.7L245.0 392.3L234.0 390.0L219.7 385.7L197.0 376.0L182.7 371.0L175.0 369.0L159.7 367.0L152.3 367.0L138.3 369.0L126.0 373.0L110.7 381.0Z"/><path d="M190.0 427.0L183.0 428.7L179.0 431.0L176.0 434.0L173.0 440.0L172.3 449.0L174.3 455.7L178.3 460.7L183.0 463.7L192.3 465.0L198.7 463.7L205.7 458.3L208.7 453.0L209.7 449.0L209.7 443.0L207.7 437.0L202.3 430.7L196.0 427.7Z M189.0 433.0L193.0 433.0L198.0 435.0L200.7 437.7L202.7 443.3L202.7 447.7L201.0 453.7L197.3 457.3L194.0 459.0L188.0 459.0L184.3 457.3L180.7 453.3L179.3 449.0L179.3 443.0L180.7 439.0L184.7 434.7Z"/><path d="M251.7 428.3L251.7 464.0L252.3 464.7L257.0 464.7L257.7 464.0L257.7 440.0L258.3 439.3L269.0 458.3L270.7 460.0L273.3 460.0L274.7 459.0L284.0 441.3L286.0 439.3L286.3 464.0L287.0 464.7L292.0 464.3L292.3 428.7L291.7 427.7L285.0 428.0L272.3 451.0L269.7 448.0L259.7 428.7L258.3 427.7L252.3 427.7Z"/><path d="M347.0 428.0L332.3 464.0L333.0 464.7L339.0 464.3L343.0 455.7L358.0 455.7L362.0 464.3L368.0 464.3L368.3 463.0L354.3 428.0Z M350.3 436.0L352.0 437.7L356.0 448.3L356.0 450.0L355.0 450.7L346.0 450.7L345.0 449.7Z"/></g></symbol>
 <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></symbol>
@@ -948,9 +969,14 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'){fc.classLis
 function vfade(to,cb){clearInterval(fdi);fdi=setInterval(function(){var d=to-au.volume;if(Math.abs(d)<.04){au.volume=Math.max(0,Math.min(1,to));clearInterval(fdi);cb&&cb()}else au.volume=Math.max(0,Math.min(1,au.volume+(d>0?.04:-.04)))},45)}
 window.__nm={pause:function(){if(au.paused||upz)return;wasP=true;vfade(0,function(){au.pause();au.volume=mvol.value/100;mui()})},
  resume:function(){if(!wasP||upz)return;wasP=false;clearInterval(fdi);var t=mvol.value/100;au.volume=0;var r=au.play();if(r&&r.then)r.then(function(){mui();vfade(t)}).catch(mui)}};
-(function(){var evs=['pointerdown','keydown','touchend','click'];
- function arm(){var f=function(e){if(e.target&&e.target.closest&&e.target.closest('#mc2'))return;evs.forEach(function(n){removeEventListener(n,f,true)});if(!upz&&au.paused&&!wasP)au.play().then(mui).catch(mui)};evs.forEach(function(n){addEventListener(n,f,true)})}
- var r=au.play();if(r&&r.then)r.then(mui).catch(arm);else arm()})();
+window.__nm.start=function(){upz=false;wasP=false;au.volume=mvol.value/100;return au.play().then(mui).catch(mui)};
+window.__nm.skip=function(){upz=true};
+(function(){var gate=document.getElementById('gate'),root2=document.documentElement;
+ function open(){root2.classList.remove('gate');setTimeout(function(){if(gate)gate.setAttribute('aria-hidden','true')},800)}
+ document.getElementById('gateGo').onclick=function(){window.__nm.start();open()};
+ document.getElementById('gateSkip').onclick=function(){window.__nm.skip();open()};
+ var r=au.play();if(r&&r.then)r.then(function(){mui();open()}).catch(function(){var b=document.getElementById('gateGo');try{b.focus({preventScroll:true})}catch(e){}});else{}
+})();
 /* restore */
 var k0=FN[st.f]?st.f:'meem';setCn(st.cn==null?50:st.cn,true);applyF(k0,true);if(st.w)applyW(st.w);if(st.c){applyC(st.c);$('#cpick').value=st.c}
 if(k0!=='meem'){root.setAttribute('data-uf',k0);root.style.setProperty('--uf',FN[k0].s)}
