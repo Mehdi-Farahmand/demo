@@ -467,6 +467,31 @@ html[data-uf=abar] :is(section,footer) :not(.nofx):not(.nofx *):not(svg):not(svg
 .kbtn:hover{transform:scale(1.05)}.kbtn:active{transform:scale(.95)}.kbtn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .kbtn[aria-pressed=false]{opacity:.6}
 @supports (corner-shape:squircle){.kbtn{corner-shape:squircle;border-radius:28px}}
+
+.cdw{display:flex;justify-content:center;margin-top:34px;perspective:900px}
+.cdx{--mx:50%;--my:50%;position:relative;display:inline-flex;align-items:center;gap:16px;padding:14px 16px 14px 22px;border-radius:30px;color:#fff;text-decoration:none;overflow:hidden;isolation:isolate;background:linear-gradient(145deg,rgba(255,255,255,.2),rgba(255,255,255,.05)),rgba(11,22,70,.55);backdrop-filter:blur(22px) saturate(1.8);-webkit-backdrop-filter:blur(22px) saturate(1.8);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 24px 60px rgba(5,11,43,.55),0 0 50px rgba(255,111,31,.25);transform:rotateX(var(--rx,0)) rotateY(var(--ry,0));transition:transform .5s cubic-bezier(.34,1.56,.64,1),box-shadow .4s}
+.cdx:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 30px 80px rgba(5,11,43,.6),0 0 80px rgba(255,111,31,.55)}
+.cd-ring{position:absolute;inset:0;border-radius:inherit;padding:1.5px;background:conic-gradient(from var(--a,0deg),#FF6F1F,#ffd27a,#7d8bff,#fff,#FF6F1F);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);animation:cdspin 5s linear infinite;z-index:-1;corner-shape:inherit}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes cdspin{to{--a:360deg}}
+.cd-glow{position:absolute;inset:0;z-index:-2;background:radial-gradient(180px circle at var(--mx) var(--my),rgba(255,111,31,.45),transparent 65%);opacity:.7;transition:opacity .3s}
+.cd-sh{position:absolute;top:0;bottom:0;width:60px;left:-90px;z-index:1;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:cdsh 4.6s ease-in-out infinite;pointer-events:none}
+@keyframes cdsh{0%,55%{left:-90px}100%{left:130%}}
+.cd-av{position:relative;flex:none;width:58px;height:58px;border-radius:20px;display:grid;place-items:center;background:linear-gradient(145deg,#FF8A3D,#FF6F1F 55%,#c8420a);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 10px 24px rgba(255,111,31,.5);corner-shape:inherit}
+.cd-av b{font-family:Peyda,sans-serif;font-weight:900;font-size:20px;letter-spacing:.04em;direction:ltr}
+.cd-av i{position:absolute;inset:-7px;border-radius:26px;border:1.5px solid rgba(255,255,255,.55);animation:cdp 2.4s ease-out infinite}
+@keyframes cdp{0%{transform:scale(.88);opacity:.9}100%{transform:scale(1.22);opacity:0}}
+.cd-tx{display:flex;flex-direction:column;line-height:1.35;text-align:right}
+.cd-tx small{font-size:12px;opacity:.75;font-weight:600}
+.cd-tx strong{font-size:clamp(22px,4.6vw,30px);font-weight:900;background:linear-gradient(100deg,#fff 20%,#ffd9bf 40%,#FF9A55 60%,#fff 80%);background-size:250% 100%;background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:cdtx 5s linear infinite;padding:2px 0}
+@keyframes cdtx{to{background-position:-250% 0;background-position:-250% 0}}
+.cd-tx em{font-style:normal;font-family:Peyda,sans-serif;font-size:12px;letter-spacing:.14em;color:#ffb98c;direction:ltr;text-align:right;font-weight:600}
+.cd-go{flex:none;width:44px;height:44px;border-radius:16px;display:grid;place-items:center;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);box-shadow:inset 0 1px 0 rgba(255,255,255,.5);transition:transform .4s cubic-bezier(.34,1.56,.64,1),background .25s;corner-shape:inherit}
+.cd-go svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9}
+.cdx:hover .cd-go{transform:rotate(-12deg) scale(1.12);background:linear-gradient(135deg,#f58529,#dd2a7b 55%,#8134af)}
+@supports (corner-shape:squircle){.cdx{corner-shape:squircle;border-radius:46px}.cd-av{corner-shape:squircle;border-radius:30px}.cd-go{corner-shape:squircle;border-radius:24px}.cd-ring{corner-shape:squircle}.cd-av i{corner-shape:squircle;border-radius:36px}}
+@media(max-width:420px){.cdx{gap:12px;padding:12px 12px 12px 16px}.cd-av{width:50px;height:50px}.cd-go{width:38px;height:38px}}
+@media(prefers-reduced-motion:reduce){.cd-ring,.cd-sh,.cd-av i,.cd-tx strong{animation:none}.cdx{transition:none}}
 </style>
 </head>
 <body>
@@ -791,7 +816,7 @@ html[data-uf=abar] :is(section,footer) :not(.nofx):not(.nofx *):not(svg):not(svg
 <section class="navy final"><div class="wrap">
 <div class="poem" id="poem" aria-label="ای برادر تو همان اندیشه‌ای، مابقی تو استخوان و ریشه‌ای، گر گلست اندیشه‌ی تو گلشنی، ور بود خاری، تو هیمه‌ی گلخنی"><span class="pl" style="--d:0.0s" aria-hidden="true"><span>ای برادر تو همان اندیشه‌ای</span></span><span class="pl" style="--d:1.7s" aria-hidden="true"><span>مابقی تو استخوان و ریشه‌ای</span></span><span class="pl" style="--d:3.4s" aria-hidden="true"><span>گر گلست اندیشه‌ی تو گلشنی</span></span><span class="pl" style="--d:5.1s" aria-hidden="true"><span>ور بود خاری، تو هیمه‌ی گلخنی</span></span></div>
 <div class="latin" style="text-align:center;opacity:.6;max-width:640px;margin:0 auto;line-height:1.8">O brother, you are your thought; the rest of you is bone and root. If your thought is a rose, you are a garden; if a thorn, you are fuel for the furnace.</div>
-<div class="credit">طراحی و گردآوری شده هویت بصری نوما توسط مهدی فرهمند</div>
+<div class="cdw"><a class="cdx nofx" id="cdx" href="https://www.instagram.com/mehdii.farahmand?fqnt=MWRud3N2N3FsYW9qbQ==" target="_blank" rel="noopener" aria-label="طراحی شده توسط مهدی فرهمند — اینستاگرام"><span class="cd-ring" aria-hidden="true"></span><span class="cd-glow" aria-hidden="true"></span><span class="cd-av" aria-hidden="true"><i></i><b>MF</b></span><span class="cd-tx"><small>طراحی شده توسط</small><strong>مهدی فرهمند</strong><em>Farahmand.design</em></span><span class="cd-go" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17" cy="7" r=".9" fill="currentColor" stroke="none"/></svg></span><span class="cd-sh" aria-hidden="true"></span></a></div>
 </div></section>
 
 <footer><div class="wrap">Copyright Noma Academy 2026 | <span>Designed By Farahmand Design</span></div></footer>
@@ -937,5 +962,9 @@ new IntersectionObserver(function(es){es.forEach(function(e){vis=e.isIntersectin
  if(e.isIntersecting&&e.intersectionRatio>=.35&&!p.classList.contains('go')){p.classList.add('go');play()}
  if(!vis&&!a.paused)fade(0,function(){a.pause()});
  if(vis&&on&&p.classList.contains('go')&&a.paused&&a.currentTime>0&&a.currentTime<a.duration-1){a.play().then(function(){fade(.8)}).catch(function(){})}})},{threshold:[0,.2,.35]}).observe(p)})();
+
+(function(){var c=document.getElementById('cdx');if(!c||matchMedia('(prefers-reduced-motion:reduce)').matches||!matchMedia('(hover:hover)').matches)return;
+c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;c.style.setProperty('--mx',x*100+'%');c.style.setProperty('--my',y*100+'%');c.style.setProperty('--ry',((x-.5)*10)+'deg');c.style.setProperty('--rx',(-(y-.5)*10)+'deg')});
+c.addEventListener('pointerleave',function(){c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg')})})();
 </script>
 </body></html>
