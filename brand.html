@@ -908,7 +908,8 @@ function loadT(){au.src=TR[ti].f;$('#mname').textContent=TR[ti].n;$('#msub').tex
 function mui(){var pl=!au.paused;mc.classList.toggle('live',pl);mplay.setAttribute('aria-label',pl?'توقف':'پخش');$('#mpi').innerHTML=pl?'<path d="M7 5h4v14H7zM13 5h4v14h-4z"/>':'<path d="M8 5l11 7-11 7z"/>';
  $('#mmute').setAttribute('aria-pressed',au.muted);$('#mvi').innerHTML=(au.muted||au.volume===0)?'<path d="M11 5 6 9H3v6h3l5 4z"/><path d="m16 9 5 6m0-6-5 6"/>':'<path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/>'}
 loadT();mvol.value=Math.round(au.volume*100);pcss(mvol);mui();
-mplay.onclick=function(){if(au.paused){st.ap=1;save();au.play().then(mui).catch(mui)}else{st.ap=0;save();au.pause();mui()}};
+var upz=false,wasP=false,fdi=0;
+mplay.onclick=function(){if(au.paused){upz=false;wasP=false;au.volume=mvol.value/100;au.play().then(mui).catch(mui)}else{upz=true;au.pause();mui()}};
 function go(d){var was=!au.paused;ti=(ti+d+TR.length)%TR.length;st.t=ti;save();loadT();if(was)au.play().then(mui).catch(mui);else mui()}
 $('#mprev').onclick=function(){go(-1)};$('#mnext').onclick=function(){go(1)};
 $('#mmute').onclick=function(){au.muted=!au.muted;mui()};
@@ -943,9 +944,12 @@ document.addEventListener('click',function(e){if(!e.target.closest('#fc')){fc.cl
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){fc.classList.remove('open');mc.classList.remove('open')}});
 
 /* default autoplay: try now; if the browser blocks it, start on the first interaction */
-window.__duck=function(on){au.volume=on?Math.min(au.volume,.16):mvol.value/100};
-(function(){if(st.ap===0)return;var evs=['pointerdown','keydown','touchend','click'];
- function arm(){var f=function(e){if(e.target&&e.target.closest&&e.target.closest('#mc2'))return;evs.forEach(function(n){removeEventListener(n,f,true)});if(st.ap!==0&&au.paused)au.play().then(mui).catch(mui)};evs.forEach(function(n){addEventListener(n,f,true)})}
+/* Interstellar/TLOU music: auto-starts; stops for the kamancheh poem, resumes after it */
+function vfade(to,cb){clearInterval(fdi);fdi=setInterval(function(){var d=to-au.volume;if(Math.abs(d)<.04){au.volume=Math.max(0,Math.min(1,to));clearInterval(fdi);cb&&cb()}else au.volume=Math.max(0,Math.min(1,au.volume+(d>0?.04:-.04)))},45)}
+window.__nm={pause:function(){if(au.paused||upz)return;wasP=true;vfade(0,function(){au.pause();au.volume=mvol.value/100;mui()})},
+ resume:function(){if(!wasP||upz)return;wasP=false;clearInterval(fdi);var t=mvol.value/100;au.volume=0;var r=au.play();if(r&&r.then)r.then(function(){mui();vfade(t)}).catch(mui)}};
+(function(){var evs=['pointerdown','keydown','touchend','click'];
+ function arm(){var f=function(e){if(e.target&&e.target.closest&&e.target.closest('#mc2'))return;evs.forEach(function(n){removeEventListener(n,f,true)});if(!upz&&au.paused&&!wasP)au.play().then(mui).catch(mui)};evs.forEach(function(n){addEventListener(n,f,true)})}
  var r=au.play();if(r&&r.then)r.then(mui).catch(arm);else arm()})();
 /* restore */
 var k0=FN[st.f]?st.f:'meem';setCn(st.cn==null?50:st.cn,true);applyF(k0,true);if(st.w)applyW(st.w);if(st.c){applyC(st.c);$('#cpick').value=st.c}
@@ -1040,15 +1044,15 @@ function go(d){hold(3500);mq.scrollBy({left:d*292,behavior:rm?'auto':'smooth'})}
 
 (function(){var p=document.getElementById('poem');if(!p)return;
 var K='noma-kam',on=true;try{on=localStorage.getItem(K)!=='0'}catch(e){}
-var a=new Audio('assets/kamancheh.ogg');a.preload='auto';a.addEventListener('play',function(){window.__duck&&window.__duck(true)});['pause','ended'].forEach(function(n){a.addEventListener(n,function(){window.__duck&&window.__duck(false)})});var V=.85,vis=false,started=false,pend=false,fd=0,tm=0;
+var a=new Audio('assets/kamancheh.ogg');a.preload='auto';a.addEventListener('play',function(){window.__nm&&window.__nm.pause()});['pause','ended'].forEach(function(n){a.addEventListener(n,function(){window.__nm&&window.__nm.resume()})});var V=.85,vis=false,started=false,pend=false,fd=0,tm=0;
 (window.requestIdleCallback||function(f){setTimeout(f,1500)})(function(){try{a.load()}catch(e){}});
 var b=document.getElementById('kbtn'),kt=document.getElementById('kt');
 function ui(){b.setAttribute('aria-pressed',on);kt.textContent=pend&&on?'برای شنیدن لمس کنید':(on?'کمانچه روشن':'کمانچه خاموش');b.classList.toggle('hint',pend&&on)}ui();
 function fade(to,cb){clearInterval(fd);fd=setInterval(function(){var v=a.volume+(to>a.volume?.06:-.06);if((to>a.volume&&v>=to)||(to<a.volume&&v<=to)){a.volume=to;clearInterval(fd);cb&&cb()}else a.volume=Math.max(0,Math.min(1,v))},50)}
 function go(){if(started)return;started=true;clearTimeout(tm);p.classList.add('go');setTimeout(function(){p.classList.add('fin')},7600)}
 function begin(){a.volume=V;a.currentTime=0;var r=a.play();
- if(r&&r.then)r.then(function(){pend=false;ui();go()}).catch(function(){pend=true;ui();tm=setTimeout(go,3500)});else go()}
-function enter(){if(started)return;if(!on){go();return}clearTimeout(tm);tm=setTimeout(go,4500);begin()}
+ if(r&&r.then)r.then(function(){pend=false;ui();go()}).catch(function(){pend=true;ui();tm=setTimeout(go,3500);window.__nm&&window.__nm.resume()});else go()}
+function enter(){if(started)return;if(!on){go();return}window.__nm&&window.__nm.pause();clearTimeout(tm);tm=setTimeout(go,4500);begin()}
 function unlock(){if(pend&&vis&&on){pend=false;ui();clearTimeout(tm);a.currentTime=0;a.volume=V;a.play().then(function(){go()}).catch(function(){go()})}}
 ['pointerdown','touchend','keydown','click'].forEach(function(ev){addEventListener(ev,unlock,{passive:true})});
 b.addEventListener('click',function(ev){on=!on;try{localStorage.setItem(K,on?'1':'0')}catch(e){}if(on){pend=false;if(vis&&started){a.currentTime=0;a.volume=V;a.play().catch(function(){})}}else{pend=false;fade(0,function(){a.pause()})}ui()});
