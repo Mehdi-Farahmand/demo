@@ -453,19 +453,19 @@ html[data-uf=abar] :is(section,footer) :not(.nofx):not(.nofx *):not(svg):not(svg
 @supports (corner-shape:squircle){.tmnav{corner-shape:squircle;border-radius:24px}}
 @media(max-width:620px){.tmnav{display:none}}
 
-.poem{display:flex;flex-direction:column;align-items:center;gap:.55em;line-height:1.9;overflow:visible;max-width:100%;word-spacing:.12em;letter-spacing:0}
-.poem .pl{display:block;padding:.3em .6em;overflow:visible;text-align:center}
-.poem .pl>span{display:inline-block;white-space:nowrap;padding:.7em .6em;margin:-.7em -.6em;-webkit-mask-image:linear-gradient(to left,#000 0,#000 calc(var(--w,0%) - 8%),transparent var(--w,0%));mask-image:linear-gradient(to left,#000 0,#000 calc(var(--w,0%) - 8%),transparent var(--w,0%));-webkit-mask-size:100% 100%;mask-size:100% 100%}
+.poem{display:flex;flex-direction:column;align-items:center;gap:.8em;line-height:2;letter-spacing:0;overflow:visible;max-width:100%}
+.poem .pl{display:flex;flex-wrap:wrap;justify-content:center;gap:.2em .42em;padding:.3em .6em;overflow:visible}
+.poem .w{display:inline-block;white-space:nowrap;padding:.9em 1em;margin:-.9em -1em;-webkit-mask-image:linear-gradient(to left,#000 0,#000 calc(var(--w,0%) - 10%),transparent var(--w,0%));mask-image:linear-gradient(to left,#000 0,#000 calc(var(--w,0%) - 10%),transparent var(--w,0%))}
 @property --w{syntax:"<percentage>";inherits:false;initial-value:0%}
-.poem.go .pl>span{animation:pw 1.5s cubic-bezier(.55,.1,.35,1) var(--d) forwards}
+.poem.go .w{animation:pw .7s cubic-bezier(.55,.1,.35,1) var(--d) both}
 @keyframes pw{from{--w:0%}to{--w:112%}}
-.poem .pl::after{content:"";display:none}
-@media(max-width:560px){.poem{font-size:clamp(19px,5.6vw,26px);gap:.7em}.poem .pl>span{white-space:normal;padding:.7em .3em;margin:-.7em -.3em}}
-@media(prefers-reduced-motion:reduce){.poem .pl>span{--w:112%;animation:none!important}}
+.poem.fin .w{-webkit-mask:none;mask:none}
+@media(max-width:560px){.poem{font-size:clamp(19px,5.6vw,26px);gap:.9em}.poem .pl{gap:.1em .35em}}
+@media(prefers-reduced-motion:reduce){.poem .w{-webkit-mask:none;mask:none;animation:none!important}}
 
 .kbtn{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:18px;border:1px solid rgba(255,255,255,.3);background:linear-gradient(145deg,rgba(255,255,255,.2),rgba(255,255,255,.05));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:#fff;font:inherit;font-size:13px;font-weight:700;cursor:pointer;box-shadow:inset 0 1px 0 rgba(255,255,255,.4);transition:transform .3s cubic-bezier(.34,1.56,.64,1),opacity .2s}
 .kbtn:hover{transform:scale(1.05)}.kbtn:active{transform:scale(.95)}.kbtn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.kbtn[aria-pressed=false]{opacity:.6}.kbtn.hint{animation:kh 1.6s ease-in-out infinite;border-color:#FF6F1F}@keyframes kh{50%{box-shadow:0 0 0 6px rgba(255,111,31,.25)}}.poem.fin .pl>span{-webkit-mask:none;mask:none}
+.kbtn[aria-pressed=false]{opacity:.6}.kbtn.hint{animation:kh 1.6s ease-in-out infinite;border-color:#FF6F1F}@keyframes kh{50%{box-shadow:0 0 0 6px rgba(255,111,31,.25)}}
 @supports (corner-shape:squircle){.kbtn{corner-shape:squircle;border-radius:28px}}
 
 .cdw{display:flex;justify-content:center;margin-top:34px;perspective:900px}
@@ -814,7 +814,7 @@ html[data-uf=abar] :is(section,footer) :not(.nofx):not(.nofx *):not(svg):not(svg
 </div></section>
 
 <section class="navy final"><div class="wrap">
-<div class="poem" id="poem" aria-label="ای برادر تو همان اندیشه‌ای، مابقی تو استخوان و ریشه‌ای، گر گلست اندیشه‌ی تو گلشنی، ور بود خاری، تو هیمه‌ی گلخنی"><span class="pl" style="--d:0.0s" aria-hidden="true"><span>ای برادر تو همان اندیشه‌ای</span></span><span class="pl" style="--d:1.7s" aria-hidden="true"><span>مابقی تو استخوان و ریشه‌ای</span></span><span class="pl" style="--d:3.4s" aria-hidden="true"><span>گر گلست اندیشه‌ی تو گلشنی</span></span><span class="pl" style="--d:5.1s" aria-hidden="true"><span>ور بود خاری، تو هیمه‌ی گلخنی</span></span></div>
+<div class="poem" id="poem" aria-label="ای برادر تو همان اندیشه‌ای، مابقی تو استخوان و ریشه‌ای، گر گلست اندیشه‌ی تو گلشنی، ور بود خاری، تو هیمه‌ی گلخنی"><span class="pl" aria-hidden="true"><span class="w" style="--d:0.00s">ای</span><span class="w" style="--d:0.30s">برادر</span><span class="w" style="--d:0.60s">تو</span><span class="w" style="--d:0.90s">همان</span><span class="w" style="--d:1.20s">اندیشه‌ای</span></span><span class="pl" aria-hidden="true"><span class="w" style="--d:1.70s">مابقی</span><span class="w" style="--d:2.00s">تو</span><span class="w" style="--d:2.30s">استخوان</span><span class="w" style="--d:2.60s">و</span><span class="w" style="--d:2.90s">ریشه‌ای</span></span><span class="pl" aria-hidden="true"><span class="w" style="--d:3.40s">گر</span><span class="w" style="--d:3.70s">گلست</span><span class="w" style="--d:4.00s">اندیشه‌ی</span><span class="w" style="--d:4.30s">تو</span><span class="w" style="--d:4.60s">گلشنی</span></span><span class="pl" aria-hidden="true"><span class="w" style="--d:5.10s">ور</span><span class="w" style="--d:5.40s">بود</span><span class="w" style="--d:5.70s">خاری،</span><span class="w" style="--d:6.00s">تو</span><span class="w" style="--d:6.30s">هیمه‌ی</span><span class="w" style="--d:6.60s">گلخنی</span></span></div>
 <div class="latin" style="text-align:center;opacity:.6;max-width:640px;margin:0 auto;line-height:1.8">O brother, you are your thought; the rest of you is bone and root. If your thought is a rose, you are a garden; if a thorn, you are fuel for the furnace.</div>
 <div class="cdw"><a class="cdx nofx" id="cdx" href="https://www.instagram.com/mehdii.farahmand?fqnt=MWRud3N2N3FsYW9qbQ==" target="_blank" rel="noopener" aria-label="طراحی شده توسط مهدی فرهمند — اینستاگرام"><span class="cd-ring" aria-hidden="true"></span><span class="cd-glow" aria-hidden="true"></span><span class="cd-av" aria-hidden="true"><i></i><b>MF</b></span><span class="cd-tx"><small>طراحی شده توسط</small><strong>مهدی فرهمند</strong><em>Farahmand.design</em></span><span class="cd-go" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17" cy="7" r=".9" fill="currentColor" stroke="none"/></svg></span><span class="cd-sh" aria-hidden="true"></span></a></div>
 </div></section>
