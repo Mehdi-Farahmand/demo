@@ -600,6 +600,11 @@ html.gate .hero2 *,html.gate .hero2 *::before,html.gate .hero2 *::after{animatio
 @supports (corner-shape:squircle){.ldsc{corner-shape:squircle;border-radius:40px}}
 @media(hover:none){.ldmo{width:24px;height:34px;border-radius:12px}.ldmo i{animation:ldsw 1.6s ease-in-out infinite}@keyframes ldsw{0%{transform:translateY(14px);opacity:0}30%{opacity:1}100%{transform:translateY(-2px);opacity:0}}}
 @media(prefers-reduced-motion:reduce){.ldsc.on,.ldsc::before,.ldmo i,.ldsc svg{animation:none}}
+
+.mhint{position:fixed;z-index:60;left:50%;bottom:max(22px,3vh);display:flex;align-items:center;gap:10px;padding:11px 18px;border-radius:22px;color:#fff;font-size:13px;font-weight:700;background:linear-gradient(145deg,rgba(255,255,255,.22),rgba(255,255,255,.05)),rgba(11,22,70,.6);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(20px) saturate(1.7);-webkit-backdrop-filter:blur(20px) saturate(1.7);box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 16px 44px rgba(5,11,43,.5);opacity:0;transform:translate(-50%,20px);transition:opacity .5s,transform .6s cubic-bezier(.34,1.56,.64,1);white-space:nowrap;max-width:92vw}
+.mhint.on{opacity:1;transform:translate(-50%,0)}.mhint svg{width:20px;height:20px;flex:none;fill:none;stroke:#FF9A55;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;animation:ldch 1.4s ease-in-out infinite}
+@supports (corner-shape:squircle){.mhint{corner-shape:squircle;border-radius:34px}}
+@media(max-width:420px){.mhint{white-space:normal;text-align:center;font-size:12.5px}}
 </style>
 </head>
 <body>
@@ -1147,8 +1152,10 @@ function enter(){if(done)return;done=true;clearTimeout(tEnd);clearTimeout(tWait)
  try{var a=lm.getBoundingClientRect(),b=hl.getBoundingClientRect(),s=b.height/a.height,dx=b.left+b.width/2-(a.left+a.width/2),dy=b.top+b.height/2-(a.top+a.height/2);
  var f=lm.animate([{transform:'none'},{transform:'translate('+dx+'px,'+dy+'px) scale('+s+')'}],{duration:rm?1:1100,easing:'cubic-bezier(.7,0,.2,1)',fill:'forwards'});f.onfinish=function(){ld.remove()}}catch(e){setTimeout(function(){ld.remove()},1200)}}
 function showBox(){document.getElementById('ldsc').classList.add('on');document.getElementById('ldskip').style.opacity=0;armScroll()}
-function begin(gesture){if(done)return;(gesture?window.__nm.start():window.__nm.try()).then(function(ok){if(!ok&&!gesture)armAudio()});enter()}
-function armAudio(){var evs=['pointerdown','keydown','touchend','click'];var f=function(){evs.forEach(function(n){removeEventListener(n,f,true)});window.__nm.start()};evs.forEach(function(n){addEventListener(n,f,true)})}
+function begin(gesture){if(done)return;(gesture?window.__nm.start():window.__nm.try()).then(function(ok){if(!ok&&!gesture){armAudio();showHint()}});enter()}
+var hint=null;function showHint(){hint=document.createElement('div');hint.className='mhint nofx';hint.setAttribute('role','status');hint.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg><span>برای پخش موسیقی یک بار کلیک یا لمس کنید</span>';document.body.appendChild(hint);requestAnimationFrame(function(){hint.classList.add('on')});setTimeout(hideHint,9000)}
+function hideHint(){if(!hint)return;var h=hint;hint=null;h.classList.remove('on');setTimeout(function(){h.remove()},600)}
+function armAudio(){var evs=['pointerdown','keydown','touchend','click'];var f=function(){evs.forEach(function(n){removeEventListener(n,f,true)});hideHint();window.__nm.start()};evs.forEach(function(n){addEventListener(n,f,true)})}
 var armed=false,ty=0;
 function armScroll(){if(armed)return;armed=true;
  addEventListener('wheel',function(e){if(!done&&Math.abs(e.deltaY)>4&&e.deltaY>0)begin(false)},{passive:true});
