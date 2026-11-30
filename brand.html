@@ -1163,7 +1163,10 @@ function armScroll(){if(armed)return;armed=true;
  addEventListener('touchmove',function(e){if(!done&&ty-e.touches[0].clientY>24)begin(false)},{passive:true});
  addEventListener('touchend',function(){if(!done&&window.__nmArmed)begin(true)},{passive:true});
  addEventListener('keydown',function(e){if(!done&&['ArrowDown','PageDown',' ','Enter'].indexOf(e.key)>-1){e.preventDefault();begin(true)}});
- document.getElementById('ldsc').addEventListener('click',function(){begin(true)})}
+ var bx=document.getElementById('ldsc');bx.style.touchAction='none';
+ bx.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse'&&!done)window.__nm.start()});
+ bx.addEventListener('pointerup',function(){begin(true)});
+ bx.addEventListener('click',function(){begin(true)})}
 tEnd=setTimeout(showBox,(rm?.5:end)*1000+800);
 document.getElementById('ldskip').onclick=function(){begin(true)};
 })();
