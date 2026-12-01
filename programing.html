@@ -394,6 +394,7 @@ body{padding-bottom:calc(var(--fh) + env(safe-area-inset-bottom,0px) + 12px)}
 <a class="glass card2 k3" href="#python-course"><div class="ct"><span class="ci" aria-hidden="true">📘</span><span class="tag">جزوه</span></div><h3>جزوه برنامه‌نویسی پایتون: فصل ۱ تا ۳</h3><p>نحو، متغیرها، شرط if، ورودی و خروجی و حلقه for، با شبیه‌ساز تعاملی و پروژه عملی.</p><span class="go">شروع جزوه</span></a>
 <a class="glass card2 k2" href="#compiled-vs-interpreted"><div class="ct"><span class="ci" aria-hidden="true">⚙️</span><span class="tag">سؤال ۱</span></div><h3>زبان‌های برنامه‌نویسی مفسری‌اند یا کامپایلری؟</h3><p>تفاوت دقیق، شبیه‌ساز اجرا، مزایا و معایب و حالت ترکیبی.</p><span class="go">پاسخ را ببین</span></a>
 <a class="glass card2 k1" href="#python-oop"><div class="ct"><span class="ci" aria-hidden="true">🐍</span><span class="tag">سؤال ۳</span></div><h3>آیا پایتون شیءگرا <span style="white-space:nowrap">(Object-Oriented)</span> است؟ چرا؟</h3><p>شیء و کلاس را با مثال‌های دانشگاهی یاد بگیرید و خودتان شیء بسازید.</p><span class="go">پاسخ را ببین</span></a>
+<a class="glass card2 k3" href="#day-9azar"><div class="ct"><span class="ci" aria-hidden="true">🗓️</span><span class="tag">جدید</span></div><h3>جزوه روز دوشنبه ۹ آذر ۱۴۰۵</h3><p>پاسخ سؤال کارنامهٔ دانش‌آموزان و سه معدل برتر، با کامپایلر آموزشی و trace.</p><span class="go">ورود به جزوه</span></a>
 </div></div></div><div class="view" id="v-python-oop"><main>
 <section class="hero">
 <h1>سؤال ۳: آیا پایتون شیءگرا است؟<br>بله، و ساده می‌شود فهمید چرا</h1>
@@ -736,6 +737,86 @@ print({1, 2} | {2, 3}, {1, 2} & {2, 3})   # {1, 2, 3} {2}</pre></div></section>
 print(format(13, "b"))     # 1101</pre></div>
 <p class="tip">تمرین: عددهای ۱۰، ۲۵۵ و ۰ را در کامپایلر بالا امتحان کنید.</p></section>
 </main><footer>پاسخ سؤال امروز: تبدیل عدد به مبنای ۲ با تقسیم‌های متوالی بر ۲.</footer></div>
+<div class="view" id="v-day-9azar"><main>
+<section class="hero"><h1>جزوه روز<br>دوشنبه ۹ آذر ۱۴۰۵</h1>
+<p class="lead">یک بخش برای این جلسه: پاسخ سؤال کارنامهٔ دانش‌آموزان و سه معدل برتر.</p></section>
+<section class="step"><div class="num">۱</div><h2>یکی را انتخاب کنید</h2>
+<div class="pick" style="margin-top:14px">
+<a class="glass card2 k3" href="#student-avg"><div class="ct"><span class="ci" aria-hidden="true">🎓</span><span class="tag">بخش ۱</span></div><h3>سؤال: کارنامهٔ دانش‌آموزان و سه معدل برتر</h3><p>n دانش‌آموز، سه درس تصادفی برای هرکدام، دریافت نمره‌ها و چاپ کارنامهٔ نفر اول تا سوم؛ فقط با if، for، لیست و sort، همراه با اجرای آزمایشی.</p><span class="go">پاسخ را ببین</span></a>
+</div></section></main><footer>جزوه روز دوشنبه ۹ آذر ۱۴۰۵</footer></div>
+<div class="view" id="v-student-avg"><main>
+<section class="hero"><h1>سؤال: کارنامهٔ دانش‌آموزان<br>سه معدل برتر با پایتون</h1>
+<p class="lead"><b>زبان برنامه‌نویسی: پایتون.</b> برنامه‌ای بنویسید که n تعداد دانش‌آموز دریافت کند و سه درس تصادفی را برای هرکدام تعریف و نمره‌هایش را دریافت کند؛ سپس <b>اولین (بالاترین) معدل، دومین معدل و سومین معدل</b> را با تمام مشخصات فرد، مثل یک کارنامه، چاپ کند.</p>
+<p class="lead" style="margin:18px 0"><b>پاسخ کوتاه:</b> هر دانش‌آموز را در یک «رکورد» (یک لیست کوچک) بگذار و معدلش را اولِ رکورد بنویس؛ همهٔ رکوردها را در یک لیست بزرگ جمع کن، با <code>sort(reverse=True)</code> مرتب کن و سه‌تای اول را چاپ کن. فقط از <code>if</code>، <code>for</code>، لیست و <code>sort</code> استفاده شده است.</p><a class="btn p" href="#tp1">شروع کنیم</a></section>
+
+<section class="step rv" id="tp1"><div class="num">۱</div><h2>ایده روی کاغذ (۴ دانش‌آموز)</h2>
+<p class="txt">برای هر دانش‌آموز سه درس <b>تصادفی</b> انتخاب می‌شود، سه نمره می‌گیریم و <b>معدل = مجموع ÷ ۳</b> را حساب می‌کنیم. بعد همهٔ دانش‌آموزها را از بزرگ‌ترین معدل به کوچک‌ترین مرتب می‌کنیم و سه نفر اول را چاپ می‌کنیم.</p>
+<div class="glass box tw"><table class="tt"><thead><tr><th>شماره</th><th>نام</th><th>درس‌ها</th><th>نمره‌ها</th><th>مجموع</th><th>معدل</th></tr></thead><tbody><tr><td>1</td><td>Ali</td><td>Math, Physics, English</td><td>18, 15, 12</td><td>45</td><td>15.0</td></tr><tr><td>2</td><td>Sara</td><td>History, Chemistry, Math</td><td>20, 17, 16</td><td>53</td><td>17.67</td></tr><tr><td>3</td><td>Reza</td><td>English, Physics, History</td><td>14, 13, 15</td><td>42</td><td>14.0</td></tr><tr><td>4</td><td>Neda</td><td>Chemistry, Math, English</td><td>19, 17, 18</td><td>54</td><td>18.0</td></tr></tbody></table></div>
+<p class="txt">بعد از مرتب‌سازی: <b>اول</b> Neda با ۱۸.۰، <b>دوم</b> Sara با ۱۷.۶۷، <b>سوم</b> Ali با ۱۵.۰ و Reza بیرون از سه‌تای اول می‌ماند.</p></section>
+
+<section class="step rv" id="tp2"><div class="num">۲</div><h2>ساخت برنامه، قدم‌به‌قدم</h2>
+<p class="txt">برنامه پنج تکهٔ کوچک دارد. هر تکه را جدا بخوانید؛ برنامهٔ کامل را در بخش بعد می‌بینید.</p>
+<h3 class="sh">تکهٔ ۱: آماده‌سازی</h3>
+<div class="glass box"><pre>import random                                   # ابزار تصادفی
+courses = ["Math", "Physics", "English", "Chemistry", "History"]
+n = int(input("How many students? "))           # تعداد دانش‌آموزها
+students = []                                   # لیست خالی برای همه</pre>
+<p class="txt"><code>courses</code> فهرست درس‌هاست. <code>students = []</code> یک لیست خالی است که رکورد دانش‌آموزها را یکی‌یکی داخلش می‌گذاریم.</p></div>
+<h3 class="sh">تکهٔ ۲: سه درس تصادفی (با for)</h3>
+<div class="glass box"><pre>for i in range(1, n + 1):          # i = 1, 2, ..., n
+    name = input("Student name: ")
+    random.shuffle(courses)        # درس‌ها را بُر بزن
+    c1 = courses[0]                # سه درس اول = سه درس تصادفی
+    c2 = courses[1]
+    c3 = courses[2]</pre>
+<p class="txt">حلقهٔ <code>for</code> برای هر دانش‌آموز یک بار اجرا می‌شود. بُر زدن لیست و برداشتن سه عضو اول باعث می‌شود سه درس تصادفی باشند و <b>هیچ‌وقت تکراری نشوند</b>.</p></div>
+<h3 class="sh">تکهٔ ۳: نمره‌ها و معدل</h3>
+<div class="glass box"><pre>    g1 = float(input("Grade of " + c1 + ": "))
+    g2 = float(input("Grade of " + c2 + ": "))
+    g3 = float(input("Grade of " + c3 + ": "))
+    total = g1 + g2 + g3
+    avg = total / 3</pre>
+<p class="txt"><code>float</code> یعنی نمره می‌تواند اعشاری باشد (مثل ۱۷.۵). معدل همان مجموع تقسیم بر ۳ است.</p></div>
+<h3 class="sh">تکهٔ ۴: رکورد و sort</h3>
+<div class="glass box"><pre>    students.append([avg, i, name, c1, g1, c2, g2, c3, g3, total])
+
+students.sort(reverse=True)        # بزرگ‌ترین معدل اول</pre>
+<p class="txt">هر دانش‌آموز یک لیست ۱۰تایی است و <b>معدل اولین عضوش</b> است. <code>sort</code> لیست‌ها را بر اساس اولین عضو مقایسه می‌کند؛ پس با <code>reverse=True</code> دانش‌آموز با بالاترین معدل می‌شود <code>students[0]</code>.</p>
+<div class="tw"><table class="tt"><thead><tr><th>جای عضو</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th></tr></thead><tbody><tr><td>معنی</td><td>معدل</td><td>شماره</td><td>نام</td><td>درس ۱</td><td>نمرهٔ ۱</td><td>درس ۲</td><td>نمرهٔ ۲</td><td>درس ۳</td><td>نمرهٔ ۳</td><td>مجموع</td></tr></tbody></table></div></div>
+<h3 class="sh">تکهٔ ۵: چاپ کارنامهٔ سه نفر اول (با for و if)</h3>
+<div class="glass box"><pre>ranks = ["First", "Second", "Third"]
+for k in range(3):
+    if k &lt; n:                      # اگر دانش‌آموز کمتر از ۳ بود، خطا ندهد
+        s = students[k]
+        print("===== Rank:", ranks[k], "=====")
+        print("Student number:", s[1])
+        print("Name:", s[2])
+        print(s[3], ":", s[4])
+        print(s[5], ":", s[6])
+        print(s[7], ":", s[8])
+        print("Total:", s[9])
+        print("Average:", round(s[0], 2))</pre>
+<p class="txt"><code>for k in range(3)</code> یعنی k برابر ۰، ۱ و ۲ می‌شود: نفر اول، دوم و سوم. <code>if k &lt; n</code> جلوی خطا را می‌گیرد، چون اگر فقط ۲ دانش‌آموز داشته باشیم، <code>students[2]</code> وجود ندارد. <code>round(..., 2)</code> معدل را با دو رقم اعشار چاپ می‌کند.</p></div></section>
+
+<section class="step rv" id="tp3"><div class="num">۳</div><h2>برنامهٔ کامل و اجرای آزمایشی</h2>
+<p class="txt">همین برنامه را در کامپایلر آموزشی اجرا کنید. تعداد دانش‌آموزان (۱ تا ۶) را بنویسید. اگر نام‌ها (با ویرگول) و نمره‌ها (با فاصله، ۳×n عدد بین ۰ تا ۲۰) را خالی بگذارید، برنامه خودش پر می‌کند؛ درس‌ها همیشه تصادفی‌اند. هر خط که اجرا می‌شود روشن می‌شود و متغیرها، لیست students و خروجی همان لحظه عوض می‌شوند. «گام بعدی» برای رفتن خط‌به‌خط است. <span class="pdfhide">(کامپایلر آموزشی دقیقاً همین برنامه را شبیه‌سازی می‌کند.)</span></p>
+<div class="glass box" id="tpw"><div id="tpl"></div>
+<div class="row pdfhide"><input id="tpx" style="flex:1 1 150px;min-width:120px" inputmode="numeric" dir="ltr" value="4" aria-label="تعداد دانش‌آموزان"><input id="tpm" style="flex:1 1 150px;min-width:120px" dir="ltr" placeholder="نام‌ها (اختیاری): Ali, Sara, Reza" aria-label="نام‌ها"><input id="tpg" style="flex:1 1 150px;min-width:120px" dir="ltr" placeholder="نمره‌ها (اختیاری): 18 15 12 20 17 16 ..." aria-label="نمره‌ها"><button class="btn p" id="tpr" type="button">▶ اجرا</button><button class="btn" id="tpn" type="button">گام بعدی</button><button class="btn" id="tpz" type="button">ریست</button></div>
+<div class="pdfhide"><p class="tip" id="tpt">تعداد دانش‌آموزان را بنویسید و «اجرا» را بزنید.</p><div class="res" id="tpv"></div><h3 class="sh">لیست students در این لحظه</h3><div class="tw"><table class="tt"><thead><tr><th>شماره</th><th>نام</th><th>درس‌ها</th><th>نمره‌ها</th><th>مجموع</th><th>معدل</th></tr></thead><tbody id="tpb"></tbody></table></div><h3 class="sh">خروجی برنامه (کنسول)</h3><pre class="out" id="tpo"></pre></div></div>
+<p class="txt">نمونهٔ خروجی (رتبهٔ اول از اجرایی با ۴ دانش‌آموز):</p>
+<div class="glass box"><pre>===== Rank: First =====
+Student number: 4
+Name: Neda
+Chemistry : 19.0
+Math : 17.0
+English : 18.0
+Total: 54.0
+Average: 18.0</pre></div></section>
+
+<section class="step rv" id="tp4"><div class="num">۴</div><h2>نکته‌ها و تمرین</h2>
+<div class="gl"><div class="glass"><b>چرا معدل اولِ رکورد است؟</b><span>sort لیست‌ها را از اولین عضو مقایسه می‌کند؛ پس معدل باید اول باشد تا ترتیب بر اساس معدل شود.</span></div><div class="glass"><b>چرا reverse=True؟</b><span>sort به‌طور پیش‌فرض از کوچک به بزرگ مرتب می‌کند؛ ما بزرگ‌ترین معدل را اول می‌خواهیم.</span></div><div class="glass"><b>اگر دو نفر هم‌معدل باشند؟</b><span>sort سراغ عضو بعدی، یعنی شمارهٔ دانش‌آموز، می‌رود؛ پس با reverse=True شمارهٔ بزرگ‌تر جلوتر می‌آید.</span></div><div class="glass"><b>اگر n کمتر از ۳ باشد؟</b><span>شرط if k &lt; n فقط کارنامهٔ دانش‌آموزهای موجود را چاپ می‌کند.</span></div></div>
+<p class="tip">تمرین: ۱) n را ۲ بگذارید و ببینید فقط دو کارنامه چاپ می‌شود. ۲) نمره‌ها را خودتان بنویسید که دو نفر معدل برابر داشته باشند. ۳) در برنامه، سه نفر اول را به پنج نفر اول تغییر دهید (ranks و range را عوض کنید).</p></section>
+</main><footer>پاسخ سؤال: کارنامهٔ سه معدل برتر n دانش‌آموز با سه درس تصادفی، فقط با if، for، لیست و sort.</footer></div>
 <a id="back" class="glass" href="#home" hidden>→ صفحه اصلی</a>
 <footer class="credit" style="position:relative;z-index:1;padding:8px 18px calc(36px + env(safe-area-inset-bottom,0px));font-weight:500">طراحی شده توسط مهدی فرهمند | Designed By Farahmand Design</footer><script>
 (function(){
@@ -821,7 +902,7 @@ q[1].forEach(function(o,oi){var b=document.createElement('button');b.className='
 </script>
 <script>(function(){
 var $=function(i){return document.getElementById(i)};
-var V={'home':'home','today':'py','today-notes':'py','today-binary':'py','today-gcd':'py','today-lcm':'py','today-collections':'py','python-oop':'py','compiled-vs-interpreted':'cc','python-course':'py'};
+var V={'home':'home','today':'py','today-notes':'py','today-binary':'py','today-gcd':'py','today-lcm':'py','today-collections':'py','python-oop':'py','compiled-vs-interpreted':'cc','python-course':'py','student-avg':'py','day-9azar':'py'};
 function route(){var h=location.hash.slice(1);if(!V[h])h='home';
 Object.keys(V).forEach(function(k){$('v-'+k).classList.toggle('on',k===h)});
 document.body.dataset.page=V[h];$('back').hidden=h==='home';scrollTo({top:0,behavior:'instant'})}
@@ -913,7 +994,7 @@ document.querySelectorAll('#v-python-course .rv').forEach(function(){});
 <button class="btn dk" id="dnext" type="button" aria-label="بخش بعدی"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button></nav>
 <script>(function(){
 var $=function(i){return document.getElementById(i)};
-var LES=[['home','🏠','صفحه اصلی','انتخاب درس'],['today','🗓️','جزوه امروز ۲ آذر','جزوه امروز'],['today-notes','📒','جزوه منابع و مطالب','جزوه امروز'],['today-binary','🔢','مبنای ۲ یک عدد','سؤال امروز'],['today-gcd','➗','ب.م.م دو عدد','سؤال امروز'],['today-lcm','✖️','ک.م.م دو عدد','سؤال امروز'],['today-collections','🧩','لیست، تاپل، دیکشنری، مجموعه','سؤال امروز'],['python-course','📘','جزوه پایتون، فصل ۱ تا ۳','جزوه'],['compiled-vs-interpreted','⚙️','مفسری یا کامپایلری','سؤال ۱'],['python-oop','🐍','شیءگرایی در پایتون','سؤال ۳']];
+var LES=[['home','🏠','صفحه اصلی','انتخاب درس'],['today','🗓️','جزوه امروز ۲ آذر','جزوه امروز'],['today-notes','📒','جزوه منابع و مطالب','جزوه امروز'],['today-binary','🔢','مبنای ۲ یک عدد','سؤال امروز'],['today-gcd','➗','ب.م.م دو عدد','سؤال امروز'],['today-lcm','✖️','ک.م.م دو عدد','سؤال امروز'],['today-collections','🧩','لیست، تاپل، دیکشنری، مجموعه','سؤال امروز'],['python-course','📘','جزوه پایتون، فصل ۱ تا ۳','جزوه'],['compiled-vs-interpreted','⚙️','مفسری یا کامپایلری','سؤال ۱'],['python-oop','🐍','شیءگرایی در پایتون','سؤال ۳'],['day-9azar','🗓️','جزوه روز ۹ آذر','جزوه ۹ آذر'],['student-avg','🎓','کارنامه و سه معدل برتر','جزوه ۹ آذر']];
 var secs=[],ci=0,page='home';
 var fa=function(n){return Number(n).toLocaleString('fa-IR')};
 function pg(){var h=location.hash.slice(1);return LES.some(function(l){return l[0]===h})?h:'home'}
@@ -1368,6 +1449,7 @@ var fa=function(n){return Number(n).toLocaleString('fa-IR')};
 function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e}
 function esc(x){return String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
 var META={
+'student-avg':{short:'سؤال کارنامهٔ سه معدل برتر',name:'سؤال: کارنامهٔ دانش‌آموزان و سه معدل برتر',file:'سوال-کارنامه-سه-معدل-برتر.pdf',kick:'سؤال پایتون · برنامه‌نویسی',fs:58,title:'کارنامه<br><span style="color:#fff">سه معدل برتر</span>',items:['ایده روی کاغذ','ساخت برنامه، قدم‌به‌قدم','برنامهٔ کامل و اجرای آزمایشی','نکته‌ها و تمرین'],src:'برنامهٔ پایتون فقط با if، for، لیست و sort',code:'students.<span style="color:#7cb7ee">append</span>([avg, i, name])\nstudents.sort(reverse=<span style="color:#FFD43B">True</span>)\n<span style="color:#FFD43B">for</span> k <span style="color:#FFD43B">in</span> range(3):\n    s = students[k]'},
 'today-gcd':{short:'سؤال ب.م.م',name:'سؤال امروز: ب.م.م دو عدد',file:'سوال-امروز-ب.م.م.pdf',kick:'جزوه امروز · دوشنبه ۲ آذر ۱۴۰۵',fs:64,title:'ب.م.م<br><span style="color:#fff">دو عدد</span>',items:['ایده اقلیدس روی کاغذ','برنامه و trace','نکته‌ها و راه کوتاه'],src:'برنامهٔ پایتون با الگوریتم اقلیدس',code:'<span style="color:#FFD43B">while</span> y != 0:\n    r = x % y\n    x = y\n    y = r'},
 'today-lcm':{short:'سؤال ک.م.م',name:'سؤال امروز: ک.م.م دو عدد',file:'سوال-امروز-ک.م.م.pdf',kick:'جزوه امروز · دوشنبه ۲ آذر ۱۴۰۵',fs:64,title:'ک.م.م<br><span style="color:#fff">دو عدد</span>',items:['ایده و فرمول','برنامه و trace','نکته‌ها و راه کوتاه'],src:'برنامهٔ پایتون با الگوریتم اقلیدس',code:'lcm = a * b // x\n<span style="color:#7cb7ee">print</span>(lcm)'},
 'today-collections':{short:'سؤال ساختارهای داده',name:'سؤال امروز: لیست، تاپل، دیکشنری و مجموعه',file:'سوال-امروز-لیست-تاپل-دیکشنری-مجموعه.pdf',kick:'جزوه امروز · دوشنبه ۲ آذر ۱۴۰۵',fs:54,title:'لیست، تاپل<br><span style="color:#fff">دیکشنری، مجموعه</span>',items:['جدول مقایسهٔ کامل','نمونه‌کد افزودن و حذف','کدام را کِی انتخاب کنیم؟','آزمون و منابع'],src:'منبع: مستندات رسمی پایتون و چند منبع آموزشی',code:'l = [1, 2]    <span style="color:#7f8ab5"># list</span>\nt = (1, 2)    <span style="color:#7f8ab5"># tuple</span>\nd = {"a": 1}  <span style="color:#7f8ab5"># dict</span>\ns = {1, 2}    <span style="color:#7f8ab5"># set</span>'},
@@ -1494,7 +1576,7 @@ async function run(pid){
 /* chooser (home) */
 var ch=el('div');ch.id='pdfchoose';ch.hidden=true;
 ch.innerHTML='<div class="glass pcard" role="dialog" aria-modal="true" aria-labelledby="pct"><h3 id="pct">کدام محتوا را دانلود کنم؟</h3>'
- +[['today-notes','📒','جزوه امروز: منابع و مطالب','دوشنبه ۲ آذر ۱۴۰۵'],['today-binary','🔢','سؤال امروز','مبنای ۲ یک عدد'],['today-gcd','➗','سؤال امروز','ب.م.م دو عدد'],['today-lcm','✖️','سؤال امروز','ک.م.م دو عدد'],['today-collections','🧩','سؤال امروز','لیست، تاپل، دیکشنری، مجموعه'],['python-course','📘','جزوهٔ پایتون','فصل ۱ تا ۳'],['compiled-vs-interpreted','⚙️','سؤال ۱','مفسری یا کامپایلری؟'],['python-oop','🐍','سؤال ۳','آیا پایتون شیءگرا است؟']].map(function(c){return '<button type="button" data-p="'+c[0]+'"><i>'+c[1]+'</i><span><b>'+c[2]+'</b><small>'+c[3]+'</small></span></button>'}).join('')
+ +[['today-notes','📒','جزوه امروز: منابع و مطالب','دوشنبه ۲ آذر ۱۴۰۵'],['today-binary','🔢','سؤال امروز','مبنای ۲ یک عدد'],['today-gcd','➗','سؤال امروز','ب.م.م دو عدد'],['today-lcm','✖️','سؤال امروز','ک.م.م دو عدد'],['today-collections','🧩','سؤال امروز','لیست، تاپل، دیکشنری، مجموعه'],['python-course','📘','جزوهٔ پایتون','فصل ۱ تا ۳'],['compiled-vs-interpreted','⚙️','سؤال ۱','مفسری یا کامپایلری؟'],['python-oop','🐍','سؤال ۳','آیا پایتون شیءگرا است؟'],['student-avg','🎓','سؤال جدید','کارنامهٔ دانش‌آموزان و سه معدل برتر']].map(function(c){return '<button type="button" data-p="'+c[0]+'"><i>'+c[1]+'</i><span><b>'+c[2]+'</b><small>'+c[3]+'</small></span></button>'}).join('')
  +'<button type="button" class="x" data-x>انصراف</button></div>';
 document.body.appendChild(ch);
 function showC(o){ch.hidden=!o;if(o)ch.querySelector('button').focus();else btn.focus()}
@@ -1589,6 +1671,75 @@ var Q=[['برای داده‌ٔ بدون تکرار و عملیات اجتماع
 ['تفاوت remove و discard در set چیست؟',['هیچ تفاوتی ندارند','discard اگر عضو نباشد خطا نمی‌دهد','remove سریع‌تر است'],1]];
 Q.forEach(function(q,qi){var w=document.createElement('div');w.className='q';var t=document.createElement('b');t.textContent=(qi+1)+'. '+q[0];w.appendChild(t);q[1].forEach(function(o,oi){var b=document.createElement('button');b.className='btn opt';b.textContent=o;b.onclick=function(){if(w.dataset.d)return;w.dataset.d=1;b.classList.add(oi===q[2]?'ok':'no');if(oi!==q[2])w.querySelectorAll('.opt')[q[2]].classList.add('ok')};w.appendChild(b)});document.getElementById('kq').appendChild(w)});
 (window.PDFQ=window.PDFQ||{}).kq=Q;
+})();</script>
+<script>(function(){
+var $=function(i){return document.getElementById(i)};
+var SRC=['import random','courses = ["Math", "Physics", "English", "Chemistry", "History"]','n = int(input("How many students? "))','students = []','for i in range(1, n + 1):','    name = input("Student name: ")','    random.shuffle(courses)','    c1 = courses[0]','    c2 = courses[1]','    c3 = courses[2]','    g1 = float(input("Grade of " + c1 + ": "))','    g2 = float(input("Grade of " + c2 + ": "))','    g3 = float(input("Grade of " + c3 + ": "))','    total = g1 + g2 + g3','    avg = total / 3','    students.append([avg, i, name, c1, g1, c2, g2, c3, g3, total])','students.sort(reverse=True)','ranks = ["First", "Second", "Third"]','for k in range(3):','    if k < n:','        s = students[k]','        print("===== Rank:", ranks[k], "=====")','        print("Student number:", s[1])','        print("Name:", s[2])','        print(s[3], ":", s[4])','        print(s[5], ":", s[6])','        print(s[7], ":", s[8])','        print("Total:", s[9])','        print("Average:", round(s[0], 2))'];
+var COURSES=['Math','Physics','English','Chemistry','History'],NAMES=['Ali','Sara','Reza','Neda','Hasan','Maryam'];
+var bl=$('tpl');SRC.forEach(function(s,i){var d=document.createElement('div');d.className='ln';var a=document.createElement('i');a.textContent=i+1;var c=document.createElement('span');c.style.whiteSpace='pre';c.textContent=s;d.appendChild(a);d.appendChild(c);bl.appendChild(d)});
+var S=[],k=-1,tm=0;
+function stop(){clearInterval(tm)}
+function clr(){k=-1;S=[];[].forEach.call(bl.children,function(d){d.classList.remove('on','err')});$('tpv').innerHTML='';$('tpb').innerHTML='';$('tpo').textContent=''}
+function py(x){return Number.isInteger(x)?x.toFixed(1):String(x)}
+function rd(x){return py(Number(x.toFixed(2)))}
+function lst(a){return '['+a.map(function(x){return '"'+x+'"'}).join(', ')+']'}
+function rg(){return 8+Math.floor(Math.random()*49)/4}
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}}
+function row(r){return [r[1],r[2],r[3]+', '+r[5]+', '+r[7],py(r[4])+', '+py(r[6])+', '+py(r[8]),py(r[9]),rd(r[0])]}
+function gen(n,NM,G){S=[];var v={},o='',cs=COURSES.slice(),T=[],st0=[],gi=0,hl=0;
+  function st(l,m,h){S.push({l:l,v:JSON.parse(JSON.stringify(v)),m:m,o:o,t:T.map(row),h:h||0})}
+  function cnt(){return '['+T.length+(T.length===1?' record]':' records]')}
+  st(0,'ماژول random را وارد می‌کنیم؛ برای بُر زدن درس‌ها لازمش داریم.');
+  v.courses=lst(cs);st(1,'فهرست پنج درس ساخته شد؛ برای هر دانش‌آموز سه‌تا از آن‌ها را برمی‌داریم.');
+  v.n=n;o+='How many students? '+n+'\n';st(2,'تعداد دانش‌آموزان، '+n+'، خوانده شد.');
+  v.students='[]';st(3,'students یک لیست خالی است؛ رکورد دانش‌آموزها را بعداً داخلش می‌گذاریم.');
+  for(var i=1;i<=n;i++){
+    v.i=i;st(4,'دور '+i+' از '+n+': مقدار i برابر '+i+' شد.');
+    var nm=NM[i-1];v.name='"'+nm+'"';o+='Student name: '+nm+'\n';st(5,'نام دانش‌آموز '+i+' خوانده شد: '+nm+'.');
+    shuffle(cs);v.courses=lst(cs);st(6,'random.shuffle ترتیب درس‌ها را به‌هم زد.');
+    var c=[cs[0],cs[1],cs[2]],gs=[],tot=0;
+    for(var j=0;j<3;j++){v['c'+(j+1)]='"'+c[j]+'"';st(7+j,'c'+(j+1)+' = courses['+j+'] ← '+c[j]+'.')}
+    for(var j=0;j<3;j++){var gt=G?G[gi]:null,g=G?Number(G[gi++]):rg();gs.push(g);v['g'+(j+1)]=py(g);o+='Grade of '+c[j]+': '+(G?gt:py(g))+'\n';st(10+j,'نمرهٔ '+c[j]+' خوانده شد: '+py(g)+'.')}
+    tot=gs[0]+gs[1]+gs[2];v.total=py(tot);st(13,'total = '+py(gs[0])+' + '+py(gs[1])+' + '+py(gs[2])+' = '+py(tot)+'.');
+    var av=tot/3;v.avg=py(av);st(14,'avg = '+py(tot)+' / 3 = '+rd(av)+'.');
+    T.push([av,i,nm,c[0],gs[0],c[1],gs[1],c[2],gs[2],tot]);v.students=cnt();st(15,'رکورد دانش‌آموز '+i+' با معدل '+rd(av)+' (معدل اولِ رکورد است) به انتهای students اضافه شد.',-1)}
+  st(4,'دانش‌آموز دیگری نمانده؛ حلقه تمام شد.');
+  T.sort(function(a,b){return b[0]-a[0]||b[1]-a[1]});v.students=cnt()+' sorted';st(16,'students.sort(reverse=True): رکوردها بر اساس عضو اول، یعنی معدل، از بزرگ به کوچک مرتب شدند.',1);
+  v.ranks='["First", "Second", "Third"]';st(17,'فهرست عنوان رتبه‌ها ساخته شد.');
+  var RK=['First','Second','Third'];
+  for(var q=0;q<3;q++){
+    v.k=q;st(18,'k برابر '+q+' شد (رتبهٔ '+(q+1)+'ام).');
+    st(19,'آیا '+q+' < '+n+'؟ '+(q<n?'بله، این رتبه دانش‌آموز دارد.':'نه، دانش‌آموزی برای این رتبه نیست؛ چیزی چاپ نمی‌شود.'));
+    if(q<n){var r=T[q];v.s='students['+q+'] ← '+r[2];st(20,'s همان رکورد students['+q+'] است: '+r[2]+' با معدل '+rd(r[0])+'.');
+      o+='===== Rank: '+RK[q]+' =====\n';st(21,'عنوان رتبه چاپ شد.');
+      o+='Student number: '+r[1]+'\n';st(22,'شمارهٔ دانش‌آموز (s[1]) چاپ شد.');
+      o+='Name: '+r[2]+'\n';st(23,'نام (s[2]) چاپ شد.');
+      o+=r[3]+' : '+py(r[4])+'\n';st(24,'درس اول و نمره‌اش (s[3] و s[4]) چاپ شد.');
+      o+=r[5]+' : '+py(r[6])+'\n';st(25,'درس دوم و نمره‌اش (s[5] و s[6]) چاپ شد.');
+      o+=r[7]+' : '+py(r[8])+'\n';st(26,'درس سوم و نمره‌اش (s[7] و s[8]) چاپ شد.');
+      o+='Total: '+py(r[9])+'\n';st(27,'مجموع نمره‌ها (s[9]) چاپ شد.');
+      o+='Average: '+rd(r[0])+'\n';st(28,'معدل (s[0]) با دو رقم اعشار چاپ شد؛ کارنامهٔ این نفر کامل است.')}}
+  st(18,'حلقه تمام شد و برنامه پایان یافت.')}
+function show(i){k=i;var s=S[i];[].forEach.call(bl.children,function(d,j){d.classList.toggle('on',j===s.l)});
+  $('tpv').innerHTML=Object.keys(s.v).map(function(a){return '<div><b>'+a+'</b> = '+s.v[a]+'</div>'}).join('');
+  $('tpb').innerHTML=s.t.map(function(r,j){return '<tr'+((s.h===1||(s.h===-1&&j===s.t.length-1))?' class="new"':'')+'>'+r.map(function(c){return '<td>'+String(c).replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</td>'}).join('')+'</tr>'}).join('');
+  $('tpt').textContent=s.m;$('tpo').textContent=s.o;$('tpn').disabled=i>=S.length-1}
+function cv(s){return s.trim().replace(/[۰-۹]/g,function(d){return d.charCodeAt(0)-1776}).replace(/[٠-٩]/g,function(d){return d.charCodeAt(0)-1632})}
+function err(line,msg,out){stop();clr();bl.children[line].classList.add('err');$('tpt').textContent=msg;$('tpo').textContent=out||'';return false}
+function start(){stop();var t=cv($('tpx').value);
+  if(!/^\d{1,3}$/.test(t))return err(2,'خط ۳ خطا داد و برنامه همان‌جا متوقف شد.',"How many students? "+t+"\nValueError: invalid literal for int() with base 10: '"+t+"'");
+  var n=+t;if(n<1||n>6)return err(2,'برای دیدن اجرا، تعداد دانش‌آموزان را بین ۱ تا ۶ بگذارید.');
+  var NM=$('tpm').value.split(/[,،]/).map(function(x){return x.trim()}).filter(function(x){return x});
+  for(var i=0;i<n;i++)if(!NM[i])NM[i]=NAMES[i];
+  var G=null,gt=cv($('tpg').value).replace(/[،,]/g,' ').trim();
+  if(gt){var a=gt.split(/\s+/);
+    if(a.length!==3*n||a.some(function(x){return !/^\d+(\.\d+)?$/.test(x)||+x>20}))return err(10,'برای '+n+' دانش‌آموز دقیقاً '+(3*n)+' نمرهٔ عددی بین ۰ تا ۲۰ لازم است (یا فیلد نمره‌ها را خالی بگذارید).');
+    G=a}
+  clr();gen(n,NM,G);show(0);return true}
+$('tpr').onclick=function(){if(!start())return;tm=setInterval(function(){if(k>=S.length-1)return stop();show(k+1)},420)};
+$('tpn').onclick=function(){stop();if(k<0||!S.length){start();return}if(k<S.length-1)show(k+1)};
+$('tpz').onclick=function(){stop();clr();$('tpn').disabled=false;$('tpt').textContent='تعداد دانش‌آموزان را بنویسید و «اجرا» را بزنید.'};
+[$('tpx'),$('tpm'),$('tpg')].forEach(function(e){e.addEventListener('keydown',function(ev){if(ev.key==='Enter')$('tpr').click()})});
 })();</script>
 </body>
 </html>
