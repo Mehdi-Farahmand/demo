@@ -389,6 +389,7 @@ body{padding-bottom:calc(var(--fh) + env(safe-area-inset-bottom,0px) + 12px)}
 @keyframes n3shine{60%,100%{left:130%}}
 @media(prefers-reduced-motion:reduce){.new3d,.new3d::after{animation:none}}
 .new3d.silver{color:#23262e;background:linear-gradient(180deg,#ffffff 0%,#d9dde6 45%,#9aa1b0 100%);border:1px solid #fff;border-bottom:4px solid #6b7280;box-shadow:0 6px 0 #474d59,0 12px 22px rgba(0,0,0,.45),inset 0 2px 0 rgba(255,255,255,.95),inset 0 -2px 3px rgba(80,88,104,.45);text-shadow:0 1px 0 rgba(255,255,255,.8);animation-delay:-1.3s}
+.new3d.white{color:#2a2f3a;background:linear-gradient(180deg,#ffffff 0%,#f4f6fa 55%,#d3d8e2 100%);border:1px solid #fff;border-bottom:4px solid #aab1c0;box-shadow:0 6px 0 #7d8596,0 12px 22px rgba(0,0,0,.4),inset 0 2px 0 #fff,inset 0 -2px 3px rgba(120,130,150,.35);text-shadow:none;animation-delay:-.7s}
 </style>
 </head>
 <body>
@@ -398,10 +399,7 @@ body{padding-bottom:calc(var(--fh) + env(safe-area-inset-bottom,0px) + 12px)}
 <div class="pick">
 <a class="glass card2 k0" href="#day-9azar"><div class="ct"><span class="ci" aria-hidden="true">🗓️</span><span class="new3d">✦ جلسه جدید</span></div><h3>جزوه روز دوشنبه ۹ آذر ۱۴۰۵</h3><p>پاسخ سؤال کارنامهٔ دانش‌آموزان و سه معدل برتر، با کامپایلر آموزشی و trace.</p><span class="go">ورود به جزوه</span></a>
 <a class="glass card2 k0" href="#today"><div class="ct"><span class="ci" aria-hidden="true">🗓️</span><span class="new3d silver">✦ جلسه قبلی</span></div><h3>جزوه امروز دوشنبه ۲ آذر ۱۴۰۵</h3><p>جزوهٔ منابع و مطالب به‌همراه پاسخ سؤال مبنای ۲ (باینری) با کامپایلر و trace.</p><span class="go">ورود به جزوه امروز</span></a>
-<a class="glass card2 k3" href="#python-course"><div class="ct"><span class="ci" aria-hidden="true">📘</span><span class="tag">جزوه</span></div><h3>جزوه برنامه‌نویسی پایتون: فصل ۱ تا ۳</h3><p>نحو، متغیرها، شرط if، ورودی و خروجی و حلقه for، با شبیه‌ساز تعاملی و پروژه عملی.</p><span class="go">شروع جزوه</span></a>
-<a class="glass card2 k2" href="#compiled-vs-interpreted"><div class="ct"><span class="ci" aria-hidden="true">⚙️</span><span class="tag">سؤال ۱</span></div><h3>زبان‌های برنامه‌نویسی مفسری‌اند یا کامپایلری؟</h3><p>تفاوت دقیق، شبیه‌ساز اجرا، مزایا و معایب و حالت ترکیبی.</p><span class="go">پاسخ را ببین</span></a>
-<a class="glass card2 k1" href="#python-oop"><div class="ct"><span class="ci" aria-hidden="true">🐍</span><span class="tag">سؤال ۳</span></div><h3>آیا پایتون شیءگرا <span style="white-space:nowrap">(Object-Oriented)</span> است؟ چرا؟</h3><p>شیء و کلاس را با مثال‌های دانشگاهی یاد بگیرید و خودتان شیء بسازید.</p><span class="go">پاسخ را ببین</span></a>
-
+<a class="glass card2 k2" href="#session-1"><div class="ct"><span class="ci" aria-hidden="true">📚</span><span class="new3d white">✦ جلسه اول</span></div><h3>جلسه اول</h3><p>جزوه جلسه اول، تفاوت زبان‌های مفسری و کامپایلری، و شیءگرایی در پایتون.</p><span class="go">ورود به جلسه اول</span></a>
 </div></div></div><div class="view" id="v-python-oop"><main>
 <section class="hero">
 <h1>سؤال ۳: آیا پایتون شیءگرا است؟<br>بله، و ساده می‌شود فهمید چرا</h1>
@@ -538,7 +536,7 @@ print(c2.info())   # Physics (4 credits)</pre></details>
 <div class="gl"><div class="glass"><b>سرعت و کنترل سخت‌افزار</b><span>سیستم‌عامل، بازی، نرم‌افزار سنگین: C، C++، Rust</span></div><div class="glass"><b>توسعه سریع</b><span>اسکریپت، وب، تحلیل داده: Python، JavaScript، PHP</span></div><div class="glass"><b>یک برنامه برای چند پلتفرم</b><span>مدل ترکیبی مثل Java</span></div><div class="glass"><b>قاعده طلایی</b><span>هیچ زبانی برای همه پروژه‌ها مناسب نیست؛ نیاز پروژه تعیین‌کننده است.</span></div></div>
 <h2 style="margin-top:34px">خودتان را بسنجید</h2><div class="glass box" id="cq"></div></section>
 </main><footer>منبع: <a href="https://7learn.com/blog/interpreted-and-compiler-languages" target="_blank" rel="noopener" style="color:inherit">سون‌لرن</a>، با تکمیل توضیح درباره بایت‌کد و حالت ترکیبی.</footer></div><div class="view" id="v-python-course"><main>
-<section class="hero"><h1>جزوه برنامه‌نویسی پایتون<br>فصل ۱ تا ۳</h1>
+<section class="hero"><h1>جزوه جلسه اول<br>برنامه‌نویسی پایتون</h1>
 <p class="lead">از اولین print تا حلقه for؛ با مثال، شبیه‌ساز تعاملی، خطاهای رایج و پروژه عملی.</p>
 <div class="row" style="justify-content:center"><a class="btn p" href="#p1">فصل ۱: نحو</a><a class="btn" href="#p2">فصل ۲: عملگرها و if</a><a class="btn" href="#p3">فصل ۳: ورودی و for</a></div></section>
 
@@ -744,6 +742,15 @@ print({1, 2} | {2, 3}, {1, 2} & {2, 3})   # {1, 2, 3} {2}</pre></div></section>
 print(format(13, "b"))     # 1101</pre></div>
 <p class="tip">تمرین: عددهای ۱۰، ۲۵۵ و ۰ را در کامپایلر بالا امتحان کنید.</p></section>
 </main><footer>پاسخ سؤال امروز: تبدیل عدد به مبنای ۲ با تقسیم‌های متوالی بر ۲.</footer></div>
+<div class="view" id="v-session-1"><main>
+<section class="hero"><h1>جلسه اول<br>کلاس پایتون</h1>
+<p class="lead">سه بخش: جزوه جلسه اول، سؤال مفسری و کامپایلری، و سؤال شیءگرایی در پایتون.</p></section>
+<section class="step"><div class="num">۱</div><h2>یکی را انتخاب کنید</h2>
+<div class="pick" style="margin-top:14px">
+<a class="glass card2 k3" href="#python-course"><div class="ct"><span class="ci" aria-hidden="true">📘</span><span class="tag">بخش ۱</span></div><h3>جزوه جلسه اول</h3><p>نحو، متغیرها، شرط if، ورودی و خروجی و حلقه for، با شبیه‌ساز تعاملی و پروژه عملی.</p><span class="go">شروع جزوه</span></a>
+<a class="glass card2 k2" href="#compiled-vs-interpreted"><div class="ct"><span class="ci" aria-hidden="true">⚙️</span><span class="tag">بخش ۲</span></div><h3>زبان‌های برنامه‌نویسی مفسری و کامپایلری</h3><p>تفاوت دقیق، شبیه‌ساز اجرا، مزایا و معایب و حالت ترکیبی.</p><span class="go">پاسخ را ببین</span></a>
+<a class="glass card2 k1" href="#python-oop"><div class="ct"><span class="ci" aria-hidden="true">🐍</span><span class="tag">بخش ۳</span></div><h3>آیا پایتون شیءگرا <span style="white-space:nowrap">(Object-Oriented)</span> است؟ چرا؟</h3><p>شیء و کلاس را با مثال‌های دانشگاهی یاد بگیرید و خودتان شیء بسازید.</p><span class="go">پاسخ را ببین</span></a>
+</div></section></main><footer>جلسه اول</footer></div>
 <div class="view" id="v-day-9azar"><main>
 <section class="hero"><h1>جزوه روز<br>دوشنبه ۹ آذر ۱۴۰۵</h1>
 <p class="lead">یک بخش برای این جلسه: پاسخ سؤال کارنامهٔ دانش‌آموزان و سه معدل برتر.</p></section>
@@ -909,7 +916,7 @@ q[1].forEach(function(o,oi){var b=document.createElement('button');b.className='
 </script>
 <script>(function(){
 var $=function(i){return document.getElementById(i)};
-var V={'home':'home','today':'py','today-notes':'py','today-binary':'py','today-gcd':'py','today-lcm':'py','today-collections':'py','python-oop':'py','compiled-vs-interpreted':'cc','python-course':'py','student-avg':'py','day-9azar':'py'};
+var V={'home':'home','today':'py','today-notes':'py','today-binary':'py','today-gcd':'py','today-lcm':'py','today-collections':'py','python-oop':'py','compiled-vs-interpreted':'cc','python-course':'py','student-avg':'py','day-9azar':'py','session-1':'py'};
 function route(){var h=location.hash.slice(1);if(!V[h])h='home';
 Object.keys(V).forEach(function(k){$('v-'+k).classList.toggle('on',k===h)});
 document.body.dataset.page=V[h];$('back').hidden=h==='home';scrollTo({top:0,behavior:'instant'})}
@@ -1001,7 +1008,7 @@ document.querySelectorAll('#v-python-course .rv').forEach(function(){});
 <button class="btn dk" id="dnext" type="button" aria-label="بخش بعدی"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button></nav>
 <script>(function(){
 var $=function(i){return document.getElementById(i)};
-var LES=[['home','🏠','صفحه اصلی','انتخاب درس'],['today','🗓️','جزوه امروز ۲ آذر','جزوه امروز'],['today-notes','📒','جزوه منابع و مطالب','جزوه امروز'],['today-binary','🔢','مبنای ۲ یک عدد','سؤال امروز'],['today-gcd','➗','ب.م.م دو عدد','سؤال امروز'],['today-lcm','✖️','ک.م.م دو عدد','سؤال امروز'],['today-collections','🧩','لیست، تاپل، دیکشنری، مجموعه','سؤال امروز'],['python-course','📘','جزوه پایتون، فصل ۱ تا ۳','جزوه'],['compiled-vs-interpreted','⚙️','مفسری یا کامپایلری','سؤال ۱'],['python-oop','🐍','شیءگرایی در پایتون','سؤال ۳'],['day-9azar','🗓️','جزوه روز ۹ آذر','جزوه ۹ آذر'],['student-avg','🎓','کارنامه و سه معدل برتر','جزوه ۹ آذر']];
+var LES=[['home','🏠','صفحه اصلی','انتخاب درس'],['today','🗓️','جزوه امروز ۲ آذر','جزوه امروز'],['today-notes','📒','جزوه منابع و مطالب','جزوه امروز'],['today-binary','🔢','مبنای ۲ یک عدد','سؤال امروز'],['today-gcd','➗','ب.م.م دو عدد','سؤال امروز'],['today-lcm','✖️','ک.م.م دو عدد','سؤال امروز'],['today-collections','🧩','لیست، تاپل، دیکشنری، مجموعه','سؤال امروز'],['session-1','1️⃣','جلسه اول','جلسه اول'],['python-course','📘','جزوه جلسه اول','جلسه اول'],['compiled-vs-interpreted','⚙️','مفسری و کامپایلری','جلسه اول'],['python-oop','🐍','آیا پایتون شیءگرا است؟','جلسه اول'],['day-9azar','🗓️','جزوه روز ۹ آذر','جزوه ۹ آذر'],['student-avg','🎓','کارنامه و سه معدل برتر','جزوه ۹ آذر']];
 var secs=[],ci=0,page='home';
 var fa=function(n){return Number(n).toLocaleString('fa-IR')};
 function pg(){var h=location.hash.slice(1);return LES.some(function(l){return l[0]===h})?h:'home'}
@@ -1583,7 +1590,7 @@ async function run(pid){
 /* chooser (home) */
 var ch=el('div');ch.id='pdfchoose';ch.hidden=true;
 ch.innerHTML='<div class="glass pcard" role="dialog" aria-modal="true" aria-labelledby="pct"><h3 id="pct">کدام محتوا را دانلود کنم؟</h3>'
- +[['today-notes','📒','جزوه امروز: منابع و مطالب','دوشنبه ۲ آذر ۱۴۰۵'],['today-binary','🔢','سؤال امروز','مبنای ۲ یک عدد'],['today-gcd','➗','سؤال امروز','ب.م.م دو عدد'],['today-lcm','✖️','سؤال امروز','ک.م.م دو عدد'],['today-collections','🧩','سؤال امروز','لیست، تاپل، دیکشنری، مجموعه'],['python-course','📘','جزوهٔ پایتون','فصل ۱ تا ۳'],['compiled-vs-interpreted','⚙️','سؤال ۱','مفسری یا کامپایلری؟'],['python-oop','🐍','سؤال ۳','آیا پایتون شیءگرا است؟'],['student-avg','🎓','سؤال جدید','کارنامهٔ دانش‌آموزان و سه معدل برتر']].map(function(c){return '<button type="button" data-p="'+c[0]+'"><i>'+c[1]+'</i><span><b>'+c[2]+'</b><small>'+c[3]+'</small></span></button>'}).join('')
+ +[['today-notes','📒','جزوه امروز: منابع و مطالب','دوشنبه ۲ آذر ۱۴۰۵'],['today-binary','🔢','سؤال امروز','مبنای ۲ یک عدد'],['today-gcd','➗','سؤال امروز','ب.م.م دو عدد'],['today-lcm','✖️','سؤال امروز','ک.م.م دو عدد'],['today-collections','🧩','سؤال امروز','لیست، تاپل، دیکشنری، مجموعه'],['python-course','📘','جزوه جلسه اول','برنامه‌نویسی پایتون'],['compiled-vs-interpreted','⚙️','جلسه اول','مفسری و کامپایلری'],['python-oop','🐍','جلسه اول','آیا پایتون شیءگرا است؟'],['student-avg','🎓','سؤال جدید','کارنامهٔ دانش‌آموزان و سه معدل برتر']].map(function(c){return '<button type="button" data-p="'+c[0]+'"><i>'+c[1]+'</i><span><b>'+c[2]+'</b><small>'+c[3]+'</small></span></button>'}).join('')
  +'<button type="button" class="x" data-x>انصراف</button></div>';
 document.body.appendChild(ch);
 function showC(o){ch.hidden=!o;if(o)ch.querySelector('button').focus();else btn.focus()}
