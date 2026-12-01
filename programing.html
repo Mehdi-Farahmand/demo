@@ -383,6 +383,11 @@ body{padding-bottom:calc(var(--fh) + env(safe-area-inset-bottom,0px) + 12px)}
 .cmp tbody tr:nth-child(even) td{background:rgba(127,127,127,.09)}
 .cmp .y{color:var(--ok);font-weight:800}.cmp .n{color:var(--bad);font-weight:800}
 #pdfroot .cmp{min-width:0;font-size:7.6pt;line-height:1.7}#pdfroot .cmp th,#pdfroot .cmp td{padding:5px 6px}#pdfroot .cmp code{font-size:.85em}
+.new3d{display:inline-block;padding:4px 16px;border-radius:999px;font-weight:900;font-size:.85rem;line-height:1.7;color:#3a2400;background:linear-gradient(180deg,#fff3a8 0%,#FFD43B 45%,#f0a500 100%);border:1px solid #fff2b0;border-bottom:4px solid #b36b00;box-shadow:0 6px 0 #7a4700,0 12px 22px rgba(0,0,0,.45),inset 0 2px 0 rgba(255,255,255,.9),inset 0 -2px 3px rgba(179,107,0,.45);text-shadow:0 1px 0 rgba(255,255,255,.7);transform:perspective(300px) rotateX(14deg) rotateZ(-4deg);position:relative;overflow:hidden;animation:n3float 2.6s ease-in-out infinite}
+.new3d::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.85),transparent);transform:skewX(-20deg);animation:n3shine 3s ease-in-out infinite}
+@keyframes n3float{50%{transform:perspective(300px) rotateX(14deg) rotateZ(-4deg) translateY(-4px)}}
+@keyframes n3shine{60%,100%{left:130%}}
+@media(prefers-reduced-motion:reduce){.new3d,.new3d::after{animation:none}}
 </style>
 </head>
 <body>
@@ -390,11 +395,12 @@ body{padding-bottom:calc(var(--fh) + env(safe-area-inset-bottom,0px) + 12px)}
 <h1>کلاس پایتون دانشگاه <span style="white-space:nowrap">مهاجر |</span> استاد مجید جان‌نثاری</h1>
 <p class="lead">یکی را انتخاب کنید و وارد درس تعاملی‌اش شوید. هر درس تم و رنگ خودش را دارد.</p>
 <div class="pick">
+<a class="glass card2 k0" href="#day-9azar"><div class="ct"><span class="ci" aria-hidden="true">🗓️</span><span class="new3d">✦ جلسه جدید</span></div><h3>جزوه روز دوشنبه ۹ آذر ۱۴۰۵</h3><p>پاسخ سؤال کارنامهٔ دانش‌آموزان و سه معدل برتر، با کامپایلر آموزشی و trace.</p><span class="go">ورود به جزوه</span></a>
 <a class="glass card2 k0" href="#today"><div class="ct"><span class="ci" aria-hidden="true">🗓️</span><span class="tag">امروز · جدید</span></div><h3>جزوه امروز دوشنبه ۲ آذر ۱۴۰۵</h3><p>جزوهٔ منابع و مطالب به‌همراه پاسخ سؤال مبنای ۲ (باینری) با کامپایلر و trace.</p><span class="go">ورود به جزوه امروز</span></a>
 <a class="glass card2 k3" href="#python-course"><div class="ct"><span class="ci" aria-hidden="true">📘</span><span class="tag">جزوه</span></div><h3>جزوه برنامه‌نویسی پایتون: فصل ۱ تا ۳</h3><p>نحو، متغیرها، شرط if، ورودی و خروجی و حلقه for، با شبیه‌ساز تعاملی و پروژه عملی.</p><span class="go">شروع جزوه</span></a>
 <a class="glass card2 k2" href="#compiled-vs-interpreted"><div class="ct"><span class="ci" aria-hidden="true">⚙️</span><span class="tag">سؤال ۱</span></div><h3>زبان‌های برنامه‌نویسی مفسری‌اند یا کامپایلری؟</h3><p>تفاوت دقیق، شبیه‌ساز اجرا، مزایا و معایب و حالت ترکیبی.</p><span class="go">پاسخ را ببین</span></a>
 <a class="glass card2 k1" href="#python-oop"><div class="ct"><span class="ci" aria-hidden="true">🐍</span><span class="tag">سؤال ۳</span></div><h3>آیا پایتون شیءگرا <span style="white-space:nowrap">(Object-Oriented)</span> است؟ چرا؟</h3><p>شیء و کلاس را با مثال‌های دانشگاهی یاد بگیرید و خودتان شیء بسازید.</p><span class="go">پاسخ را ببین</span></a>
-<a class="glass card2 k3" href="#day-9azar"><div class="ct"><span class="ci" aria-hidden="true">🗓️</span><span class="tag">جدید</span></div><h3>جزوه روز دوشنبه ۹ آذر ۱۴۰۵</h3><p>پاسخ سؤال کارنامهٔ دانش‌آموزان و سه معدل برتر، با کامپایلر آموزشی و trace.</p><span class="go">ورود به جزوه</span></a>
+
 </div></div></div><div class="view" id="v-python-oop"><main>
 <section class="hero">
 <h1>سؤال ۳: آیا پایتون شیءگرا است؟<br>بله، و ساده می‌شود فهمید چرا</h1>
