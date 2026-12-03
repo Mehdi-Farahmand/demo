@@ -455,6 +455,9 @@ body{padding-bottom:calc(var(--fh) + env(safe-area-inset-bottom,0px) + 12px)}
 .tm-row.lo{color:var(--tg)}.tm-row.hi{color:var(--ty)}
 .tm-row .n{justify-self:end;direction:ltr}
 .tm-sep{border-top:1px dashed #38404a;margin:2px 0}
+.tm-code{color:#ffd479;white-space:pre}
+.tm-learn{direction:rtl;font:700 .85rem 'Vazirmatn',system-ui,sans-serif!important;background:linear-gradient(135deg,#ffd479,#f2a63b)!important;color:#1b1305!important;border-color:transparent!important}
+.tm-learn[hidden]{display:none}
 .tm-chips{margin-top:8px;display:flex;flex-wrap:wrap;gap:8px}
 .tm-chip{font:600 .82rem ui-monospace,Consolas,monospace;direction:ltr;padding:6px 14px;border-radius:var(--r-pill,22px);border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:inherit;cursor:pointer}
 @media(max-width:560px){.tm{font-size:.8rem}.tm-row.t5{grid-template-columns:2.4ch minmax(0,1fr) minmax(0,1fr) max-content;gap:0 8px;margin-bottom:4px}.tm-row.t5>:nth-child(2){grid-column:2/-1}.tm-row.t5>:nth-child(3){grid-column:2;grid-row:2}.tm-row.t5>:nth-child(4){grid-column:3;grid-row:2}.tm-row.t5>:nth-child(5){grid-column:4;grid-row:2}.tm-row.t5>:nth-child(1){grid-row:1}}
@@ -1035,8 +1038,8 @@ def ask_yes(prompt):
         while True:                      # حلقهٔ مدل‌های همین شرکت
             model = ask_text("مدل: ")
             price = ask_int("قیمت (تومان): ")
-            parts.append({"name": name, "company": company,
-                          "model": model, "price": price})
+            part = {"name": name, "company": company, "model": model, "price": price}
+            parts.append(part)
             if not ask_yes("مدل دیگری از همین شرکت؟ (y/n): "):
                 break                    # فقط از حلقهٔ داخلی بیرون
         if not ask_yes("شرکت دیگری برای همین قطعه؟ (y/n): "):
@@ -1083,8 +1086,8 @@ def read_part(parts):
         while True:
             model = ask_text("مدل: ")
             price = ask_int("قیمت (تومان): ")
-            parts.append({"name": name, "company": company,
-                          "model": model, "price": price})
+            part = {"name": name, "company": company, "model": model, "price": price}
+            parts.append(part)
             if not ask_yes("مدل دیگری از همین شرکت؟ (y/n): "):
                 break
         if not ask_yes("شرکت دیگری برای همین قطعه؟ (y/n): "):
@@ -1104,14 +1107,14 @@ print("\nلیست مرتب‌شده بر اساس قیمت:")
 for i, p in enumerate(parts, start=1):
     print(f"{i}. {p['name']} | {p['company']} | {p['model']} | {p['price']:,} تومان")</pre></div></section>
 <section class="step rv" id="cp8"><div class="num">۸</div><h2>ترمینال تعاملی: خودت اجرا کن</h2>
-<p class="txt">این یک شبیه‌ساز ترمینال است که همین برنامه را (با جاوااسکریپت) اجرا می‌کند. روی آن بزنید و بنویسید <code>help</code>. با <b>↑ و ↓</b> تاریخچهٔ دستورها را ببینید و با <b>Ctrl+C</b> برنامه را متوقف کنید.</p>
+<p class="txt">این یک شبیه‌ساز ترمینال است که همین برنامه را (با جاوااسکریپت) اجرا می‌کند. روی آن بزنید و بنویسید <code>help</code>. با <b>↑ و ↓</b> تاریخچهٔ دستورها را ببینید و با <b>Ctrl+C</b> برنامه را متوقف کنید. دکمهٔ <b>«آموزش نوشتن کد پایتون»</b> زیر ترمینال، همین برنامه را خط‌به‌خط به شما یاد می‌دهد و خودتان آن را تایپ می‌کنید.</p>
 <div class="tm" id="tm" dir="ltr">
 <div class="tm-bar"><span class="tm-ttl">C:\Windows\System32\cmd.exe</span><span class="tm-ctl"><i>&#8212;</i><i>&#9633;</i><i>&#10005;</i></span></div>
 <div class="tm-out" id="tmo" aria-live="polite"></div>
 <div class="tm-in" id="tmi" dir="auto" hidden><span class="tm-p" id="tmp"></span><span class="tm-t" id="tmt"></span><span class="tm-cur"></span></div>
 <input id="tmx" class="tm-x" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send" aria-label="ورودی ترمینال" readonly>
 </div>
-<div class="chips tm-chips" id="tmc"><button type="button" class="tm-chip" data-c="help">help</button><button type="button" class="tm-chip" data-c="python parts.py">python parts.py</button><button type="button" class="tm-chip" data-c="show">show</button><button type="button" class="tm-chip" data-c="clear">clear</button></div><h3 class="sh">ورودی نمونه برای تست</h3><div class="glass box"><pre>تعداد قطعه‌ها:        2
+<div class="chips tm-chips" id="tmc"><button type="button" class="tm-chip tm-learn" data-c="learn">آموزش نوشتن کد پایتون</button><button type="button" class="tm-chip tm-learn tm-hint" id="tmh" hidden>کمک (Tab)</button><button type="button" class="tm-chip" data-c="help">help</button><button type="button" class="tm-chip" data-c="python parts.py">python parts.py</button><button type="button" class="tm-chip" data-c="show">show</button><button type="button" class="tm-chip" data-c="clear">clear</button></div><h3 class="sh">ورودی نمونه برای تست</h3><div class="glass box"><pre>تعداد قطعه‌ها:        2
 نام قطعه:              دوراهی سرسیلندر رانا
 شرکت سازنده:          ایرانی‌خودرو
 مدل:                    مدل ساده       قیمت: 850000    مدل دیگر؟ y
@@ -2349,6 +2352,7 @@ inp.addEventListener('keydown',function(e){
     return;
   }
   if(k==='ArrowLeft'||k==='ArrowRight'||k==='Home'||k==='End')e.preventDefault();
+  if(k==='Tab'&&expectLine!==null){e.preventDefault();fillHint()}
 });
 box.addEventListener('focusin',function(){box.dataset.f='1'});
 box.addEventListener('click',function(e){if(e.target.closest('.tm-chip'))return;inp.focus({preventScroll:true})});
@@ -2401,12 +2405,75 @@ async function program(){
   }
   running=false;
 }
+
+/* ===== guided "write the code" tutor ===== */
+var expectLine=null,SRC='';
+var TUT=[
+ {t:'۱) ask_text: جواب خالی قبول نیست',s:'while True تا رسیدن به return تکرار می‌شود؛ strip() فاصله‌های اضافه را برمی‌دارد.',c:[
+  ['def ask_text(prompt):'],['    while True:'],['        text = input(prompt).strip()'],['        if text:'],['            return text'],['        print("این بخش نمی‌تواند خالی باشد.")',1]]},
+ {t:'۲) ask_int: فقط عدد بزرگ‌تر از صفر',s:'isdigit() یعنی فقط رقم است؛ int() آن را به عدد تبدیل می‌کند.',c:[
+  ['def ask_int(prompt):'],['    while True:'],['        text = input(prompt).strip()'],['        if text.isdigit() and int(text) > 0:'],['            return int(text)'],['        print("عدد معتبر (بزرگ‌تر از صفر) وارد کنید.")',1]]},
+ {t:'۳) ask_yes: فقط y یعنی بله',s:'مقایسه با "y" درست یا غلط (True/False) برمی‌گرداند.',c:[
+  ['def ask_yes(prompt):'],['    return input(prompt).strip().lower() == "y"']]},
+ {t:'۴) read_part: قطعه، شرکت، مدل، قیمت',s:'حلقهٔ بیرونی شرکت‌ها، حلقهٔ داخلی مدل‌های همان شرکت. break فقط از نزدیک‌ترین حلقه بیرون می‌آید.',c:[
+  ['def read_part(parts):'],['    name = ask_text("نام قطعه: ")',1],['    while True:'],['        company = ask_text("شرکت سازنده: ")',1],['        while True:'],['            model = ask_text("مدل: ")',1],['            price = ask_int("قیمت (تومان): ")',1],
+  ['            part = {"name": name, "company": company, "model": model, "price": price}'],['            parts.append(part)'],['            if not ask_yes("مدل دیگری از همین شرکت؟ (y/n): "):',1],['                break'],['        if not ask_yes("شرکت دیگری برای همین قطعه؟ (y/n): "):',1],['            break']]},
+ {t:'۵) برنامهٔ اصلی',s:'اول تعداد را می‌پرسیم، بعد تا وقتی y بزنند، قطعهٔ دیگری اضافه می‌کنیم.',c:[
+  ['parts = []'],['n = ask_int("تعداد قطعه‌ها: ")',1],['for _ in range(n):'],['    read_part(parts)'],['while ask_yes("قطعه‌ی دیگری اضافه شود؟ (y/n): "):',1],['    read_part(parts)']]},
+ {t:'۶) مرتب‌سازی با sort و چاپ',s:'key=lambda p: p["price"] یعنی بر اساس قیمت؛ پیش‌فرض از کم به زیاد است.',c:[
+  ['parts.sort(key=lambda p: p["price"])'],['print("\\nلیست مرتب‌شده بر اساس قیمت:")',1],['for i, p in enumerate(parts, start=1):'],['    print(f"{i}. {p[\'name\']} | {p[\'company\']} | {p[\'model\']} | {p[\'price\']:,} تومان")']]}
+];
+SRC=TUT.map(function(st){return st.c.map(function(l){return l[0]}).join('\n')}).join('\n\n\n');
+function norm(s,loose){
+  s=digits(s).replace(/\u200c/g,'').replace(/\u064A/g,'\u06CC').replace(/\u0643/g,'\u06A9').replace(/[\u201C\u201D\u201E\u201F]/g,'"').replace(/[\u2018\u2019]/g,"'");
+  s=s.trim().replace(/'/g,'"');
+  if(loose)s=s.replace(/"[^"]*"/g,'""');
+  return s.replace(/\s+/g,' ').replace(/ ?([=(),:\[\]{}<>+\-*\/%.!]) ?/g,'$1');
+}
+function lead(s){return s.replace(/\t/g,'    ').match(/^ */)[0].length}
+function setHint(v){expectLine=v;$('tmh').hidden=(v===null)}
+function fillHint(){if(expectLine!==null&&pend&&!busy){inp.value=expectLine;mirror();inp.focus({preventScroll:true})}}
+async function learn(){
+  running=true;var total=0,k=0;TUT.forEach(function(s){total+=s.c.length});
+  try{
+    await print('آموزش نوشتن کد: خط زرد را عیناً بنویس و Enter بزن.','tm-ok');
+    await print('Tab = پر کردن خط · skip = رد شدن · exit = خروج','tm-dim');
+    await print('متن داخل کوتیشن در پرامپت‌ها آزاد است، ولی تورفتگی (فاصله‌ی اول خط) باید درست باشد.','tm-dim');
+    for(var si=0;si<TUT.length;si++){
+      var st=TUT[si];
+      await print('');await print('['+(si+1)+'/'+TUT.length+']  '+st.t,'tm-ok');await print(st.s,'tm-dim');
+      for(var li=0;li<st.c.length;li++){
+        var exp=st.c[li][0],loose=!!st.c[li][1];k++;
+        await print(exp,'tm-code',true);
+        for(;;){
+          setHint(exp);
+          var v=await ask('>>> ','q',true);setHint(null);
+          var t=v.trim().toLowerCase();
+          if(t==='exit')throw 'quit';
+          if(t==='skip'){await print('(رد شد)','tm-dim',true);break}
+          if(norm(v,loose)!==norm(exp,loose)){await print('با خط زرد یکی نیست. دوباره بنویس یا Tab بزن.','tm-err',true);continue}
+          if(lead(v)!==lead(exp)){await print('تورفتگی درست نیست: این خط باید '+lead(exp)+' فاصله‌ی اول داشته باشد.','tm-err',true);continue}
+          break;
+        }
+      }
+    }
+    await print('');
+    await print('✔ آفرین! کد کامل را نوشتی ('+total+' خط).','tm-ok');
+    await print('حالا بنویس python parts.py تا اجرایش کنی؛ با type parts.py هم کد کامل را می‌بینی.','tm-dim');
+  }catch(e){
+    setHint(null);
+    if(e==='quit'){await print('آموزش متوقف شد. هر وقت خواستی دوباره learn بزن.','tm-dim')}
+    else if(e==='int'){await print('^C','tm-err',true);await print('آموزش متوقف شد.','tm-dim')}
+    else throw e;
+  }
+  running=false;
+}
 async function exec(c){
   var t=c.trim(),l=t.toLowerCase();if(!t)return;
   if(hist[hist.length-1]!==t)hist.push(t);hi=hist.length;
   if(l==='help'||l==='?'||l==='/?'){
     await print('دستورهای موجود:');
-    var H=[['python parts.py','اجرای برنامهٔ ثبت قطعات'],['show','نمایش آخرین جدول مرتب‌شده'],['dir','فهرست فایل‌ها'],['clear | cls','پاک کردن صفحه'],['help','همین راهنما'],['↑  ↓','تاریخچهٔ دستورها'],['Ctrl+C','توقف برنامه']];
+    var H=[['python parts.py','اجرای برنامهٔ ثبت قطعات'],['show','نمایش آخرین جدول مرتب‌شده'],['dir','فهرست فایل‌ها'],['clear | cls','پاک کردن صفحه'],['learn','آموزش نوشتن کد، خط‌به‌خط'],['type parts.py','نمایش کد کامل'],['Tab','پر کردن خط در آموزش'],['help','همین راهنما'],['↑  ↓','تاریخچهٔ دستورها'],['Ctrl+C','توقف برنامه']];
     for(var i=0;i<H.length;i++){var r=cells('t2',H[i]);r.firstChild.className='tm-key';snd(0);if(!reduce)await sleep(70)}
     return;
   }
@@ -2415,6 +2482,8 @@ async function exec(c){
     await print(' Directory of C:\\parts','tm-dim');await print('');
     await print('2025-12-01  09:00             1,284  parts.py');await print('               1 File(s)','tm-dim');return;
   }
+  if(l==='learn'||l==='tutorial'){await learn();return}
+  if(l==='type parts.py'||l==='type'){var ls=SRC.split('\n');for(var q=0;q<ls.length;q++){var cl=line('tm-code');cl.textContent=ls[q]||'\u00a0'}down();return}
   if(l==='show'){
     if(!last.length){await print('هنوز داده‌ای ثبت نشده. اول python parts.py را اجرا کنید.','tm-err');return}
     await table(last,true);return;
@@ -2433,14 +2502,16 @@ async function shell(){
   }
 }
 chips.addEventListener('click',function(e){
-  var b=e.target.closest('.tm-chip');if(!b||busy||!pend||pend.kind!=='sh')return;
+  var b=e.target.closest('.tm-chip');if(!b)return;
+  if(b.id==='tmh'){fillHint();return}
+  if(busy||!pend||pend.kind!=='sh')return;
   box.dataset.f='1';inp.value=b.dataset.c;mirror();submit();inp.focus({preventScroll:true});
 });
 (async function(){
   await print('Class Terminal [Version 1.0]','tm-dim',true);
   await print('Mohajer University \u00B7 Python class','tm-dim',true);
   await print('');
-  await print('برای شروع بنویسید: help','tm-ok',true);
+  await print('برای شروع بنویسید: help   |   آموزش کد: learn','tm-ok',true);
   await print('');
   shell();
 })();
