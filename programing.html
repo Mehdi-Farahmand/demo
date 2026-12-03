@@ -437,7 +437,7 @@ body{padding-bottom:calc(var(--fh) + env(safe-area-inset-bottom,0px) + 12px)}
 .tm{--tg:#7ee787;--tc:#79c0ff;--ty:#f2cc60;--tr:#ff7b72;--td:#7d8590;position:relative;margin:18px 0 10px;border-radius:var(--r-md,20px);overflow:hidden;background:#0c0c10;color:#d6deeb;border:1px solid rgba(255,255,255,.14);box-shadow:0 18px 40px -18px rgba(0,0,0,.6);font:500 .92rem/1.75 ui-monospace,"Cascadia Mono",Consolas,"Courier New",monospace,'Vazirmatn',sans-serif;cursor:text;text-align:left}
 .tm-bar{display:flex;align-items:center;justify-content:space-between;padding:7px 12px;background:#1b1b22;color:#aab;font-size:.74rem;border-bottom:1px solid rgba(255,255,255,.08);user-select:none}
 .tm-ctl i{font-style:normal;display:inline-block;width:26px;text-align:center;opacity:.7}
-.tm-out{height:min(58vh,430px);overflow-y:auto;padding:12px 14px 4px;scrollbar-width:thin;scrollbar-color:#333 transparent}
+.tm-out{height:min(58vh,430px);overflow:auto;padding:12px 14px 4px;scrollbar-width:thin;scrollbar-color:#333 transparent}
 .tm-l{white-space:pre-wrap;overflow-wrap:anywhere;min-height:1.75em}
 .tm-in{position:relative;padding:0 14px 14px;white-space:pre-wrap;overflow-wrap:anywhere}
 .tm-in[hidden]{display:none}
@@ -449,7 +449,7 @@ body{padding-bottom:calc(var(--fh) + env(safe-area-inset-bottom,0px) + 12px)}
 .tm-x{position:absolute;left:0;bottom:0;width:100%;height:40px;opacity:0;pointer-events:none;font-size:16px;border:0;background:transparent;color:transparent;caret-color:transparent}
 .tm-dim{color:var(--td)}.tm-ok{color:var(--tg)}.tm-err{color:var(--tr)}.tm-key{color:var(--ty)}
 .tm-row{display:grid;gap:0 14px;align-items:baseline}
-.tm-row.t4{grid-template-columns:2.4ch minmax(0,1.7fr) minmax(0,1fr) max-content}
+.tm-row.t5{grid-template-columns:2.4ch minmax(0,1.5fr) minmax(0,1fr) minmax(0,.9fr) max-content}
 .tm-row.t2{grid-template-columns:minmax(0,15ch) minmax(0,1fr)}
 .tm-row.h{color:var(--tc);font-weight:700}
 .tm-row.lo{color:var(--tg)}.tm-row.hi{color:var(--ty)}
@@ -457,7 +457,7 @@ body{padding-bottom:calc(var(--fh) + env(safe-area-inset-bottom,0px) + 12px)}
 .tm-sep{border-top:1px dashed #38404a;margin:2px 0}
 .tm-chips{margin-top:8px;display:flex;flex-wrap:wrap;gap:8px}
 .tm-chip{font:600 .82rem ui-monospace,Consolas,monospace;direction:ltr;padding:6px 14px;border-radius:var(--r-pill,22px);border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:inherit;cursor:pointer}
-@media(max-width:560px){.tm{font-size:.8rem}.tm-row.t4{gap:0 8px}}
+@media(max-width:560px){.tm{font-size:.8rem}.tm-row.t5{grid-template-columns:2.4ch minmax(0,1fr) minmax(0,1fr) max-content;gap:0 8px;margin-bottom:4px}.tm-row.t5>:nth-child(2){grid-column:2/-1}.tm-row.t5>:nth-child(3){grid-column:2;grid-row:2}.tm-row.t5>:nth-child(4){grid-column:3;grid-row:2}.tm-row.t5>:nth-child(5){grid-column:4;grid-row:2}.tm-row.t5>:nth-child(1){grid-row:1}}
 @media(prefers-reduced-motion:reduce){.tm-cur{animation:none}}
 </style>
 </head>
@@ -987,23 +987,24 @@ print(sorted(x for x in data if x is not None))   # [1.1, 3.3]  (None را حذ�
 <section class="hero"><h1>مسئله: ثبت قطعات خودرو<br>و مرتب‌سازی بر اساس قیمت</h1>
 <p class="lead">قدم‌به‌قدم می‌نویسیمش: ورودی گرفتن، ساختن لیستی از دیکشنری‌ها، حلقه‌ها و در آخر <code>sort</code> با <code>key</code>. آخر صفحه هم یک ترمینال واقعی‌نما هست که خودت برنامه را اجرا می‌کنی.</p>
 <div class="chips"><span>list</span><span>dict</span><span>input()</span><span>while / for</span><span>sort(key=)</span></div>
-<p class="lead" style="margin:18px 0"><b>پاسخ کوتاه:</b> هر ردیف را یک دیکشنری <code>{"name", "company", "price"}</code> می‌گیریم، همه را در یک لیست می‌ریزیم و آخر با <code>parts.sort(key=lambda p: p["price"])</code> مرتب می‌کنیم.</p><a class="btn p" href="#cp1">شروع کنیم</a></section>
+<p class="lead" style="margin:18px 0"><b>پاسخ کوتاه:</b> هر ردیف را یک دیکشنری <code>{"name", "company", "model", "price"}</code> می‌گیریم، همه را در یک لیست می‌ریزیم و آخر با <code>parts.sort(key=lambda p: p["price"])</code> مرتب می‌کنیم.</p><a class="btn p" href="#cp1">شروع کنیم</a></section>
 <section class="step rv" id="cp1"><div class="num">۱</div><h2>صورت مسئله</h2>
 <p class="txt">برنامه‌ای بنویسید که چند قطعهٔ خودرو را از کاربر بگیرد:</p>
 <div class="glass box"><ul style="margin:0;padding-inline-start:20px;line-height:2.2">
 <li>اول <b>تعداد قطعه‌ها</b> (یک یا چند) پرسیده شود.</li>
-<li>برای هر قطعه: <b>نام قطعه</b> (مثلاً «دوراهی سرسیلندر رانا» یا «سه‌راهی سرسیلندر تیبا / پژو پارس»)، <b>نام شرکت سازنده</b> و <b>قیمت</b>.</li>
-<li>یک قطعه می‌تواند <b>چند مدل از چند شرکت</b> داشته باشد (مثلاً یک قطعهٔ ۲۰۶ از ۴ شرکت).</li>
+<li>برای هر قطعه: <b>نام قطعه</b> (مثلاً «دوراهی سرسیلندر رانا» یا «سه‌راهی سرسیلندر تیبا / پژو پارس»)، <b>نام شرکت سازنده</b>، <b>مدل</b> و <b>قیمت</b>.</li>
+<li>یک قطعه می‌تواند <b>چند شرکت</b> داشته باشد و هر شرکت هم <b>چند مدل</b> (مثلاً یک قطعهٔ ۲۰۶ از ۴ شرکت). مدل جدا پرسیده می‌شود.</li>
+<li>بعد از هر مدل و بعد از هر شرکت، با <code>y/n</code> می‌پرسیم ادامه بدهیم یا نه، تا برنامه بی‌دلیل ادامه پیدا نکند.</li>
 <li>در پایان، همان لیست با <code>sort</code> از <b>کمترین به بیشترین قیمت</b> نمایش داده شود.</li>
-</ul></div><h3 class="sh">نمونهٔ خروجی</h3><div class="glass box"><pre>1. قطعه ۲۰۶ | پارس‌خودرو | 450,000 تومان
-2. دوراهی سرسیلندر رانا | سایپا یدک | 790,000 تومان
-3. دوراهی سرسیلندر رانا | ایرانی‌خودرو | 850,000 تومان
-4. سه‌راهی سرسیلندر تیبا | کروز | 1,200,000 تومان</pre></div></section>
+</ul></div><h3 class="sh">نمونهٔ خروجی</h3><div class="glass box"><pre>1. دوراهی سرسیلندر رانا | سایپا یدک | مدل ساده | 790,000 تومان
+2. دوراهی سرسیلندر رانا | ایرانی‌خودرو | مدل ساده | 850,000 تومان
+3. دوراهی سرسیلندر رانا | ایرانی‌خودرو | مدل فلزی | 920,000 تومان
+4. سه‌راهی سرسیلندر تیبا | کروز | مدل استاندارد | 1,200,000 تومان</pre></div></section>
 <section class="step rv" id="cp2"><div class="num">۲</div><h2>ایدهٔ حل: ساختار داده</h2>
-<p class="txt">برای هر «ردیف» سه چیز داریم: نام، شرکت و قیمت. بهترین ظرف برای سه چیز با اسم، <b>دیکشنری</b> است و برای چند ردیف، <b>لیست</b>. اگر یک قطعه از چند شرکت باشد، همان نام قطعه در چند ردیف تکرار می‌شود، پس هر ردیف یک «قطعه + شرکت + قیمت» است.</p><div class="glass box"><pre>parts = [
-    {"name": "قطعه ۲۰۶",              "company": "پارس‌خودرو",   "price": 450000},
-    {"name": "دوراهی سرسیلندر رانا",  "company": "ایرانی‌خودرو", "price": 850000},
-    {"name": "دوراهی سرسیلندر رانا",  "company": "سایپا یدک",    "price": 790000},
+<p class="txt">برای هر «ردیف» چهار چیز داریم: نام، شرکت، مدل و قیمت. بهترین ظرف برای چند چیز با اسم، <b>دیکشنری</b> است و برای چند ردیف، <b>لیست</b>. اگر یک قطعه چند شرکت یا چند مدل داشته باشد، نام قطعه (و شرکت) در چند ردیف تکرار می‌شود، پس هر ردیف یک «قطعه + شرکت + مدل + قیمت» است.</p><div class="glass box"><pre>parts = [
+    {"name": "قطعه ۲۰۶", "company": "پارس‌خودرو", "model": "مدل ساده", "price": 450000},
+    {"name": "قطعه ۲۰۶", "company": "پارس‌خودرو", "model": "مدل فلزی", "price": 520000},
+    {"name": "قطعه ۲۰۶", "company": "کروز",       "model": "مدل ساده", "price": 480000},
 ]
 print(parts[0]["price"])     # 450000
 print(len(parts))            # 3</pre></div><p class="tip" style="margin-top:14px">💡 قیمت را حتماً <b>عدد</b> (<code>int</code>) نگه دارید، نه رشته؛ وگرنه <code>"1200000"</code> قبل از <code>"450000"</code> مرتب می‌شود (مرتب‌سازی حروفی).</p></section>
@@ -1026,15 +1027,20 @@ def ask_int(prompt):
 
 def ask_yes(prompt):
     return input(prompt).strip().lower() == "y"   # فقط y یعنی «بله»</pre></div><p class="tip" style="margin-top:14px">🔁 <code>return</code> هم جواب را برمی‌گرداند و هم حلقهٔ <code>while True</code> را تمام می‌کند.</p></section>
-<section class="step rv" id="cp4"><div class="num">۴</div><h2>گام ۲: خواندن یک قطعه (با چند شرکت)</h2>
-<p class="txt">نام قطعه را <b>یک بار</b> می‌پرسیم. بعد در یک حلقه، شرکت و قیمت می‌گیریم و یک دیکشنری به لیست اضافه می‌کنیم. اگر کاربر برای همین قطعه مدل دیگری هم دارد، حلقه یک دور دیگر می‌چرخد، وگرنه <code>break</code> می‌زنیم.</p><div class="glass box"><pre>def read_part(parts):
+<section class="step rv" id="cp4"><div class="num">۴</div><h2>گام ۲: خواندن یک قطعه (چند شرکت، هر شرکت چند مدل)</h2>
+<p class="txt">نام قطعه را <b>یک بار</b> می‌پرسیم. حلقهٔ بیرونی برای <b>شرکت</b> است و حلقهٔ داخلی برای <b>مدل‌های همان شرکت</b>. بعد از هر مدل می‌پرسیم «مدل دیگری از همین شرکت؟»؛ اگر جواب <code>y</code> نبود از حلقهٔ داخلی بیرون می‌آییم و می‌پرسیم «شرکت دیگری برای همین قطعه؟». این دو سؤال باعث می‌شود وقتی کار تمام شد، برنامه بیهوده ادامه پیدا نکند.</p><div class="glass box"><pre>def read_part(parts):
     name = ask_text("نام قطعه: ")
-    while True:
+    while True:                          # حلقهٔ شرکت‌ها
         company = ask_text("شرکت سازنده: ")
-        price = ask_int("قیمت (تومان): ")
-        parts.append({"name": name, "company": company, "price": price})
-        if not ask_yes("مدل/شرکت دیگری برای همین قطعه؟ (y/n): "):
-            break                    # از حلقه بیرون</pre></div><p class="tip" style="margin-top:14px">📌 لیست <b>قابل تغییر</b> است؛ پس <code>parts.append(...)</code> همان لیست بیرونی را عوض می‌کند و لازم نیست چیزی <code>return</code> شود.</p></section>
+        while True:                      # حلقهٔ مدل‌های همین شرکت
+            model = ask_text("مدل: ")
+            price = ask_int("قیمت (تومان): ")
+            parts.append({"name": name, "company": company,
+                          "model": model, "price": price})
+            if not ask_yes("مدل دیگری از همین شرکت؟ (y/n): "):
+                break                    # فقط از حلقهٔ داخلی بیرون
+        if not ask_yes("شرکت دیگری برای همین قطعه؟ (y/n): "):
+            break                        # از حلقهٔ شرکت‌ها بیرون</pre></div><p class="tip" style="margin-top:14px">📌 لیست <b>قابل تغییر</b> است؛ پس <code>parts.append(...)</code> همان لیست بیرونی را عوض می‌کند و لازم نیست چیزی <code>return</code> شود.</p></section>
 <section class="step rv" id="cp5"><div class="num">۵</div><h2>گام ۳: برنامهٔ اصلی</h2>
 <p class="txt">اول تعداد قطعه‌ها را می‌پرسیم و با <code>for</code> همان‌قدر <code>read_part</code> صدا می‌زنیم. بعد تا وقتی کاربر <code>y</code> بزند، «قطعهٔ دیگری» اضافه می‌کنیم. (<code>_</code> یعنی شمارندهٔ حلقه را لازم نداریم.)</p><div class="glass box"><pre>parts = []
 n = ask_int("تعداد قطعه‌ها: ")
@@ -1048,7 +1054,7 @@ while ask_yes("قطعه‌ی دیگری اضافه شود؟ (y/n): "):
 
 print("\nلیست مرتب‌شده بر اساس قیمت:")
 for i, p in enumerate(parts, start=1):
-    print(f"{i}. {p['name']} | {p['company']} | {p['price']:,} تومان")</pre></div><p class="tip" style="margin-top:14px">⚖️ اگر دو قطعه قیمت یکسان داشته باشند، ترتیب ورودشان حفظ می‌شود (<code>sort</code> پایدار است). برای گران‌ترین‌ها اول: <code>reverse=True</code>.</p></section>
+    print(f"{i}. {p['name']} | {p['company']} | {p['model']} | {p['price']:,} تومان")</pre></div><p class="tip" style="margin-top:14px">⚖️ اگر دو قطعه قیمت یکسان داشته باشند، ترتیب ورودشان حفظ می‌شود (<code>sort</code> پایدار است). برای گران‌ترین‌ها اول: <code>reverse=True</code>.</p></section>
 <section class="step rv" id="cp7"><div class="num">۷</div><h2>کد کامل</h2>
 <p class="txt">همهٔ گام‌ها کنار هم. آن را در فایل <code>parts.py</code> بگذارید و با <code>python parts.py</code> اجرا کنید.</p><div class="glass box"><pre>def ask_text(prompt):
     while True:
@@ -1074,9 +1080,14 @@ def read_part(parts):
     name = ask_text("نام قطعه: ")
     while True:
         company = ask_text("شرکت سازنده: ")
-        price = ask_int("قیمت (تومان): ")
-        parts.append({"name": name, "company": company, "price": price})
-        if not ask_yes("مدل/شرکت دیگری برای همین قطعه؟ (y/n): "):
+        while True:
+            model = ask_text("مدل: ")
+            price = ask_int("قیمت (تومان): ")
+            parts.append({"name": name, "company": company,
+                          "model": model, "price": price})
+            if not ask_yes("مدل دیگری از همین شرکت؟ (y/n): "):
+                break
+        if not ask_yes("شرکت دیگری برای همین قطعه؟ (y/n): "):
             break
 
 
@@ -1091,7 +1102,7 @@ parts.sort(key=lambda p: p["price"])
 
 print("\nلیست مرتب‌شده بر اساس قیمت:")
 for i, p in enumerate(parts, start=1):
-    print(f"{i}. {p['name']} | {p['company']} | {p['price']:,} تومان")</pre></div></section>
+    print(f"{i}. {p['name']} | {p['company']} | {p['model']} | {p['price']:,} تومان")</pre></div></section>
 <section class="step rv" id="cp8"><div class="num">۸</div><h2>ترمینال تعاملی: خودت اجرا کن</h2>
 <p class="txt">این یک شبیه‌ساز ترمینال است که همین برنامه را (با جاوااسکریپت) اجرا می‌کند. روی آن بزنید و بنویسید <code>help</code>. با <b>↑ و ↓</b> تاریخچهٔ دستورها را ببینید و با <b>Ctrl+C</b> برنامه را متوقف کنید.</p>
 <div class="tm" id="tm" dir="ltr">
@@ -1102,10 +1113,17 @@ for i, p in enumerate(parts, start=1):
 </div>
 <div class="chips tm-chips" id="tmc"><button type="button" class="tm-chip" data-c="help">help</button><button type="button" class="tm-chip" data-c="python parts.py">python parts.py</button><button type="button" class="tm-chip" data-c="show">show</button><button type="button" class="tm-chip" data-c="clear">clear</button></div><h3 class="sh">ورودی نمونه برای تست</h3><div class="glass box"><pre>تعداد قطعه‌ها:        2
 نام قطعه:              دوراهی سرسیلندر رانا
-شرکت سازنده:          ایرانی‌خودرو      قیمت: 850000     دیگر؟ y
-شرکت سازنده:          سایپا یدک         قیمت: 790000     دیگر؟ n
+شرکت سازنده:          ایرانی‌خودرو
+مدل:                    مدل ساده       قیمت: 850000    مدل دیگر؟ y
+مدل:                    مدل فلزی       قیمت: 920000    مدل دیگر؟ n
+شرکت دیگر؟            y
+شرکت سازنده:          سایپا یدک
+مدل:                    مدل ساده       قیمت: 790000    مدل دیگر؟ n
+شرکت دیگر؟            n
 نام قطعه:              سه‌راهی سرسیلندر تیبا
-شرکت سازنده:          کروز              قیمت: 1200000    دیگر؟ n
+شرکت سازنده:          کروز
+مدل:                    مدل استاندارد  قیمت: 1200000   مدل دیگر؟ n
+شرکت دیگر؟            n
 قطعه‌ی دیگر؟          n</pre></div><p class="tip" style="margin-top:14px">🧪 به جای عدد، چیزی مثل <code>abc</code> یا خالی بنویسید تا ببینید توابع <code>ask_int</code> و <code>ask_text</code> دوباره می‌پرسند.</p></section>
 <section class="step rv" id="cp9"><div class="num">۹</div><h2>تمرین</h2>
 <div class="glass box"><ol style="margin:0;padding-inline-start:20px;line-height:2.2">
@@ -2342,13 +2360,13 @@ async function askInt(q){for(;;){var v=digits((await ask(q,'q')).trim());if(/^\d
 async function askYes(q){return (await ask(q,'q')).trim().toLowerCase()==='y'}
 function fmt(b){return b.toLocaleString('en-US')}
 function table(list,instant){
-  cells('t4 h',['#','قطعه','شرکت','قیمت'],[0,3]);sep();
+  cells('t5 h',['#','قطعه','شرکت','مدل','قیمت'],[0,4]);sep();
   var rows=[];
   list.forEach(function(p,i){
-    var cls='t4'+(list.length>1&&i===0?' lo':(list.length>1&&i===list.length-1?' hi':''));
-    rows.push([cls,[String(i+1),p.name,p.company,fmt(p.price)]]);
+    var cls='t5'+(list.length>1&&i===0?' lo':(list.length>1&&i===list.length-1?' hi':''));
+    rows.push([cls,[String(i+1),p.name,p.company,p.model,fmt(p.price)]]);
   });
-  return (async function(){for(var i=0;i<rows.length;i++){cells(rows[i][0],rows[i][1],[0,3]);snd(0);if(!instant&&!reduce)await sleep(170)}})();
+  return (async function(){for(var i=0;i<rows.length;i++){cells(rows[i][0],rows[i][1],[0,4]);snd(0);if(!instant&&!reduce)await sleep(170)}})();
 }
 async function program(){
   running=true;var parts=[];
@@ -2356,9 +2374,13 @@ async function program(){
     var name=await askText('نام قطعه: ');
     for(;;){
       var company=await askText('شرکت سازنده: ');
-      var price=BigInt(await askInt('قیمت (تومان): '));
-      parts.push({name:name,company:company,price:price});
-      if(!(await askYes('مدل/شرکت دیگری برای همین قطعه؟ (y/n): ')))break;
+      for(;;){
+        var model=await askText('مدل: ');
+        var price=BigInt(await askInt('قیمت (تومان): '));
+        parts.push({name:name,company:company,model:model,price:price});
+        if(!(await askYes('مدل دیگری از همین شرکت؟ (y/n): ')))break;
+      }
+      if(!(await askYes('شرکت دیگری برای همین قطعه؟ (y/n): ')))break;
     }
   }
   try{
