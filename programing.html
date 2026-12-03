@@ -455,6 +455,22 @@ body{padding-bottom:calc(var(--fh) + env(safe-area-inset-bottom,0px) + 12px)}
 .tm-row.lo{color:var(--tg)}.tm-row.hi{color:var(--ty)}
 .tm-row .n{justify-self:end;direction:ltr}
 .tm-sep{border-top:1px dashed #38404a;margin:2px 0}
+.tm-dlbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px 18px;background:linear-gradient(180deg,#14171f,#0d1016);border-top:1px solid rgba(255,255,255,.1)}
+.tm-dlbar[hidden]{display:none}
+.tm-dlbar.on{animation:tmup .55s cubic-bezier(.34,1.56,.64,1)}
+@keyframes tmup{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+.tm-dlt{color:var(--tg);font-size:.8rem;line-height:1.5}
+.tm-dl{position:relative;flex:none;display:inline-flex;align-items:center;gap:10px;padding:10px 20px 10px 12px;border:0;border-radius:var(--r-md,20px);cursor:pointer;overflow:hidden;color:#052a1b;direction:rtl;font:800 .95rem 'Vazirmatn',system-ui,sans-serif;background:linear-gradient(180deg,#9dffd0 0%,#3be594 46%,#14b87a 100%);box-shadow:inset 0 2px 0 rgba(255,255,255,.7),inset 0 -3px 0 rgba(0,0,0,.14),0 6px 0 #0a7a52,0 14px 22px -4px rgba(0,0,0,.6),0 0 24px rgba(59,229,148,.35);transform:translateY(0);transition:transform .22s cubic-bezier(.34,1.56,.64,1),box-shadow .22s}
+.tm-dl::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);transform:skewX(-20deg);animation:tmsh 3.2s ease-in-out infinite}
+@keyframes tmsh{0%,55%{left:-60%}100%{left:130%}}
+.tm-dl:hover{transform:translateY(-3px);box-shadow:inset 0 2px 0 rgba(255,255,255,.7),inset 0 -3px 0 rgba(0,0,0,.14),0 9px 0 #0a7a52,0 20px 28px -4px rgba(0,0,0,.6),0 0 32px rgba(59,229,148,.5)}
+.tm-dl:active{transform:translateY(6px);box-shadow:inset 0 2px 0 rgba(255,255,255,.5),inset 0 -2px 0 rgba(0,0,0,.18),0 0 0 #0a7a52,0 3px 8px -2px rgba(0,0,0,.6),0 0 14px rgba(59,229,148,.3)}
+.tm-dl:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.tm-dl-i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:rgba(5,42,27,.16);box-shadow:inset 0 2px 4px rgba(0,0,0,.25);animation:tmdi 1.7s ease-in-out infinite}
+@keyframes tmdi{50%{transform:translateY(3px)}}
+.tm-dl small{font:700 .7rem ui-monospace,Consolas,monospace;direction:ltr;opacity:.7;padding:2px 7px;border-radius:10px;background:rgba(5,42,27,.14)}
+@media(max-width:560px){.tm-dlbar{flex-wrap:wrap;justify-content:center}.tm-dlt{width:100%;text-align:center}}
+@media(prefers-reduced-motion:reduce){.tm-dl::after,.tm-dl-i,.tm-dlbar.on{animation:none}.tm-dl{transition:none}}
 .tm-code{color:#ffd479;white-space:pre}
 .tm-learn{direction:rtl;font:700 .85rem 'Vazirmatn',system-ui,sans-serif!important;background:linear-gradient(135deg,#ffd479,#f2a63b)!important;color:#1b1305!important;border-color:transparent!important}
 .tm-learn[hidden]{display:none}
@@ -1107,12 +1123,13 @@ print("\nلیست مرتب‌شده بر اساس قیمت:")
 for i, p in enumerate(parts, start=1):
     print(f"{i}. {p['name']} | {p['company']} | {p['model']} | {p['price']:,} تومان")</pre></div></section>
 <section class="step rv" id="cp8"><div class="num">۸</div><h2>ترمینال تعاملی: خودت اجرا کن</h2>
-<p class="txt">این یک شبیه‌ساز ترمینال است که همین برنامه را (با جاوااسکریپت) اجرا می‌کند. روی آن بزنید و بنویسید <code>help</code>. با <b>↑ و ↓</b> تاریخچهٔ دستورها را ببینید و با <b>Ctrl+C</b> برنامه را متوقف کنید. دکمهٔ <b>«آموزش نوشتن کد پایتون»</b> زیر ترمینال، همین برنامه را خط‌به‌خط به شما یاد می‌دهد و خودتان آن را تایپ می‌کنید.</p>
+<p class="txt">این یک شبیه‌ساز ترمینال است که همین برنامه را (با جاوااسکریپت) اجرا می‌کند. روی آن بزنید و بنویسید <code>help</code>. با <b>↑ و ↓</b> تاریخچهٔ دستورها را ببینید و با <b>Ctrl+C</b> برنامه را متوقف کنید. دکمهٔ <b>«آموزش نوشتن کد پایتون»</b> زیر ترمینال، همین برنامه را خط‌به‌خط به شما یاد می‌دهد و خودتان آن را تایپ می‌کنید؛ در پایان یک دکمهٔ سه‌بعدی برای <b>دانلود برنامه‌ای که خودتان نوشتید</b> ظاهر می‌شود.</p>
 <div class="tm" id="tm" dir="ltr">
 <div class="tm-bar"><span class="tm-ttl">C:\Windows\System32\cmd.exe</span><span class="tm-ctl"><i>&#8212;</i><i>&#9633;</i><i>&#10005;</i></span></div>
 <div class="tm-out" id="tmo" aria-live="polite"></div>
 <div class="tm-in" id="tmi" dir="auto" hidden><span class="tm-p" id="tmp"></span><span class="tm-t" id="tmt"></span><span class="tm-cur"></span></div>
 <input id="tmx" class="tm-x" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send" aria-label="ورودی ترمینال" readonly>
+<div class="tm-dlbar" id="tmd" hidden><span class="tm-dlt" id="tmdt" dir="auto"></span><button type="button" class="tm-dl" id="tmdl" aria-label="دانلود برنامه parts.py"><span class="tm-dl-i"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg></span><span class="tm-dl-l">دانلود برنامه</span><small>parts.py</small></button></div>
 </div>
 <div class="chips tm-chips" id="tmc"><button type="button" class="tm-chip tm-learn" data-c="learn">آموزش نوشتن کد پایتون</button><button type="button" class="tm-chip tm-learn tm-hint" id="tmh" hidden>کمک (Tab)</button><button type="button" class="tm-chip" data-c="help">help</button><button type="button" class="tm-chip" data-c="python parts.py">python parts.py</button><button type="button" class="tm-chip" data-c="show">show</button><button type="button" class="tm-chip" data-c="clear">clear</button></div><h3 class="sh">ورودی نمونه برای تست</h3><div class="glass box"><pre>تعداد قطعه‌ها:        2
 نام قطعه:              دوراهی سرسیلندر رانا
@@ -2203,6 +2220,7 @@ function press(el){
   if(el.closest('#dmain'))return['space',1];
   if(el.closest('#sheet a,#sheet button'))return['ratchet',1.05];
   if(el.closest('#pdfbtn'))return['clunk',1.3];
+  if(el.closest('.tm-dl'))return['paper',1];
   if(el.closest('#back'))return['key',.7];
   if(el.closest('.brand,.cpill'))return['bell',1];
   if(el.closest('.opt'))return['key',R(.98,1.12)];
@@ -2355,7 +2373,8 @@ inp.addEventListener('keydown',function(e){
   if(k==='Tab'&&expectLine!==null){e.preventDefault();fillHint()}
 });
 box.addEventListener('focusin',function(){box.dataset.f='1'});
-box.addEventListener('click',function(e){if(e.target.closest('.tm-chip'))return;inp.focus({preventScroll:true})});
+$('tmdl').addEventListener('click',function(){download()});
+box.addEventListener('click',function(e){if(e.target.closest('.tm-chip,.tm-dl'))return;inp.focus({preventScroll:true})});
 document.addEventListener('pointerdown',function(e){if(!box.contains(e.target))box.dataset.f=''},true);
 /* helper input functions (same logic as the Python code) */
 function digits(s){return s.replace(/[\u06F0-\u06F9]/g,function(c){return String(c.charCodeAt(0)-0x06F0)}).replace(/[\u0660-\u0669]/g,function(c){return String(c.charCodeAt(0)-0x0660)})}
@@ -2423,7 +2442,9 @@ var TUT=[
  {t:'۶) مرتب‌سازی با sort و چاپ',s:'key=lambda p: p["price"] یعنی بر اساس قیمت؛ پیش‌فرض از کم به زیاد است.',c:[
   ['parts.sort(key=lambda p: p["price"])'],['print("\\nلیست مرتب‌شده بر اساس قیمت:")',1],['for i, p in enumerate(parts, start=1):'],['    print(f"{i}. {p[\'name\']} | {p[\'company\']} | {p[\'model\']} | {p[\'price\']:,} تومان")']]}
 ];
-SRC=TUT.map(function(st){return st.c.map(function(l){return l[0]}).join('\n')}).join('\n\n\n');
+var DONE=null,SEP=['\n\n\n','\n\n\n','\n\n\n','\n\n\n','\n\n'];
+function build(arr){return arr.map(function(l,i){return l.join('\n')+(i<arr.length-1?SEP[i]:'\n')}).join('')}
+SRC=build(TUT.map(function(st){return st.c.map(function(l){return l[0]})}));
 function norm(s,loose){
   s=digits(s).replace(/\u200c/g,'').replace(/\u064A/g,'\u06CC').replace(/\u0643/g,'\u06A9').replace(/[\u201C\u201D\u201E\u201F]/g,'"').replace(/[\u2018\u2019]/g,"'");
   s=s.trim().replace(/'/g,'"');
@@ -2433,8 +2454,18 @@ function norm(s,loose){
 function lead(s){return s.replace(/\t/g,'    ').match(/^ */)[0].length}
 function setHint(v){expectLine=v;$('tmh').hidden=(v===null)}
 function fillHint(){if(expectLine!==null&&pend&&!busy){inp.value=expectLine;mirror();inp.focus({preventScroll:true})}}
+function showBar(n){var d=$('tmd');$('tmdt').textContent='parts.py آماده است \u00B7 '+n+' خط، نوشتهٔ خودت';d.hidden=false;d.classList.remove('on');void d.offsetWidth;d.classList.add('on');down()}
+async function download(){
+  if(!DONE){await print('هنوز برنامه‌ای ننوشته‌ای. اول بنویس: learn','tm-err');return}
+  var txt=build(DONE),n=txt.split('\n').filter(function(x){return x.trim()}).length;
+  var blob=new Blob([txt],{type:'text/x-python;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');
+  a.href=url;a.download='parts.py';a.style.display='none';document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(url);a.remove()},2000);
+  await print('✔ parts.py دانلود شد ('+n+' خط). برای اجرا روی کامپیوتر: python parts.py','tm-ok',true);
+  if(window.TypeSfx&&TypeSfx.play)TypeSfx.play('ok',1);
+}
 async function learn(){
-  running=true;var total=0,k=0;TUT.forEach(function(s){total+=s.c.length});
+  running=true;var total=0,k=0,mine=TUT.map(function(){return []});DONE=null;$('tmd').hidden=true;TUT.forEach(function(s){total+=s.c.length});
   try{
     await print('آموزش نوشتن کد: خط زرد را عیناً بنویس و Enter بزن.','tm-ok');
     await print('Tab = پر کردن خط · skip = رد شدن · exit = خروج','tm-dim');
@@ -2450,16 +2481,19 @@ async function learn(){
           var v=await ask('>>> ','q',true);setHint(null);
           var t=v.trim().toLowerCase();
           if(t==='exit')throw 'quit';
-          if(t==='skip'){await print('(رد شد)','tm-dim',true);break}
+          if(t==='skip'){await print('(رد شد)','tm-dim',true);mine[si].push(exp);break}
           if(norm(v,loose)!==norm(exp,loose)){await print('با خط زرد یکی نیست. دوباره بنویس یا Tab بزن.','tm-err',true);continue}
           if(lead(v)!==lead(exp)){await print('تورفتگی درست نیست: این خط باید '+lead(exp)+' فاصله‌ی اول داشته باشد.','tm-err',true);continue}
+          mine[si].push(v.replace(/\t/g,'    ').replace(/\s+$/,''));
           break;
         }
       }
     }
+    DONE=mine;showBar(total);
     await print('');
     await print('✔ آفرین! کد کامل را نوشتی ('+total+' خط).','tm-ok');
-    await print('حالا بنویس python parts.py تا اجرایش کنی؛ با type parts.py هم کد کامل را می‌بینی.','tm-dim');
+    await print('دکمه‌ی سبز پایین ترمینال = دانلود برنامه‌ی خودت (parts.py).','tm-ok');
+    await print('حالا python parts.py را بزن تا اجرایش کنی؛ با type parts.py کد کامل را می‌بینی.','tm-dim');
   }catch(e){
     setHint(null);
     if(e==='quit'){await print('آموزش متوقف شد. هر وقت خواستی دوباره learn بزن.','tm-dim')}
@@ -2473,7 +2507,7 @@ async function exec(c){
   if(hist[hist.length-1]!==t)hist.push(t);hi=hist.length;
   if(l==='help'||l==='?'||l==='/?'){
     await print('دستورهای موجود:');
-    var H=[['python parts.py','اجرای برنامهٔ ثبت قطعات'],['show','نمایش آخرین جدول مرتب‌شده'],['dir','فهرست فایل‌ها'],['clear | cls','پاک کردن صفحه'],['learn','آموزش نوشتن کد، خط‌به‌خط'],['type parts.py','نمایش کد کامل'],['Tab','پر کردن خط در آموزش'],['help','همین راهنما'],['↑  ↓','تاریخچهٔ دستورها'],['Ctrl+C','توقف برنامه']];
+    var H=[['python parts.py','اجرای برنامهٔ ثبت قطعات'],['show','نمایش آخرین جدول مرتب‌شده'],['dir','فهرست فایل‌ها'],['clear | cls','پاک کردن صفحه'],['learn','آموزش نوشتن کد، خط‌به‌خط'],['type parts.py','نمایش کد کامل'],['download','دانلود برنامه‌ای که نوشتی'],['Tab','پر کردن خط در آموزش'],['help','همین راهنما'],['↑  ↓','تاریخچهٔ دستورها'],['Ctrl+C','توقف برنامه']];
     for(var i=0;i<H.length;i++){var r=cells('t2',H[i]);r.firstChild.className='tm-key';snd(0);if(!reduce)await sleep(70)}
     return;
   }
@@ -2483,6 +2517,7 @@ async function exec(c){
     await print('2025-12-01  09:00             1,284  parts.py');await print('               1 File(s)','tm-dim');return;
   }
   if(l==='learn'||l==='tutorial'){await learn();return}
+  if(l==='download'||l==='save'){await download();return}
   if(l==='type parts.py'||l==='type'){var ls=SRC.split('\n');for(var q=0;q<ls.length;q++){var cl=line('tm-code');cl.textContent=ls[q]||'\u00a0'}down();return}
   if(l==='show'){
     if(!last.length){await print('هنوز داده‌ای ثبت نشده. اول python parts.py را اجرا کنید.','tm-err');return}
