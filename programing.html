@@ -432,6 +432,33 @@ body{padding-bottom:calc(var(--fh) + env(safe-area-inset-bottom,0px) + 12px)}
 #snd{position:fixed;top:calc(env(safe-area-inset-top,0px) + 84px);left:12px;z-index:40;width:38px;height:38px;padding:0;display:grid;place-items:center;font-size:1.05rem;line-height:1;border-radius:var(--r-pill,22px)}
 @media print{#snd{display:none!important}}
 #snd[aria-pressed="false"]{opacity:.65}
+
+/* ===== interactive terminal (car parts) ===== */
+.tm{--tg:#7ee787;--tc:#79c0ff;--ty:#f2cc60;--tr:#ff7b72;--td:#7d8590;position:relative;margin:18px 0 10px;border-radius:var(--r-md,20px);overflow:hidden;background:#0c0c10;color:#d6deeb;border:1px solid rgba(255,255,255,.14);box-shadow:0 18px 40px -18px rgba(0,0,0,.6);font:500 .92rem/1.75 ui-monospace,"Cascadia Mono",Consolas,"Courier New",monospace,'Vazirmatn',sans-serif;cursor:text;text-align:left}
+.tm-bar{display:flex;align-items:center;justify-content:space-between;padding:7px 12px;background:#1b1b22;color:#aab;font-size:.74rem;border-bottom:1px solid rgba(255,255,255,.08);user-select:none}
+.tm-ctl i{font-style:normal;display:inline-block;width:26px;text-align:center;opacity:.7}
+.tm-out{height:min(58vh,430px);overflow-y:auto;padding:12px 14px 4px;scrollbar-width:thin;scrollbar-color:#333 transparent}
+.tm-l{white-space:pre-wrap;overflow-wrap:anywhere;min-height:1.75em}
+.tm-in{position:relative;padding:0 14px 14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.tm-in[hidden]{display:none}
+.tm-p{color:var(--tc)}.tm-p.tm-sh{color:var(--ty)}
+.tm-t{color:#fff}
+.tm-cur{display:inline-block;width:.6em;height:1.1em;margin-inline-start:1px;background:var(--tg);vertical-align:text-bottom;animation:tmb 1.05s steps(1) infinite}
+.tm:not(:focus-within) .tm-cur{background:transparent;outline:1px solid var(--tg);outline-offset:-1px;animation:none}
+@keyframes tmb{50%{opacity:0}}
+.tm-x{position:absolute;left:0;bottom:0;width:100%;height:40px;opacity:0;pointer-events:none;font-size:16px;border:0;background:transparent;color:transparent;caret-color:transparent}
+.tm-dim{color:var(--td)}.tm-ok{color:var(--tg)}.tm-err{color:var(--tr)}.tm-key{color:var(--ty)}
+.tm-row{display:grid;gap:0 14px;align-items:baseline}
+.tm-row.t4{grid-template-columns:2.4ch minmax(0,1.7fr) minmax(0,1fr) max-content}
+.tm-row.t2{grid-template-columns:minmax(0,15ch) minmax(0,1fr)}
+.tm-row.h{color:var(--tc);font-weight:700}
+.tm-row.lo{color:var(--tg)}.tm-row.hi{color:var(--ty)}
+.tm-row .n{justify-self:end;direction:ltr}
+.tm-sep{border-top:1px dashed #38404a;margin:2px 0}
+.tm-chips{margin-top:8px;display:flex;flex-wrap:wrap;gap:8px}
+.tm-chip{font:600 .82rem ui-monospace,Consolas,monospace;direction:ltr;padding:6px 14px;border-radius:var(--r-pill,22px);border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:inherit;cursor:pointer}
+@media(max-width:560px){.tm{font-size:.8rem}.tm-row.t4{gap:0 8px}}
+@media(prefers-reduced-motion:reduce){.tm-cur{animation:none}}
 </style>
 </head>
 <body>
@@ -439,7 +466,7 @@ body{padding-bottom:calc(var(--fh) + env(safe-area-inset-bottom,0px) + 12px)}
 <h1>کلاس پایتون دانشگاه <span style="white-space:nowrap">مهاجر |</span> استاد مجید جان‌نثاری</h1>
 <p class="lead">یکی را انتخاب کنید و وارد درس تعاملی‌اش شوید. هر درس تم و رنگ خودش را دارد.</p>
 <div class="pick">
-<a class="glass card2 k0" href="#day-9azar"><div class="ct"><span class="ci" aria-hidden="true">🗓️</span><span class="new3d">✦ جلسه سوم</span></div><h3>جزوه روز دوشنبه ۹ آذر ۱۴۰۵</h3><p>آموزش لیست و انواع مرتب‌سازی، و پاسخ سؤال کارنامهٔ دانش‌آموزان و سه معدل برتر، با کامپایلر آموزشی و trace.</p><span class="go">ورود به جزوه</span></a>
+<a class="glass card2 k0" href="#day-9azar"><div class="ct"><span class="ci" aria-hidden="true">🗓️</span><span class="new3d">✦ جلسه سوم</span></div><h3>جزوه روز دوشنبه ۹ آذر ۱۴۰۵</h3><p>آموزش لیست و انواع مرتب‌سازی، مسئلهٔ قطعات خودرو با ترمینال تعاملی، و پاسخ سؤال کارنامهٔ دانش‌آموزان و سه معدل برتر، با کامپایلر آموزشی و trace.</p><span class="go">ورود به جزوه</span></a>
 <a class="glass card2 k0" href="#today"><div class="ct"><span class="ci" aria-hidden="true">🗓️</span><span class="new3d silver">✦ جلسه دوم</span></div><h3>جزوه امروز دوشنبه ۲ آذر ۱۴۰۵</h3><p>جزوهٔ منابع و مطالب به‌همراه پاسخ سؤال مبنای ۲ (باینری) با کامپایلر و trace.</p><span class="go">ورود به جزوه امروز</span></a>
 <a class="glass card2 k2" href="#session-1"><div class="ct"><span class="ci" aria-hidden="true">📚</span><span class="new3d white">✦ جلسه اول</span></div><h3>جلسه اول</h3><p>جزوه جلسه اول، تفاوت زبان‌های مفسری و کامپایلری، و شیءگرایی در پایتون.</p><span class="go">ورود به جلسه اول</span></a>
 </div></div></div><div class="view" id="v-python-oop"><main>
@@ -795,11 +822,12 @@ print(format(13, "b"))     # 1101</pre></div>
 </div></section></main><footer>جلسه اول</footer></div>
 <div class="view" id="v-day-9azar"><main>
 <section class="hero"><h1>جزوه روز<br>دوشنبه ۹ آذر ۱۴۰۵</h1>
-<p class="lead">دو بخش برای این جلسه: آموزش لیست و انواع مرتب‌سازی، و پاسخ سؤال کارنامهٔ دانش‌آموزان و سه معدل برتر.</p></section>
+<p class="lead">سه بخش برای این جلسه: آموزش لیست و انواع مرتب‌سازی، مسئلهٔ قطعات خودرو با ترمینال تعاملی، و پاسخ سؤال کارنامهٔ دانش‌آموزان و سه معدل برتر.</p></section>
 <section class="step"><div class="num">۱</div><h2>یکی را انتخاب کنید</h2>
 <div class="pick" style="margin-top:14px">
 <a class="glass card2 k1" href="#python-lists"><div class="ct"><span class="ci" aria-hidden="true">📋</span><span class="tag">بخش ۱</span></div><h3>آموزش لیست در پایتون و انواع مرتب‌سازی</h3><p>از پایه: ساخت، صدا زدن، متدها، کپی، توابع هم‌خانواده؛ به‌همراه همهٔ روش‌های sort، sorted، key و ترتیب‌های چندگانه.</p><span class="go">ورود به جزوه</span></a>
-<a class="glass card2 k3" href="#student-avg"><div class="ct"><span class="ci" aria-hidden="true">🎓</span><span class="tag">بخش ۲</span></div><h3>سؤال: کارنامهٔ دانش‌آموزان و سه معدل برتر</h3><p>n دانش‌آموز، سه درس تصادفی برای هرکدام، دریافت نمره‌ها و چاپ کارنامهٔ نفر اول تا سوم؛ فقط با if، for، لیست و sort، همراه با اجرای آزمایشی.</p><span class="go">پاسخ را ببین</span></a>
+<a class="glass card2 k2" href="#car-parts"><div class="ct"><span class="ci" aria-hidden="true">🚗</span><span class="tag">بخش ۲</span></div><h3>مسئله: ثبت قطعات خودرو و مرتب‌سازی بر اساس قیمت</h3><p>حل قدم‌به‌قدم با لیست، دیکشنری، حلقه و sort، به‌همراه ترمینال تعاملی که خودت برنامه را اجرا می‌کنی.</p><span class="go">ورود به جزوه</span></a>
+<a class="glass card2 k3" href="#student-avg"><div class="ct"><span class="ci" aria-hidden="true">🎓</span><span class="tag">بخش ۳</span></div><h3>سؤال: کارنامهٔ دانش‌آموزان و سه معدل برتر</h3><p>n دانش‌آموز، سه درس تصادفی برای هرکدام، دریافت نمره‌ها و چاپ کارنامهٔ نفر اول تا سوم؛ فقط با if، for، لیست و sort، همراه با اجرای آزمایشی.</p><span class="go">پاسخ را ببین</span></a>
 </div></section></main><footer>جزوه روز دوشنبه ۹ آذر ۱۴۰۵</footer></div>
 <div class="view" id="v-python-lists"><main>
 <section class="hero"><h1>آموزش لیست (list) در پایتون<br>از پایه تا انواع مرتب‌سازی</h1>
@@ -955,6 +983,137 @@ print(sorted(["10", "9", "100"], key=int))     # ['9', '10', '100']
 data = [3.3, None, 1.1]
 print(sorted(x for x in data if x is not None))   # [1.1, 3.3]  (None را حذف کنید)</pre></div><p class="tip" style="margin-top:14px">⚠️ ۱) <code>l = l.sort()</code> لیست را None می‌کند. ۲) رشته‌های عددی مثل متن مرتب می‌شوند. ۳) ترتیب حروف فارسی بر اساس کد یونیکد است و همیشه با ترتیب الفبای فارسی یکی نیست.</p><p class="src"><span>📚 منابع این بخش:</span><a href="https://docs.python.org/3/tutorial/datastructures.html" target="_blank" rel="noopener noreferrer">Python Docs · Data Structures ↗</a><a href="https://docs.python.org/3/howto/sorting.html" target="_blank" rel="noopener noreferrer">Python Docs · Sorting Techniques ↗</a><a href="https://docs.python.org/3/library/stdtypes.html#list" target="_blank" rel="noopener noreferrer">Python Docs · Lists ↗</a><a href="https://docs.python.org/3/library/heapq.html" target="_blank" rel="noopener noreferrer">Python Docs · heapq ↗</a><a href="https://docs.python.org/3/library/bisect.html" target="_blank" rel="noopener noreferrer">Python Docs · bisect ↗</a></p></section>
 </main><footer>آموزش لیست و انواع مرتب‌سازی در پایتون؛ با استفاده از مستندات رسمی پایتون.</footer></div>
+<div class="view" id="v-car-parts"><main>
+<section class="hero"><h1>مسئله: ثبت قطعات خودرو<br>و مرتب‌سازی بر اساس قیمت</h1>
+<p class="lead">قدم‌به‌قدم می‌نویسیمش: ورودی گرفتن، ساختن لیستی از دیکشنری‌ها، حلقه‌ها و در آخر <code>sort</code> با <code>key</code>. آخر صفحه هم یک ترمینال واقعی‌نما هست که خودت برنامه را اجرا می‌کنی.</p>
+<div class="chips"><span>list</span><span>dict</span><span>input()</span><span>while / for</span><span>sort(key=)</span></div>
+<p class="lead" style="margin:18px 0"><b>پاسخ کوتاه:</b> هر ردیف را یک دیکشنری <code>{"name", "company", "price"}</code> می‌گیریم، همه را در یک لیست می‌ریزیم و آخر با <code>parts.sort(key=lambda p: p["price"])</code> مرتب می‌کنیم.</p><a class="btn p" href="#cp1">شروع کنیم</a></section>
+<section class="step rv" id="cp1"><div class="num">۱</div><h2>صورت مسئله</h2>
+<p class="txt">برنامه‌ای بنویسید که چند قطعهٔ خودرو را از کاربر بگیرد:</p>
+<div class="glass box"><ul style="margin:0;padding-inline-start:20px;line-height:2.2">
+<li>اول <b>تعداد قطعه‌ها</b> (یک یا چند) پرسیده شود.</li>
+<li>برای هر قطعه: <b>نام قطعه</b> (مثلاً «دوراهی سرسیلندر رانا» یا «سه‌راهی سرسیلندر تیبا / پژو پارس»)، <b>نام شرکت سازنده</b> و <b>قیمت</b>.</li>
+<li>یک قطعه می‌تواند <b>چند مدل از چند شرکت</b> داشته باشد (مثلاً یک قطعهٔ ۲۰۶ از ۴ شرکت).</li>
+<li>در پایان، همان لیست با <code>sort</code> از <b>کمترین به بیشترین قیمت</b> نمایش داده شود.</li>
+</ul></div><h3 class="sh">نمونهٔ خروجی</h3><div class="glass box"><pre>1. قطعه ۲۰۶ | پارس‌خودرو | 450,000 تومان
+2. دوراهی سرسیلندر رانا | سایپا یدک | 790,000 تومان
+3. دوراهی سرسیلندر رانا | ایرانی‌خودرو | 850,000 تومان
+4. سه‌راهی سرسیلندر تیبا | کروز | 1,200,000 تومان</pre></div></section>
+<section class="step rv" id="cp2"><div class="num">۲</div><h2>ایدهٔ حل: ساختار داده</h2>
+<p class="txt">برای هر «ردیف» سه چیز داریم: نام، شرکت و قیمت. بهترین ظرف برای سه چیز با اسم، <b>دیکشنری</b> است و برای چند ردیف، <b>لیست</b>. اگر یک قطعه از چند شرکت باشد، همان نام قطعه در چند ردیف تکرار می‌شود، پس هر ردیف یک «قطعه + شرکت + قیمت» است.</p><div class="glass box"><pre>parts = [
+    {"name": "قطعه ۲۰۶",              "company": "پارس‌خودرو",   "price": 450000},
+    {"name": "دوراهی سرسیلندر رانا",  "company": "ایرانی‌خودرو", "price": 850000},
+    {"name": "دوراهی سرسیلندر رانا",  "company": "سایپا یدک",    "price": 790000},
+]
+print(parts[0]["price"])     # 450000
+print(len(parts))            # 3</pre></div><p class="tip" style="margin-top:14px">💡 قیمت را حتماً <b>عدد</b> (<code>int</code>) نگه دارید، نه رشته؛ وگرنه <code>"1200000"</code> قبل از <code>"450000"</code> مرتب می‌شود (مرتب‌سازی حروفی).</p></section>
+<section class="step rv" id="cp3"><div class="num">۳</div><h2>گام ۱: سه تابع کمکی برای گرفتن ورودی</h2>
+<p class="txt"><code>input()</code> همیشه <b>رشته</b> برمی‌گرداند و کاربر ممکن است چیز اشتباه بنویسد (خالی، حروف به‌جای عدد). پس سه تابع کوچک می‌نویسیم که تا جواب درست نیاید، دوباره می‌پرسند. <code>strip()</code> فاصله‌های اول و آخر را برمی‌دارد.</p><div class="glass box"><pre>def ask_text(prompt):
+    while True:                      # تا جواب درست نگیریم، تکرار
+        text = input(prompt).strip()
+        if text:                     # رشتهٔ غیرخالی = درست
+            return text
+        print("این بخش نمی‌تواند خالی باشد.")
+
+
+def ask_int(prompt):
+    while True:
+        text = input(prompt).strip()
+        if text.isdigit() and int(text) &gt; 0:    # فقط رقم، و بزرگ‌تر از صفر
+            return int(text)
+        print("عدد معتبر (بزرگ‌تر از صفر) وارد کنید.")
+
+
+def ask_yes(prompt):
+    return input(prompt).strip().lower() == "y"   # فقط y یعنی «بله»</pre></div><p class="tip" style="margin-top:14px">🔁 <code>return</code> هم جواب را برمی‌گرداند و هم حلقهٔ <code>while True</code> را تمام می‌کند.</p></section>
+<section class="step rv" id="cp4"><div class="num">۴</div><h2>گام ۲: خواندن یک قطعه (با چند شرکت)</h2>
+<p class="txt">نام قطعه را <b>یک بار</b> می‌پرسیم. بعد در یک حلقه، شرکت و قیمت می‌گیریم و یک دیکشنری به لیست اضافه می‌کنیم. اگر کاربر برای همین قطعه مدل دیگری هم دارد، حلقه یک دور دیگر می‌چرخد، وگرنه <code>break</code> می‌زنیم.</p><div class="glass box"><pre>def read_part(parts):
+    name = ask_text("نام قطعه: ")
+    while True:
+        company = ask_text("شرکت سازنده: ")
+        price = ask_int("قیمت (تومان): ")
+        parts.append({"name": name, "company": company, "price": price})
+        if not ask_yes("مدل/شرکت دیگری برای همین قطعه؟ (y/n): "):
+            break                    # از حلقه بیرون</pre></div><p class="tip" style="margin-top:14px">📌 لیست <b>قابل تغییر</b> است؛ پس <code>parts.append(...)</code> همان لیست بیرونی را عوض می‌کند و لازم نیست چیزی <code>return</code> شود.</p></section>
+<section class="step rv" id="cp5"><div class="num">۵</div><h2>گام ۳: برنامهٔ اصلی</h2>
+<p class="txt">اول تعداد قطعه‌ها را می‌پرسیم و با <code>for</code> همان‌قدر <code>read_part</code> صدا می‌زنیم. بعد تا وقتی کاربر <code>y</code> بزند، «قطعهٔ دیگری» اضافه می‌کنیم. (<code>_</code> یعنی شمارندهٔ حلقه را لازم نداریم.)</p><div class="glass box"><pre>parts = []
+n = ask_int("تعداد قطعه‌ها: ")
+for _ in range(n):
+    read_part(parts)
+
+while ask_yes("قطعه‌ی دیگری اضافه شود؟ (y/n): "):
+    read_part(parts)</pre></div></section>
+<section class="step rv" id="cp6"><div class="num">۶</div><h2>گام ۴: مرتب‌سازی و چاپ</h2>
+<p class="txt"><code>sort</code> با <code>key</code> یاد می‌گیرد «بر اساس چه چیزی» مرتب کند: <code>lambda p: p["price"]</code> یعنی از هر دیکشنری فقط قیمتش را بردار. پیش‌فرض <b>صعودی</b> است (کم به زیاد). برای چاپ، <code>enumerate</code> شماره می‌دهد و <code>:,</code> در f-string هزارگان می‌گذارد.</p><div class="glass box"><pre>parts.sort(key=lambda p: p["price"])      # کمترین به بیشترین قیمت
+
+print("\nلیست مرتب‌شده بر اساس قیمت:")
+for i, p in enumerate(parts, start=1):
+    print(f"{i}. {p['name']} | {p['company']} | {p['price']:,} تومان")</pre></div><p class="tip" style="margin-top:14px">⚖️ اگر دو قطعه قیمت یکسان داشته باشند، ترتیب ورودشان حفظ می‌شود (<code>sort</code> پایدار است). برای گران‌ترین‌ها اول: <code>reverse=True</code>.</p></section>
+<section class="step rv" id="cp7"><div class="num">۷</div><h2>کد کامل</h2>
+<p class="txt">همهٔ گام‌ها کنار هم. آن را در فایل <code>parts.py</code> بگذارید و با <code>python parts.py</code> اجرا کنید.</p><div class="glass box"><pre>def ask_text(prompt):
+    while True:
+        text = input(prompt).strip()
+        if text:
+            return text
+        print("این بخش نمی‌تواند خالی باشد.")
+
+
+def ask_int(prompt):
+    while True:
+        text = input(prompt).strip()
+        if text.isdigit() and int(text) &gt; 0:
+            return int(text)
+        print("عدد معتبر (بزرگ‌تر از صفر) وارد کنید.")
+
+
+def ask_yes(prompt):
+    return input(prompt).strip().lower() == "y"
+
+
+def read_part(parts):
+    name = ask_text("نام قطعه: ")
+    while True:
+        company = ask_text("شرکت سازنده: ")
+        price = ask_int("قیمت (تومان): ")
+        parts.append({"name": name, "company": company, "price": price})
+        if not ask_yes("مدل/شرکت دیگری برای همین قطعه؟ (y/n): "):
+            break
+
+
+parts = []
+n = ask_int("تعداد قطعه‌ها: ")
+for _ in range(n):
+    read_part(parts)
+while ask_yes("قطعه‌ی دیگری اضافه شود؟ (y/n): "):
+    read_part(parts)
+
+parts.sort(key=lambda p: p["price"])
+
+print("\nلیست مرتب‌شده بر اساس قیمت:")
+for i, p in enumerate(parts, start=1):
+    print(f"{i}. {p['name']} | {p['company']} | {p['price']:,} تومان")</pre></div></section>
+<section class="step rv" id="cp8"><div class="num">۸</div><h2>ترمینال تعاملی: خودت اجرا کن</h2>
+<p class="txt">این یک شبیه‌ساز ترمینال است که همین برنامه را (با جاوااسکریپت) اجرا می‌کند. روی آن بزنید و بنویسید <code>help</code>. با <b>↑ و ↓</b> تاریخچهٔ دستورها را ببینید و با <b>Ctrl+C</b> برنامه را متوقف کنید.</p>
+<div class="tm" id="tm" dir="ltr">
+<div class="tm-bar"><span class="tm-ttl">C:\Windows\System32\cmd.exe</span><span class="tm-ctl"><i>&#8212;</i><i>&#9633;</i><i>&#10005;</i></span></div>
+<div class="tm-out" id="tmo" aria-live="polite"></div>
+<div class="tm-in" id="tmi" dir="auto" hidden><span class="tm-p" id="tmp"></span><span class="tm-t" id="tmt"></span><span class="tm-cur"></span></div>
+<input id="tmx" class="tm-x" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send" aria-label="ورودی ترمینال" readonly>
+</div>
+<div class="chips tm-chips" id="tmc"><button type="button" class="tm-chip" data-c="help">help</button><button type="button" class="tm-chip" data-c="python parts.py">python parts.py</button><button type="button" class="tm-chip" data-c="show">show</button><button type="button" class="tm-chip" data-c="clear">clear</button></div><h3 class="sh">ورودی نمونه برای تست</h3><div class="glass box"><pre>تعداد قطعه‌ها:        2
+نام قطعه:              دوراهی سرسیلندر رانا
+شرکت سازنده:          ایرانی‌خودرو      قیمت: 850000     دیگر؟ y
+شرکت سازنده:          سایپا یدک         قیمت: 790000     دیگر؟ n
+نام قطعه:              سه‌راهی سرسیلندر تیبا
+شرکت سازنده:          کروز              قیمت: 1200000    دیگر؟ n
+قطعه‌ی دیگر؟          n</pre></div><p class="tip" style="margin-top:14px">🧪 به جای عدد، چیزی مثل <code>abc</code> یا خالی بنویسید تا ببینید توابع <code>ask_int</code> و <code>ask_text</code> دوباره می‌پرسند.</p></section>
+<section class="step rv" id="cp9"><div class="num">۹</div><h2>تمرین</h2>
+<div class="glass box"><ol style="margin:0;padding-inline-start:20px;line-height:2.2">
+<li>خروجی را از <b>گران‌ترین به ارزان‌ترین</b> چاپ کن.</li>
+<li>بعد از چاپ، ارزان‌ترین قطعه را جدا با <code>min(parts, key=lambda p: p["price"])</code> نمایش بده.</li>
+<li>فقط قطعه‌هایی را نشان بده که قیمتشان کمتر از یک مبلغ دلخواه است (<code>list comprehension</code>).</li>
+</ol></div><p class="src"><span>📚 مرتبط:</span><a href="#python-lists">آموزش لیست و انواع مرتب‌سازی</a></p></section>
+</main><footer>مسئلهٔ قطعات خودرو؛ تمرین لیست، دیکشنری، حلقه و sort در پایتون.</footer></div>
 <div class="view" id="v-student-avg"><main>
 <section class="hero"><h1>سؤال: کارنامهٔ دانش‌آموزان<br>سه معدل برتر با پایتون</h1>
 <p class="lead"><b>زبان برنامه‌نویسی: پایتون.</b> برنامه‌ای بنویسید که n تعداد دانش‌آموز دریافت کند و سه درس تصادفی را برای هرکدام تعریف و نمره‌هایش را دریافت کند؛ سپس <b>اولین (بالاترین) معدل، دومین معدل و سومین معدل</b> را با تمام مشخصات فرد، مثل یک کارنامه، چاپ کند.</p>
@@ -1113,7 +1272,7 @@ q[1].forEach(function(o,oi){var b=document.createElement('button');b.className='
 </script>
 <script>(function(){
 var $=function(i){return document.getElementById(i)};
-var V={'home':'home','today':'py','today-notes':'py','today-binary':'py','today-gcd':'py','today-lcm':'py','today-collections':'py','python-oop':'py','compiled-vs-interpreted':'cc','python-course':'py','student-avg':'py','python-lists':'py','day-9azar':'py','session-1':'py'};
+var V={'home':'home','today':'py','today-notes':'py','today-binary':'py','today-gcd':'py','today-lcm':'py','today-collections':'py','python-oop':'py','compiled-vs-interpreted':'cc','python-course':'py','student-avg':'py','python-lists':'py','car-parts':'py','day-9azar':'py','session-1':'py'};
 function route(){var h=location.hash.slice(1);if(!V[h])h='home';
 Object.keys(V).forEach(function(k){$('v-'+k).classList.toggle('on',k===h)});
 document.body.dataset.page=V[h];$('back').hidden=h==='home';scrollTo({top:0,behavior:'instant'})}
@@ -1205,7 +1364,7 @@ document.querySelectorAll('#v-python-course .rv').forEach(function(){});
 <button class="btn dk" id="dnext" type="button" aria-label="بخش بعدی"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button></nav>
 <script>(function(){
 var $=function(i){return document.getElementById(i)};
-var LES=[['home','🏠','صفحه اصلی','انتخاب درس'],['today','🗓️','جزوه امروز ۲ آذر','جزوه امروز'],['today-notes','📒','جزوه منابع و مطالب','جزوه امروز'],['today-binary','🔢','مبنای ۲ یک عدد','سؤال امروز'],['today-gcd','➗','ب.م.م دو عدد','سؤال امروز'],['today-lcm','✖️','ک.م.م دو عدد','سؤال امروز'],['today-collections','🧩','لیست، تاپل، دیکشنری، مجموعه','سؤال امروز'],['session-1','1️⃣','جلسه اول','جلسه اول'],['python-course','📘','جزوه جلسه اول','جلسه اول'],['compiled-vs-interpreted','⚙️','مفسری و کامپایلری','جلسه اول'],['python-oop','🐍','آیا پایتون شیءگرا است؟','جلسه اول'],['day-9azar','🗓️','جزوه روز ۹ آذر','جزوه ۹ آذر'],['python-lists','📋','آموزش لیست و مرتب‌سازی','جزوه ۹ آذر'],['student-avg','🎓','کارنامه و سه معدل برتر','جزوه ۹ آذر']];
+var LES=[['home','🏠','صفحه اصلی','انتخاب درس'],['today','🗓️','جزوه امروز ۲ آذر','جزوه امروز'],['today-notes','📒','جزوه منابع و مطالب','جزوه امروز'],['today-binary','🔢','مبنای ۲ یک عدد','سؤال امروز'],['today-gcd','➗','ب.م.م دو عدد','سؤال امروز'],['today-lcm','✖️','ک.م.م دو عدد','سؤال امروز'],['today-collections','🧩','لیست، تاپل، دیکشنری، مجموعه','سؤال امروز'],['session-1','1️⃣','جلسه اول','جلسه اول'],['python-course','📘','جزوه جلسه اول','جلسه اول'],['compiled-vs-interpreted','⚙️','مفسری و کامپایلری','جلسه اول'],['python-oop','🐍','آیا پایتون شیءگرا است؟','جلسه اول'],['day-9azar','🗓️','جزوه روز ۹ آذر','جزوه ۹ آذر'],['python-lists','📋','آموزش لیست و مرتب‌سازی','جزوه ۹ آذر'],['car-parts','🚗','مسئله: قطعات خودرو و sort','جزوه ۹ آذر'],['student-avg','🎓','کارنامه و سه معدل برتر','جزوه ۹ آذر']];
 var secs=[],ci=0,page='home';
 var fa=function(n){return Number(n).toLocaleString('fa-IR')};
 function pg(){var h=location.hash.slice(1);return LES.some(function(l){return l[0]===h})?h:'home'}
@@ -2102,11 +2261,167 @@ function btn(){
   document.body.appendChild(b);
 }
 /* offline self-test hook: returns the peak level of a sound */
-window.TypeSfx={names:Object.keys(S),peak:function(n){
+window.TypeSfx={play:play,names:Object.keys(S),peak:function(n){
   var sv=[ctx,master,noiseBuf],sr=44100,off=new OfflineAudioContext(1,sr*2,sr);setup(off);S[n](.01,1);
   return off.startRendering().then(function(buf){var d=buf.getChannelData(0),m=0;for(var i=0;i<d.length;i++){var a=Math.abs(d[i]);if(a>m)m=a}ctx=sv[0];master=sv[1];noiseBuf=sv[2];return m})
 }};
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){btn();watch()});else{btn();watch()}
+})();
+</script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var box=$('tm');if(!box)return;
+var out=$('tmo'),row=$('tmi'),pr=$('tmp'),tx=$('tmt'),inp=$('tmx'),chips=$('tmc');
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+var SHELL='C:\\parts>',hist=[],hi=0,pend=null,busy=true,last=[],running=false;
+function sleep(ms){return new Promise(function(r){setTimeout(r,ms)})}
+function down(){out.scrollTop=out.scrollHeight}
+function snd(i){if(i%3===0&&window.TypeSfx&&TypeSfx.play)TypeSfx.play('tick',1.5+Math.random()*.3,true)}
+function line(cls){var d=document.createElement('div');d.className='tm-l'+(cls?' '+cls:'');d.dir='auto';out.appendChild(d);return d}
+async function print(text,cls,fast){
+  var d=line(cls);
+  if(!text){d.textContent='\u00a0';down();return d}
+  if(reduce){d.textContent=text;down();return d}
+  var sp=fast?2:(text.length>46?4:9);
+  for(var i=0;i<text.length;i++){d.textContent+=text.charAt(i);snd(i);if(i%2===0||text.length<30)await sleep(sp);down()}
+  down();return d;
+}
+function cells(cls,arr,nums){
+  var r=document.createElement('div');r.className='tm-row '+cls;
+  arr.forEach(function(t,i){var c=document.createElement('span');c.dir='auto';c.textContent=t;if(nums&&nums.indexOf(i)>-1)c.className='n';r.appendChild(c)});
+  out.appendChild(r);down();return r;
+}
+function sep(){var s=document.createElement('div');s.className='tm-sep';out.appendChild(s)}
+function mirror(){tx.textContent=inp.value;var n=inp.value.length;try{inp.setSelectionRange(n,n)}catch(e){}}
+async function typePrompt(label,kind,instant){
+  busy=true;inp.readOnly=true;inp.value='';tx.textContent='';pr.textContent='';pr.className='tm-p'+(kind==='sh'?' tm-sh':'');row.hidden=false;
+  if(instant||reduce)pr.textContent=label;
+  else for(var i=0;i<label.length;i++){pr.textContent+=label.charAt(i);snd(i);await sleep(8)}
+  busy=false;inp.readOnly=false;down();
+  if(document.activeElement!==inp&&box.dataset.f==='1')inp.focus({preventScroll:true});
+}
+function ask(label,kind,instant){
+  return new Promise(function(res,rej){pend={res:res,rej:rej,kind:kind};typePrompt(label,kind,instant)});
+}
+function echo(extra){
+  var d=line('');var p=document.createElement('span');p.className=pr.className;p.textContent=pr.textContent;d.appendChild(p);
+  d.appendChild(document.createTextNode(inp.value+(extra||'')));down();
+}
+function submit(){
+  if(busy||!pend)return;
+  var v=inp.value,p=pend;pend=null;busy=true;echo();row.hidden=true;inp.value='';tx.textContent='';p.res(v);
+}
+function interrupt(){
+  if(busy&&!pend)return;
+  if(!pend)return;
+  var p=pend;pend=null;busy=true;echo('^C');row.hidden=true;inp.value='';tx.textContent='';p.rej('int');
+}
+/* keyboard */
+inp.addEventListener('input',mirror);
+inp.addEventListener('keydown',function(e){
+  var k=e.key;
+  if(k==='Enter'){e.preventDefault();submit();return}
+  if((e.ctrlKey||e.metaKey)&&(k==='c'||k==='C')){var sel=window.getSelection&&String(getSelection());if(!sel){e.preventDefault();interrupt()}return}
+  if(k==='ArrowUp'||k==='ArrowDown'){
+    e.preventDefault();
+    if(busy||!pend||pend.kind!=='sh')return;
+    if(k==='ArrowUp'){if(hi>0){hi--;inp.value=hist[hi];mirror()}}
+    else{if(hi<hist.length-1){hi++;inp.value=hist[hi]}else{hi=hist.length;inp.value=''}mirror()}
+    return;
+  }
+  if(k==='ArrowLeft'||k==='ArrowRight'||k==='Home'||k==='End')e.preventDefault();
+});
+box.addEventListener('focusin',function(){box.dataset.f='1'});
+box.addEventListener('click',function(e){if(e.target.closest('.tm-chip'))return;inp.focus({preventScroll:true})});
+document.addEventListener('pointerdown',function(e){if(!box.contains(e.target))box.dataset.f=''},true);
+/* helper input functions (same logic as the Python code) */
+function digits(s){return s.replace(/[\u06F0-\u06F9]/g,function(c){return String(c.charCodeAt(0)-0x06F0)}).replace(/[\u0660-\u0669]/g,function(c){return String(c.charCodeAt(0)-0x0660)})}
+async function askText(q){for(;;){var v=(await ask(q,'q')).trim();if(v)return v;await print('این بخش نمی‌تواند خالی باشد.','tm-err')}}
+async function askInt(q){for(;;){var v=digits((await ask(q,'q')).trim());if(/^\d+$/.test(v)&&BigInt(v)>0n)return v;await print('عدد معتبر (بزرگ‌تر از صفر) وارد کنید.','tm-err')}}
+async function askYes(q){return (await ask(q,'q')).trim().toLowerCase()==='y'}
+function fmt(b){return b.toLocaleString('en-US')}
+function table(list,instant){
+  cells('t4 h',['#','قطعه','شرکت','قیمت'],[0,3]);sep();
+  var rows=[];
+  list.forEach(function(p,i){
+    var cls='t4'+(list.length>1&&i===0?' lo':(list.length>1&&i===list.length-1?' hi':''));
+    rows.push([cls,[String(i+1),p.name,p.company,fmt(p.price)]]);
+  });
+  return (async function(){for(var i=0;i<rows.length;i++){cells(rows[i][0],rows[i][1],[0,3]);snd(0);if(!instant&&!reduce)await sleep(170)}})();
+}
+async function program(){
+  running=true;var parts=[];
+  async function readPart(){
+    var name=await askText('نام قطعه: ');
+    for(;;){
+      var company=await askText('شرکت سازنده: ');
+      var price=BigInt(await askInt('قیمت (تومان): '));
+      parts.push({name:name,company:company,price:price});
+      if(!(await askYes('مدل/شرکت دیگری برای همین قطعه؟ (y/n): ')))break;
+    }
+  }
+  try{
+    var n=parseInt(await askInt('تعداد قطعه‌ها: '),10);
+    for(var i=0;i<n;i++)await readPart();
+    while(await askYes('قطعه‌ی دیگری اضافه شود؟ (y/n): '))await readPart();
+    parts.sort(function(a,b){return a.price<b.price?-1:(a.price>b.price?1:0)});
+    last=parts;
+    await print('');
+    await print('لیست مرتب‌شده بر اساس قیمت (تومان):','tm-ok');
+    await table(parts);
+    await print('');
+    await print('Process finished with exit code 0','tm-dim');
+  }catch(e){
+    if(e!=='int')throw e;
+    await print('Traceback (most recent call last):','tm-err');
+    await print('KeyboardInterrupt','tm-err');
+  }
+  running=false;
+}
+async function exec(c){
+  var t=c.trim(),l=t.toLowerCase();if(!t)return;
+  if(hist[hist.length-1]!==t)hist.push(t);hi=hist.length;
+  if(l==='help'||l==='?'||l==='/?'){
+    await print('دستورهای موجود:');
+    var H=[['python parts.py','اجرای برنامهٔ ثبت قطعات'],['show','نمایش آخرین جدول مرتب‌شده'],['dir','فهرست فایل‌ها'],['clear | cls','پاک کردن صفحه'],['help','همین راهنما'],['↑  ↓','تاریخچهٔ دستورها'],['Ctrl+C','توقف برنامه']];
+    for(var i=0;i<H.length;i++){var r=cells('t2',H[i]);r.firstChild.className='tm-key';snd(0);if(!reduce)await sleep(70)}
+    return;
+  }
+  if(l==='clear'||l==='cls'){out.innerHTML='';return}
+  if(l==='dir'||l==='ls'){
+    await print(' Directory of C:\\parts','tm-dim');await print('');
+    await print('2025-12-01  09:00             1,284  parts.py');await print('               1 File(s)','tm-dim');return;
+  }
+  if(l==='show'){
+    if(!last.length){await print('هنوز داده‌ای ثبت نشده. اول python parts.py را اجرا کنید.','tm-err');return}
+    await table(last,true);return;
+  }
+  if(l==='python parts.py'||l==='py parts.py'||l==='run'||l==='start'){await program();return}
+  if(l==='python'||l==='py'){await print('برای اجرای برنامه بنویسید: python parts.py','tm-err');return}
+  if(l==='exit'){await print('این ترمینال آموزشی بسته نمی‌شود. برای تمیز کردن صفحه clear بزنید.','tm-dim');return}
+  await print("'"+t.split(/\s+/)[0]+"' is not recognized as an internal or external command,",'tm-err');
+  await print('operable program or batch file.','tm-err');
+}
+async function shell(){
+  for(;;){
+    var c;
+    try{c=await ask(SHELL,'sh',true)}catch(e){continue}
+    try{await exec(c)}catch(e){if(e!=='int')await print(String(e),'tm-err')}
+  }
+}
+chips.addEventListener('click',function(e){
+  var b=e.target.closest('.tm-chip');if(!b||busy||!pend||pend.kind!=='sh')return;
+  box.dataset.f='1';inp.value=b.dataset.c;mirror();submit();inp.focus({preventScroll:true});
+});
+(async function(){
+  await print('Class Terminal [Version 1.0]','tm-dim',true);
+  await print('Mohajer University \u00B7 Python class','tm-dim',true);
+  await print('');
+  await print('برای شروع بنویسید: help','tm-ok',true);
+  await print('');
+  shell();
+})();
 })();
 </script>
 </body>
