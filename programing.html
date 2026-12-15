@@ -488,6 +488,10 @@ body{padding-bottom:calc(var(--fh) + env(safe-area-inset-bottom,0px) + 12px)}
 .cpy.ok{background:linear-gradient(180deg,#9dffd0,#2ed68a);color:#04301d;border-color:transparent;box-shadow:0 3px 0 #0a7a52}
 .cpy:focus-visible{outline:3px solid #fff;outline-offset:2px}
 @media(prefers-reduced-motion:reduce){.cpy{transition:none}}
+
+.card2.soon{cursor:default;opacity:.85}
+.card2.soon:hover{transform:none}
+.go.soon{filter:grayscale(.75);opacity:.75;pointer-events:none}
 </style>
 </head>
 <body>
@@ -495,9 +499,9 @@ body{padding-bottom:calc(var(--fh) + env(safe-area-inset-bottom,0px) + 12px)}
 <h1>کلاس پایتون دانشگاه <span style="white-space:nowrap">مهاجر |</span> استاد مجید جان‌نثاری</h1>
 <p class="lead">یکی را انتخاب کنید و وارد درس تعاملی‌اش شوید. هر درس تم و رنگ خودش را دارد.</p>
 <div class="pick">
-<a class="glass card2 k0" href="#day-23azar"><div class="ct"><span class="ci" aria-hidden="true">🗓️</span><span class="new3d">✦ جلسه چهارم</span></div><h3>جزوه امروز دوشنبه ۲۳ آذر ۱۴۰۵</h3><p>فیبوناتچی، بازگشتی و فاکتوریل، و همهٔ ترکیب‌های یک مجموعه؛ با آموزش نوشتن قدم‌به‌قدم، کد کامل و دکمهٔ کپی کد.</p><span class="go">ورود به جزوه امروز</span></a>
-<a class="glass card2 k0" href="#day-9azar"><div class="ct"><span class="ci" aria-hidden="true">🗓️</span><span class="new3d silver">✦ جلسه سوم</span></div><h3>جزوه روز دوشنبه ۹ آذر ۱۴۰۵</h3><p>آموزش لیست و انواع مرتب‌سازی، مسئلهٔ قطعات خودرو با ترمینال تعاملی، و پاسخ سؤال کارنامهٔ دانش‌آموزان و سه معدل برتر، با کامپایلر آموزشی و trace.</p><span class="go">ورود به جزوه</span></a>
-<a class="glass card2 k0" href="#today"><div class="ct"><span class="ci" aria-hidden="true">🗓️</span><span class="new3d white">✦ جلسه دوم</span></div><h3>جزوه امروز دوشنبه ۲ آذر ۱۴۰۵</h3><p>جزوهٔ منابع و مطالب به‌همراه پاسخ سؤال مبنای ۲ (باینری) با کامپایلر و trace.</p><span class="go">ورود به جزوه امروز</span></a>
+<a class="glass card2 k0" href="#week-4azar"><div class="ct"><span class="ci" aria-hidden="true">🗓️</span><span class="new3d">✦ هفته چهارم</span></div><h3>جلسات این هفته پایتون (هفته چهارم آذر ۱۴۰۵)</h3><p>دو جلسه: جلسهٔ اصلی (دوشنبه ۲۳ آذر) با سه سؤال فیبوناتچی، بازگشتی و فاکتوریل، ترکیب‌ها؛ و جلسهٔ جبرانی که هنوز برگزار نشده.</p><span class="go">ورود به جلسات این هفته</span></a>
+<a class="glass card2 k0" href="#day-9azar"><div class="ct"><span class="ci" aria-hidden="true">🗓️</span><span class="new3d silver">✦ هفته دوم</span></div><h3>جلسات هفته دوم آذر ۱۴۰۵</h3><p>دوشنبه ۹ آذر: آموزش لیست و انواع مرتب‌سازی، مسئلهٔ قطعات خودرو با ترمینال تعاملی، و پاسخ سؤال کارنامهٔ دانش‌آموزان و سه معدل برتر، با کامپایلر آموزشی و trace.</p><span class="go">ورود به جزوه</span></a>
+<a class="glass card2 k0" href="#today"><div class="ct"><span class="ci" aria-hidden="true">🗓️</span><span class="new3d white">✦ هفته اول</span></div><h3>جلسات هفته اول آذر ۱۴۰۵</h3><p>دوشنبه ۲ آذر: جزوهٔ منابع و مطالب به‌همراه پاسخ سؤال مبنای ۲ (باینری) با کامپایلر و trace.</p><span class="go">ورود به جلسات هفته اول</span></a>
 <a class="glass card2 k2" href="#session-1"><div class="ct"><span class="ci" aria-hidden="true">📚</span><span class="new3d white">✦ جلسه اول</span></div><h3>جلسه اول</h3><p>جزوه جلسه اول، تفاوت زبان‌های مفسری و کامپایلری، و شیءگرایی در پایتون.</p><span class="go">ورود به جلسه اول</span></a>
 </div></div></div><div class="view" id="v-python-oop"><main>
 <section class="hero">
@@ -683,8 +687,8 @@ print(c2.info())   # Physics (4 credits)</pre></details>
 <section class="step rv" id="p4"><div class="num">✓</div><h2>خودتان را بسنجید</h2><div class="glass box" id="pq"></div>
 <p class="txt">گام بعد: لیست‌ها و ساختارهای بعدی جزوه. برای فهمیدن اینکه چرا در پایتون «همه‌چیز شیء است»، درس <a href="#python-oop" style="color:var(--a)">پایتون و OOP</a> را ببینید.</p></section>
 </main><footer>جزوه آموزشی برنامه‌نویسی پایتون، محمد علی Jannesari (فصل ۱ تا ۳)؛ با تکمیل شبیه‌سازهای تعاملی.</footer></div><div class="view" id="v-today"><main>
-<section class="hero"><h1>جزوه امروز<br>دوشنبه ۲ آذر ۱۴۰۵</h1>
-<p class="lead">پنج بخش برای امروز: جزوهٔ منابع و مطالب، و پاسخ چهار سؤال (باینری، ب.م.م، ک.م.م، ساختارهای داده).</p></section>
+<section class="hero"><h1>جلسهٔ هفته اول آذر<br>دوشنبه ۲ آذر ۱۴۰۵</h1>
+<p class="lead">پنج بخش برای این جلسه: جزوهٔ منابع و مطالب، و پاسخ چهار سؤال (باینری، ب.م.م، ک.م.م، ساختارهای داده).</p></section>
 <section class="step"><div class="num">۱</div><h2>یکی را انتخاب کنید</h2>
 <div class="pick" style="margin-top:14px">
 <a class="glass card2 k0" href="#today-notes"><div class="ct"><span class="ci" aria-hidden="true">📒</span><span class="tag">بخش ۱</span></div><h3>جزوه منابع درسی و مطالب</h3><p>توضیح کامل حافظهٔ هیپ و اصول شیءگرایی (کپسوله‌سازی، وراثت، چندریختی) با مثال و آزمون.</p><span class="go">باز کردن جزوه</span></a>
@@ -692,11 +696,11 @@ print(c2.info())   # Physics (4 credits)</pre></details>
 <a class="glass card2 k2" href="#today-gcd"><div class="ct"><span class="ci" aria-hidden="true">➗</span><span class="tag">بخش ۳</span></div><h3>سؤال: ب.م.م دو عدد</h3><p>برنامهٔ ساده با الگوریتم اقلیدس و کامپایلر آموزشی با trace.</p><span class="go">پاسخ را ببین</span></a>
 <a class="glass card2 k3" href="#today-lcm"><div class="ct"><span class="ci" aria-hidden="true">✖️</span><span class="tag">بخش ۴</span></div><h3>سؤال: ک.م.م دو عدد</h3><p>کوچک‌ترین مضرب مشترک با فرمول a×b÷ب.م.م و trace مرحله‌به‌مرحله.</p><span class="go">پاسخ را ببین</span></a>
 <a class="glass card2 k1" href="#today-collections"><div class="ct"><span class="ci" aria-hidden="true">🧩</span><span class="tag">بخش ۵</span></div><h3>سؤال: لیست، تاپل، دیکشنری و مجموعه</h3><p>جدول مقایسهٔ کامل: ترتیب، تکرار، تغییر، صدا زدن، افزودن و حذف، با منابع.</p><span class="go">پاسخ را ببین</span></a>
-</div></section></main><footer>جزوه امروز، دوشنبه ۲ آذر ۱۴۰۵</footer></div>
+</div></section></main><footer>جلسهٔ هفته اول آذر، دوشنبه ۲ آذر ۱۴۰۵</footer></div>
 
 <div class="view" id="v-today-notes"><main>
 <section class="hero"><h1>جزوه منابع درسی و مطالب<br>حافظهٔ هیپ و شیءگرایی</h1>
-<p class="lead">توضیح کامل‌تر مطالبی که امروز دیدیم: هیپ چیست، چرا با پشته فرق دارد و سه اصل شیءگرایی چطور کار می‌کنند.</p>
+<p class="lead">توضیح کامل‌تر مطالبی که در این جلسه دیدیم: هیپ چیست، چرا با پشته فرق دارد و سه اصل شیءگرایی چطور کار می‌کنند.</p>
 <div class="chips"><span>Heap</span><span>Stack</span><span>OOP</span></div><a class="btn p" href="#t1">شروع کنیم</a></section>
 
 <section class="step rv" id="t1"><div class="num">۱</div><h2>حافظهٔ هیپ (Heap) چیست؟</h2>
@@ -761,7 +765,7 @@ print(s1.introduce())      # Student Reza</pre></div></section>
 <div class="pdfhide"><p class="tip" id="gm">دو عدد بنویسید و «اجرا» را بزنید.</p><div class="res" id="gv"></div><div class="tw"><table class="tt"><thead><tr><th>دور</th><th>x</th><th>y</th><th>x % y</th></tr></thead><tbody id="gt"></tbody></table></div><pre class="out" id="go"></pre></div></div><p class="txt">خروجی برای ۱۲ و ۱۸: <code>GCD of 12 and 18 is 6</code></p></section>
 <section class="step rv" id="g3"><div class="num">۳</div><h2>نکته‌ها و راه کوتاه</h2><div class="gl"><div class="glass"><b>چرا x و y؟</b><span>a و b را برای چاپ نگه می‌داریم و روی کپی‌هایشان کار می‌کنیم.</span></div><div class="glass"><b>چرا r؟</b><span>باید باقیمانده را نگه داریم تا x و y را درست عوض کنیم.</span></div></div><p class="txt" style="margin-top:14px">راه کوتاه پایتون:</p><div class="glass box"><pre>import math
 print(math.gcd(12, 18))     # 6</pre></div><p class="tip">تمرین: ۱۷ و ۵ (ب.م.م ۱ یعنی نسبت به هم اول) و ۱۰۰ و ۷۵ را امتحان کنید.</p></section>
-</main><footer>پاسخ سؤال امروز: ب.م.م با الگوریتم اقلیدس.</footer></div>
+</main><footer>پاسخ سؤال هفته اول آذر: ب.م.م با الگوریتم اقلیدس.</footer></div>
 <div class="view" id="v-today-lcm"><main>
 <section class="hero"><h1>سؤال: ک.م.م دو عدد<br>برنامه، کامپایلر و trace</h1><p class="lead">برنامه‌ای بنویسید که دو عدد از کاربر بگیرد و کوچک‌ترین مضرب مشترک (ک.م.م) آن‌ها را چاپ کند.</p><p class="lead" style="margin:18px 0"><b>پاسخ کوتاه:</b> اول ب.م.م را با اقلیدس پیدا کن، بعد حاصل‌ضرب دو عدد را بر آن تقسیم کن.</p><a class="btn p" href="#l1">شروع کنیم</a></section>
 <section class="step rv" id="l1"><div class="num">۱</div><h2>ایده روی کاغذ (۱۲ و ۱۸)</h2><p class="txt">ک.م.م کوچک‌ترین عددی است که مضرب هر دو عدد باشد (توجه: «مضرب» مشترک، نه «مقسوم‌علیه»). فرمول: <b>ک.م.م = (a × b) ÷ ب.م.م</b>. پس اول ب.م.م را می‌سازیم (همان جدول اقلیدس).</p><div class="glass box tw"><table class="tt"><thead><tr><th>دور</th><th>x</th><th>y</th><th>x % y</th></tr></thead><tbody><tr><td>1</td><td>12</td><td>18</td><td>12</td></tr><tr><td>2</td><td>18</td><td>12</td><td>6</td></tr><tr><td>3</td><td>12</td><td>6</td><td>0</td></tr></tbody></table></div><p class="txt">ب.م.م ۱۲ و ۱۸ برابر ۶ است، پس ک.م.م = ۱۲ × ۱۸ ÷ ۶ = <code>36</code>.</p></section>
@@ -770,7 +774,7 @@ print(math.gcd(12, 18))     # 6</pre></div><p class="tip">تمرین: ۱۷ و ۵
 <div class="pdfhide"><p class="tip" id="lm">دو عدد بنویسید و «اجرا» را بزنید.</p><div class="res" id="lv"></div><div class="tw"><table class="tt"><thead><tr><th>دور</th><th>x</th><th>y</th><th>x % y</th></tr></thead><tbody id="lt"></tbody></table></div><pre class="out" id="lo"></pre></div></div><p class="txt">خروجی برای ۱۲ و ۱۸: <code>LCM of 12 and 18 is 36</code></p></section>
 <section class="step rv" id="l3"><div class="num">۳</div><h2>نکته‌ها و راه کوتاه</h2><div class="gl"><div class="glass"><b>چرا //؟</b><span>تقسیم صحیح است و جواب را عدد صحیح نگه می‌دارد.</span></div><div class="glass"><b>چرا ب.م.م لازم است؟</b><span>ضرب دو عدد عامل‌های مشترک را دو بار حساب می‌کند؛ تقسیم بر ب.م.م آن را جبران می‌کند.</span></div></div><p class="txt" style="margin-top:14px">راه کوتاه پایتون (نسخهٔ ۳٫۹ به بالا):</p><div class="glass box"><pre>import math
 print(math.lcm(12, 18))     # 36</pre></div><p class="tip">تمرین: ۴ و ۶، ۷ و ۵ (ک.م.م برابر حاصل‌ضرب) و ۸ و ۸ را امتحان کنید.</p></section>
-</main><footer>پاسخ سؤال امروز: ک.م.م با فرمول (a × b) // ب.م.م.</footer></div>
+</main><footer>پاسخ سؤال هفته اول آذر: ک.م.م با فرمول (a × b) // ب.م.م.</footer></div>
 <div class="view" id="v-today-collections"><main>
 <section class="hero"><h1>سؤال: لیست، تاپل، دیکشنری و مجموعه<br>مقایسهٔ کامل در پایتون</h1>
 <p class="lead">تفاوت چهار ساختار داده از نظر ترتیب، تکرار، قابل تغییر بودن، صدا زدن، افزودن و حذف؛ با جدول کامل، نمونه‌کد و منابع.</p>
@@ -816,7 +820,7 @@ print({1, 2} | {2, 3}, {1, 2} & {2, 3})   # {1, 2, 3} {2}</pre></div></section>
 <p class="tip" style="margin-top:14px">⚠️ <code>x = {}</code> دیکشنری خالی می‌سازد، نه مجموعه. تاپل ممکن است شیء تغییرپذیر (مثل لیست) داشته باشد و آن داخلی تغییر کند. کلید دیکشنری و عضو مجموعه باید تغییرناپذیر باشد.</p>
 <p class="src"><span>📚 منابع این بخش:</span><a href="https://docs.python.org/3/tutorial/datastructures.html" target="_blank" rel="noopener noreferrer">Python Docs · Data Structures ↗</a><a href="https://docs.python.org/3/library/stdtypes.html" target="_blank" rel="noopener noreferrer">Python Docs · Built-in Types ↗</a><a href="https://people.ece.ubc.ca/~edc/4653.may2018/06-Built-in-Data-Structures.html" target="_blank" rel="noopener noreferrer">VanderPlas · Whirlwind Tour of Python ↗</a><a href="https://cs.du.edu/~intropython/byte-of-python/data_structures.html" target="_blank" rel="noopener noreferrer">A Byte of Python · Data Structures ↗</a><a href="https://code.tutsplus.com/advanced-python-data-structures--net-32748a" target="_blank" rel="noopener noreferrer">Envato Tuts+ · Advanced Python Data Structures ↗</a><a href="https://www.blog.pythonlibrary.org/2020/03/31/python-101-learning-about-dictionaries/" target="_blank" rel="noopener noreferrer">Python 101 · Dictionaries ↗</a></p></section>
 <section class="step rv" id="cl4"><div class="num">✓</div><h2>خودتان را بسنجید</h2><div class="glass box" id="kq"></div></section>
-</main><footer>پاسخ سؤال امروز: مقایسهٔ list، tuple، dict و set؛ با استفاده از مستندات رسمی پایتون و چند منبع آموزشی.</footer></div>
+</main><footer>پاسخ سؤال هفته اول آذر: مقایسهٔ list، tuple، dict و set؛ با استفاده از مستندات رسمی پایتون و چند منبع آموزشی.</footer></div>
 <div class="view" id="v-today-binary"><main>
 <section class="hero"><h1>سؤال: مبنای ۲ یک عدد<br>برنامه، کامپایلر و trace</h1>
 <p class="lead">برنامه‌ای بنویسید که یک عدد دریافت و مبنای ۲ (باینری) آن را چاپ کند. با پایتون و ساده‌ترین روش.</p>
@@ -840,7 +844,7 @@ print({1, 2} | {2, 3}, {1, 2} & {2, 3})   # {1, 2, 3} {2}</pre></div></section>
 <div class="glass box"><pre>print(bin(13))             # 0b1101
 print(format(13, "b"))     # 1101</pre></div>
 <p class="tip">تمرین: عددهای ۱۰، ۲۵۵ و ۰ را در کامپایلر بالا امتحان کنید.</p></section>
-</main><footer>پاسخ سؤال امروز: تبدیل عدد به مبنای ۲ با تقسیم‌های متوالی بر ۲.</footer></div>
+</main><footer>پاسخ سؤال هفته اول آذر: تبدیل عدد به مبنای ۲ با تقسیم‌های متوالی بر ۲.</footer></div>
 <div class="view" id="v-session-1"><main>
 <section class="hero"><h1>جلسه اول<br>کلاس پایتون</h1>
 <p class="lead">سه بخش: جزوه جلسه اول، سؤال مفسری و کامپایلری، و سؤال شیءگرایی در پایتون.</p></section>
@@ -850,15 +854,23 @@ print(format(13, "b"))     # 1101</pre></div>
 <a class="glass card2 k2" href="#compiled-vs-interpreted"><div class="ct"><span class="ci" aria-hidden="true">⚙️</span><span class="tag">بخش ۲</span></div><h3>زبان‌های برنامه‌نویسی مفسری و کامپایلری</h3><p>تفاوت دقیق، شبیه‌ساز اجرا، مزایا و معایب و حالت ترکیبی.</p><span class="go">پاسخ را ببین</span></a>
 <a class="glass card2 k1" href="#python-oop"><div class="ct"><span class="ci" aria-hidden="true">🐍</span><span class="tag">بخش ۳</span></div><h3>آیا پایتون شیءگرا <span style="white-space:nowrap">(Object-Oriented)</span> است؟ چرا؟</h3><p>شیء و کلاس را با مثال‌های دانشگاهی یاد بگیرید و خودتان شیء بسازید.</p><span class="go">پاسخ را ببین</span></a>
 </div></section></main><footer>جلسه اول</footer></div>
+<div class="view" id="v-week-4azar"><main>
+<section class="hero"><h1>جلسات این هفته پایتون<br>هفته چهارم آذر ۱۴۰۵</h1>
+<p class="lead">هر هفته دو جلسه داریم: جلسهٔ اصلی و جلسهٔ جبرانی. یکی را انتخاب کنید.</p></section>
+<section class="step"><div class="num">۱</div><h2>جلسه‌های این هفته</h2>
+<div class="pick" style="margin-top:14px">
+<a class="glass card2 k1" href="#day-23azar"><div class="ct"><span class="ci" aria-hidden="true">🗓️</span><span class="tag">جلسهٔ اصلی</span></div><h3>دوشنبه ۲۳ آذر ۱۴۰۵</h3><p>سه سؤال: فیبوناتچی، بازگشتی و فاکتوریل، و همهٔ ترکیب‌های یک مجموعه؛ با آموزش نوشتن قدم‌به‌قدم و کد کامل قابل کپی.</p><span class="go">ورود به جلسهٔ اصلی</span></a>
+<div class="glass card2 k3 soon" aria-disabled="true"><div class="ct"><span class="ci" aria-hidden="true">🛠️</span><span class="tag">جلسهٔ جبرانی</span></div><h3>هنوز برگزار نشده</h3><p>بعد از برگزاری، آموزش و پاسخ سؤال‌های این جلسه همین‌جا اضافه می‌شود.</p><span class="go soon">به‌زودی</span></div>
+</div></section></main><footer>جلسات هفته چهارم آذر ۱۴۰۵</footer></div>
 <div class="view" id="v-day-23azar"><main>
-<section class="hero"><h1>جزوه امروز<br>دوشنبه ۲۳ آذر ۱۴۰۵</h1>
-<p class="lead">سه سؤال این جلسه، هر کدام در یک باکس جدا: آموزش نوشتن قدم‌به‌قدم، کد کامل و دکمهٔ «کپی کد».</p></section>
+<section class="hero"><h1>جلسهٔ اصلی هفته چهارم آذر<br>دوشنبه ۲۳ آذر ۱۴۰۵</h1>
+<p class="lead">سه سؤال این جلسه، هر کدام در یک باکس جدا: آموزش نوشتن قدم‌به‌قدم، کد کامل و دکمهٔ «کپی کد».<br><a href="#week-4azar" style="color:var(--a)">← جلسات هفته چهارم آذر</a></p></section>
 <section class="step"><div class="num">۱</div><h2>یکی را انتخاب کنید</h2>
 <div class="pick" style="margin-top:14px">
 <a class="glass card2 k1" href="#fibonacci"><div class="ct"><span class="ci" aria-hidden="true">🌱</span><span class="tag">سؤال ۱</span></div><h3>فیبوناتچی</h3><p>جملهٔ n‌ام با تابع بازگشتی؛ از ایده و درخت صدا زدن‌ها تا کد کامل و نسخهٔ سریع با lru_cache.</p><span class="go">پاسخ و آموزش را ببین</span></a>
 <a class="glass card2 k2" href="#factorial"><div class="ct"><span class="ci" aria-hidden="true">🔢</span><span class="tag">سؤال ۲</span></div><h3>بازگشتی و فاکتوریل</h3><p>تابعی که خودش را صدا می‌زند: حالت پایه، دنبال کردن factorial(4)، کد کامل و راه‌های دیگر.</p><span class="go">پاسخ و آموزش را ببین</span></a>
 <a class="glass card2 k3" href="#combinations"><div class="ct"><span class="ci" aria-hidden="true">🎯</span><span class="tag">سؤال ۳</span></div><h3>همهٔ ترکیب‌های یک مجموعه</h3><p>n اسم یا عدد، همهٔ انتخاب‌های ۱ تایی تا n تایی با itertools.combinations و شمارش کل حالت‌ها.</p><span class="go">پاسخ و آموزش را ببین</span></a>
-</div></section></main><footer>جزوه امروز دوشنبه ۲۳ آذر ۱۴۰۵</footer></div>
+</div></section></main><footer>جلسهٔ اصلی هفته چهارم آذر، دوشنبه ۲۳ آذر ۱۴۰۵</footer></div>
 <div class="view" id="v-fibonacci"><main>
 <section class="hero"><h1>سؤال ۱: فیبوناتچی<br>جملهٔ n‌ام با تابع بازگشتی</h1>
 <p class="lead">دنبالهٔ ۰، ۱، ۱، ۲، ۳، ۵، ۸، … را با یک تابع بازگشتی می‌نویسیم؛ از ایده تا کد کامل و نسخهٔ سریع.</p>
@@ -1152,14 +1164,14 @@ else:
 <div class="gl"><div class="glass"><b>💥 رشد انفجاری</b><span>با n = 20 تعداد کل ترکیب‌ها <code>1,048,575</code> می‌شود. n را کوچک نگه دارید.</span></div><div class="glass"><b>🔁 ترتیب مهم باشد؟</b><span>اگر ترتیب مهم است (علی-سارا با سارا-علی فرق دارد)، به‌جای combinations از <code>permutations</code> استفاده کنید.</span></div><div class="glass"><b>👯 عضو تکراری</b><span>اگر دو عضو یکسان وارد کنید، پایتون آن‌ها را دو عضوِ جدا می‌شمارد. برای حذف تکراری‌ها لیست را با <code>set</code> بسازید.</span></div><div class="glass"><b>🧮 فقط شمارش</b><span>برای فقط شمردن بدون چاپ: <code>math.comb(n, r)</code>.</span></div></div><p class="tip" style="margin-top:14px">خطای <code>ValueError</code> اگر کاربر به‌جای عدد حرف بنویسد (در <code>int(input())</code>) رخ می‌دهد؛ برای جلوگیری از آن از <code>try / except</code> استفاده کنید.</p><p class="src"><span>📚 منابع:</span><a href="https://docs.python.org/3/library/itertools.html#itertools.combinations" target="_blank" rel="noopener noreferrer">Python Docs · itertools.combinations ↗</a><a href="https://docs.python.org/3/library/math.html#math.comb" target="_blank" rel="noopener noreferrer">Python Docs · math.comb ↗</a></p></section>
 </main><footer>سؤال ۳: ترکیب‌ها</footer></div>
 <div class="view" id="v-day-9azar"><main>
-<section class="hero"><h1>جزوه روز<br>دوشنبه ۹ آذر ۱۴۰۵</h1>
+<section class="hero"><h1>جلسهٔ هفته دوم آذر<br>دوشنبه ۹ آذر ۱۴۰۵</h1>
 <p class="lead">سه بخش برای این جلسه: آموزش لیست و انواع مرتب‌سازی، مسئلهٔ قطعات خودرو با ترمینال تعاملی، و پاسخ سؤال کارنامهٔ دانش‌آموزان و سه معدل برتر.</p></section>
 <section class="step"><div class="num">۱</div><h2>یکی را انتخاب کنید</h2>
 <div class="pick" style="margin-top:14px">
 <a class="glass card2 k1" href="#python-lists"><div class="ct"><span class="ci" aria-hidden="true">📋</span><span class="tag">بخش ۱</span></div><h3>آموزش لیست در پایتون و انواع مرتب‌سازی</h3><p>از پایه: ساخت، صدا زدن، متدها، کپی، توابع هم‌خانواده؛ به‌همراه همهٔ روش‌های sort، sorted، key و ترتیب‌های چندگانه.</p><span class="go">ورود به جزوه</span></a>
 <a class="glass card2 k2" href="#car-parts"><div class="ct"><span class="ci" aria-hidden="true">🚗</span><span class="tag">بخش ۲</span></div><h3>مسئله: ثبت قطعات خودرو و مرتب‌سازی بر اساس قیمت</h3><p>حل قدم‌به‌قدم با لیست، دیکشنری، حلقه و sort، به‌همراه ترمینال تعاملی که خودت برنامه را اجرا می‌کنی.</p><span class="go">ورود به جزوه</span></a>
 <a class="glass card2 k3" href="#student-avg"><div class="ct"><span class="ci" aria-hidden="true">🎓</span><span class="tag">بخش ۳</span></div><h3>سؤال: کارنامهٔ دانش‌آموزان و سه معدل برتر</h3><p>n دانش‌آموز، سه درس تصادفی برای هرکدام، دریافت نمره‌ها و چاپ کارنامهٔ نفر اول تا سوم؛ فقط با if، for، لیست و sort، همراه با اجرای آزمایشی.</p><span class="go">پاسخ را ببین</span></a>
-</div></section></main><footer>جزوه روز دوشنبه ۹ آذر ۱۴۰۵</footer></div>
+</div></section></main><footer>جلسهٔ هفته دوم آذر، دوشنبه ۹ آذر ۱۴۰۵</footer></div>
 <div class="view" id="v-python-lists"><main>
 <section class="hero"><h1>آموزش لیست (list) در پایتون<br>از پایه تا انواع مرتب‌سازی</h1>
 <p class="lead">لیست چیست، چطور ساخته و صدا زده می‌شود، افزودن و حذف و کپی، توابع و ساختارهای هم‌خانواده، و بخش مهم این جلسه: همهٔ روش‌های مرتب‌سازی با <code>sort</code>، <code>sorted</code>، <code>key</code> و بیشتر.</p>
@@ -1622,7 +1634,7 @@ q[1].forEach(function(o,oi){var b=document.createElement('button');b.className='
 </script>
 <script>(function(){
 var $=function(i){return document.getElementById(i)};
-var V={'home':'home','today':'py','today-notes':'py','today-binary':'py','today-gcd':'py','today-lcm':'py','today-collections':'py','python-oop':'py','compiled-vs-interpreted':'cc','python-course':'py','student-avg':'py','python-lists':'py','car-parts':'py','day-9azar':'py','day-23azar':'py','fibonacci':'py','factorial':'py','combinations':'py','session-1':'py'};
+var V={'home':'home','today':'py','today-notes':'py','today-binary':'py','today-gcd':'py','today-lcm':'py','today-collections':'py','python-oop':'py','compiled-vs-interpreted':'cc','python-course':'py','student-avg':'py','python-lists':'py','car-parts':'py','day-9azar':'py','week-4azar':'py','day-23azar':'py','fibonacci':'py','factorial':'py','combinations':'py','session-1':'py'};
 function route(){var h=location.hash.slice(1);if(!V[h])h='home';
 Object.keys(V).forEach(function(k){$('v-'+k).classList.toggle('on',k===h)});
 document.body.dataset.page=V[h];$('back').hidden=h==='home';scrollTo({top:0,behavior:'instant'})}
@@ -1714,7 +1726,7 @@ document.querySelectorAll('#v-python-course .rv').forEach(function(){});
 <button class="btn dk" id="dnext" type="button" aria-label="بخش بعدی"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button></nav>
 <script>(function(){
 var $=function(i){return document.getElementById(i)};
-var LES=[['home','🏠','صفحه اصلی','انتخاب درس'],['today','🗓️','جزوه امروز ۲ آذر','جزوه امروز'],['today-notes','📒','جزوه منابع و مطالب','جزوه امروز'],['today-binary','🔢','مبنای ۲ یک عدد','سؤال امروز'],['today-gcd','➗','ب.م.م دو عدد','سؤال امروز'],['today-lcm','✖️','ک.م.م دو عدد','سؤال امروز'],['today-collections','🧩','لیست، تاپل، دیکشنری، مجموعه','سؤال امروز'],['session-1','1️⃣','جلسه اول','جلسه اول'],['python-course','📘','جزوه جلسه اول','جلسه اول'],['compiled-vs-interpreted','⚙️','مفسری و کامپایلری','جلسه اول'],['python-oop','🐍','آیا پایتون شیءگرا است؟','جلسه اول'],['day-9azar','🗓️','جزوه روز ۹ آذر','جزوه ۹ آذر'],['python-lists','📋','آموزش لیست و مرتب‌سازی','جزوه ۹ آذر'],['car-parts','🚗','مسئله: قطعات خودرو و sort','جزوه ۹ آذر'],['student-avg','🎓','کارنامه و سه معدل برتر','جزوه ۹ آذر'],['day-23azar','🗓️','جزوه امروز ۲۳ آذر','جزوه ۲۳ آذر'],['fibonacci','🌱','فیبوناتچی','جزوه ۲۳ آذر'],['factorial','🔢','بازگشتی و فاکتوریل','جزوه ۲۳ آذر'],['combinations','🎯','همهٔ ترکیب‌ها','جزوه ۲۳ آذر']];
+var LES=[['home','🏠','صفحه اصلی','انتخاب درس'],['today','🗓️','جلسهٔ هفته اول آذر','هفته اول آذر'],['today-notes','📒','جزوه منابع و مطالب','هفته اول آذر'],['today-binary','🔢','مبنای ۲ یک عدد','سؤال‌های هفته اول'],['today-gcd','➗','ب.م.م دو عدد','سؤال‌های هفته اول'],['today-lcm','✖️','ک.م.م دو عدد','سؤال‌های هفته اول'],['today-collections','🧩','لیست، تاپل، دیکشنری، مجموعه','سؤال‌های هفته اول'],['session-1','1️⃣','جلسه اول','جلسه اول'],['python-course','📘','جزوه جلسه اول','جلسه اول'],['compiled-vs-interpreted','⚙️','مفسری و کامپایلری','جلسه اول'],['python-oop','🐍','آیا پایتون شیءگرا است؟','جلسه اول'],['day-9azar','🗓️','جلسهٔ هفته دوم آذر','هفته دوم آذر'],['python-lists','📋','آموزش لیست و مرتب‌سازی','هفته دوم آذر'],['car-parts','🚗','مسئله: قطعات خودرو و sort','هفته دوم آذر'],['student-avg','🎓','کارنامه و سه معدل برتر','هفته دوم آذر'],['week-4azar','🗓️','جلسات هفته چهارم آذر','هفته چهارم آذر'],['day-23azar','🗓️','جلسهٔ اصلی هفته چهارم','هفته چهارم آذر'],['fibonacci','🌱','فیبوناتچی','هفته چهارم آذر'],['factorial','🔢','بازگشتی و فاکتوریل','هفته چهارم آذر'],['combinations','🎯','همهٔ ترکیب‌ها','هفته چهارم آذر']];
 var secs=[],ci=0,page='home';
 var fa=function(n){return Number(n).toLocaleString('fa-IR')};
 function pg(){var h=location.hash.slice(1);return LES.some(function(l){return l[0]===h})?h:'home'}
@@ -2170,11 +2182,11 @@ function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null
 function esc(x){return String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
 var META={
 'student-avg':{short:'سؤال کارنامهٔ سه معدل برتر',name:'سؤال: کارنامهٔ دانش‌آموزان و سه معدل برتر',file:'سوال-کارنامه-سه-معدل-برتر.pdf',kick:'سؤال پایتون · برنامه‌نویسی',fs:58,title:'کارنامه<br><span style="color:#fff">سه معدل برتر</span>',items:['ایده روی کاغذ','ساخت برنامه، قدم‌به‌قدم','برنامهٔ کامل و اجرای آزمایشی','نکته‌ها و تمرین'],src:'برنامهٔ پایتون فقط با if، for، لیست و sort',code:'students.<span style="color:#7cb7ee">append</span>([avg, i, name])\nstudents.sort(reverse=<span style="color:#FFD43B">True</span>)\n<span style="color:#FFD43B">for</span> k <span style="color:#FFD43B">in</span> range(3):\n    s = students[k]'},
-'today-gcd':{short:'سؤال ب.م.م',name:'سؤال امروز: ب.م.م دو عدد',file:'سوال-امروز-ب.م.م.pdf',kick:'جزوه امروز · دوشنبه ۲ آذر ۱۴۰۵',fs:64,title:'ب.م.م<br><span style="color:#fff">دو عدد</span>',items:['ایده اقلیدس روی کاغذ','برنامه و trace','نکته‌ها و راه کوتاه'],src:'برنامهٔ پایتون با الگوریتم اقلیدس',code:'<span style="color:#FFD43B">while</span> y != 0:\n    r = x % y\n    x = y\n    y = r'},
-'today-lcm':{short:'سؤال ک.م.م',name:'سؤال امروز: ک.م.م دو عدد',file:'سوال-امروز-ک.م.م.pdf',kick:'جزوه امروز · دوشنبه ۲ آذر ۱۴۰۵',fs:64,title:'ک.م.م<br><span style="color:#fff">دو عدد</span>',items:['ایده و فرمول','برنامه و trace','نکته‌ها و راه کوتاه'],src:'برنامهٔ پایتون با الگوریتم اقلیدس',code:'lcm = a * b // x\n<span style="color:#7cb7ee">print</span>(lcm)'},
-'today-collections':{short:'سؤال ساختارهای داده',name:'سؤال امروز: لیست، تاپل، دیکشنری و مجموعه',file:'سوال-امروز-لیست-تاپل-دیکشنری-مجموعه.pdf',kick:'جزوه امروز · دوشنبه ۲ آذر ۱۴۰۵',fs:54,title:'لیست، تاپل<br><span style="color:#fff">دیکشنری، مجموعه</span>',items:['جدول مقایسهٔ کامل','نمونه‌کد افزودن و حذف','کدام را کِی انتخاب کنیم؟','آزمون و منابع'],src:'منبع: مستندات رسمی پایتون و چند منبع آموزشی',code:'l = [1, 2]    <span style="color:#7f8ab5"># list</span>\nt = (1, 2)    <span style="color:#7f8ab5"># tuple</span>\nd = {"a": 1}  <span style="color:#7f8ab5"># dict</span>\ns = {1, 2}    <span style="color:#7f8ab5"># set</span>'},
-'today-notes':{short:'جزوه منابع و مطالب',name:'جزوه امروز ۲ آذر ۱۴۰۵: منابع و مطالب',file:'جزوه-امروز-۲-آذر-۱۴۰۵-منابع-و-مطالب.pdf',kick:'جزوه امروز · دوشنبه ۲ آذر ۱۴۰۵',fs:62,title:'حافظهٔ هیپ<br><span style="color:#fff">و شیءگرایی</span>',items:['حافظهٔ هیپ (Heap) چیست؟','سه ستون شیءگرایی','هیپ و شیءگرایی چه ربطی دارند؟','آزمون'],src:'منبع: <b style="color:#fff">GeeksforGeeks</b> و درس OOP',code:'<span style="color:#7cb7ee">a</span> = [1, 2, 3]\nb = a\nb.append(4)\n<span style="color:#7cb7ee">print</span>(a <span style="color:#FFD43B">is</span> b)  <span style="color:#7f8ab5"># True</span>'},
-'today-binary':{short:'سؤال مبنای ۲',name:'سؤال امروز: مبنای ۲ یک عدد',file:'سوال-امروز-مبنای-۲.pdf',kick:'جزوه امروز · دوشنبه ۲ آذر ۱۴۰۵',fs:64,title:'مبنای ۲<br><span style="color:#fff">یک عدد</span>',items:['ایده روی کاغذ','برنامه و trace','نکته‌ها و راه کوتاه'],src:'برنامهٔ پایتون با تقسیم بر ۲',code:'<span style="color:#FFD43B">while</span> n > 0:\n    r = n % 2\n    binary = <span style="color:#7cb7ee">str</span>(r) + binary\n    n = n // 2'},
+'today-gcd':{short:'سؤال ب.م.م',name:'سؤال هفته اول: ب.م.م دو عدد',file:'سوال-هفته-اول-ب.م.م.pdf',kick:'هفته اول آذر · دوشنبه ۲ آذر ۱۴۰۵',fs:64,title:'ب.م.م<br><span style="color:#fff">دو عدد</span>',items:['ایده اقلیدس روی کاغذ','برنامه و trace','نکته‌ها و راه کوتاه'],src:'برنامهٔ پایتون با الگوریتم اقلیدس',code:'<span style="color:#FFD43B">while</span> y != 0:\n    r = x % y\n    x = y\n    y = r'},
+'today-lcm':{short:'سؤال ک.م.م',name:'سؤال هفته اول: ک.م.م دو عدد',file:'سوال-هفته-اول-ک.م.م.pdf',kick:'هفته اول آذر · دوشنبه ۲ آذر ۱۴۰۵',fs:64,title:'ک.م.م<br><span style="color:#fff">دو عدد</span>',items:['ایده و فرمول','برنامه و trace','نکته‌ها و راه کوتاه'],src:'برنامهٔ پایتون با الگوریتم اقلیدس',code:'lcm = a * b // x\n<span style="color:#7cb7ee">print</span>(lcm)'},
+'today-collections':{short:'سؤال ساختارهای داده',name:'سؤال هفته اول: لیست، تاپل، دیکشنری و مجموعه',file:'سوال-هفته-اول-لیست-تاپل-دیکشنری-مجموعه.pdf',kick:'هفته اول آذر · دوشنبه ۲ آذر ۱۴۰۵',fs:54,title:'لیست، تاپل<br><span style="color:#fff">دیکشنری، مجموعه</span>',items:['جدول مقایسهٔ کامل','نمونه‌کد افزودن و حذف','کدام را کِی انتخاب کنیم؟','آزمون و منابع'],src:'منبع: مستندات رسمی پایتون و چند منبع آموزشی',code:'l = [1, 2]    <span style="color:#7f8ab5"># list</span>\nt = (1, 2)    <span style="color:#7f8ab5"># tuple</span>\nd = {"a": 1}  <span style="color:#7f8ab5"># dict</span>\ns = {1, 2}    <span style="color:#7f8ab5"># set</span>'},
+'today-notes':{short:'جزوه منابع و مطالب',name:'جزوه هفته اول آذر ۱۴۰۵: منابع و مطالب',file:'جزوه-هفته-اول-آذر-۱۴۰۵-منابع-و-مطالب.pdf',kick:'هفته اول آذر · دوشنبه ۲ آذر ۱۴۰۵',fs:62,title:'حافظهٔ هیپ<br><span style="color:#fff">و شیءگرایی</span>',items:['حافظهٔ هیپ (Heap) چیست؟','سه ستون شیءگرایی','هیپ و شیءگرایی چه ربطی دارند؟','آزمون'],src:'منبع: <b style="color:#fff">GeeksforGeeks</b> و درس OOP',code:'<span style="color:#7cb7ee">a</span> = [1, 2, 3]\nb = a\nb.append(4)\n<span style="color:#7cb7ee">print</span>(a <span style="color:#FFD43B">is</span> b)  <span style="color:#7f8ab5"># True</span>'},
+'today-binary':{short:'سؤال مبنای ۲',name:'سؤال هفته اول: مبنای ۲ یک عدد',file:'سوال-هفته-اول-مبنای-۲.pdf',kick:'هفته اول آذر · دوشنبه ۲ آذر ۱۴۰۵',fs:64,title:'مبنای ۲<br><span style="color:#fff">یک عدد</span>',items:['ایده روی کاغذ','برنامه و trace','نکته‌ها و راه کوتاه'],src:'برنامهٔ پایتون با تقسیم بر ۲',code:'<span style="color:#FFD43B">while</span> n > 0:\n    r = n % 2\n    binary = <span style="color:#7cb7ee">str</span>(r) + binary\n    n = n // 2'},
 'python-course':{short:'جزوهٔ پایتون',name:'جزوهٔ برنامه‌نویسی پایتون',file:'جزوه-پایتون-فصل-۱-تا-۳.pdf',kick:'جزوه آموزشی · فصل ۱ تا ۳',fs:78,title:'برنامه‌نویسی<br><span style="color:#fff">پایتون</span>',items:['معرفی پایتون و نحو دستورات','متغیرها، عملگرها و دستور شرطی if','ورودی و خروجی، تبدیل نوع و حلقه for'],src:'منبع جزوه: <b style="color:#fff">محمد علی Jannesari</b>',code:'<span style="color:#7f8ab5"># Python</span>\nname = <span style="color:#7dd3a8">"Python"</span>\n<span style="color:#7cb7ee">print</span>(<span style="color:#7dd3a8">"Hello World"</span>)\n<span style="color:#FFD43B">for</span> i <span style="color:#FFD43B">in</span> <span style="color:#7cb7ee">range</span>(3):\n    <span style="color:#7cb7ee">print</span>(i)'},
 'compiled-vs-interpreted':{short:'سؤال ۱',name:'سؤال ۱: مفسری یا کامپایلری؟',file:'سوال-۱-مفسری-یا-کامپایلری.pdf',kick:'سؤال ۱',fs:66,title:'مفسری<br><span style="color:#fff">یا کامپایلری؟</span>',items:['چرا به مترجم نیاز داریم؟','دو مترجم، دو روش','مقایسهٔ دقیق و مزایا و معایب','حالت ترکیبی و انتخاب درست'],src:'منبع: <b style="color:#fff">سون‌لرن</b>',code:'<span style="color:#7f8ab5"># interpreter</span>\nx = 10\n<span style="color:#7cb7ee">print</span>(x)   # 10\n<span style="color:#7cb7ee">print</span>(z)   # NameError'},
 'python-oop':{short:'سؤال ۳',name:'سؤال ۳: شیءگرایی در پایتون',file:'سوال-۳-شیءگرایی-در-پایتون.pdf',kick:'سؤال ۳ · Object-Oriented',fs:64,title:'آیا پایتون<br><span style="color:#fff">شیءگرا است؟</span>',items:['شیءگرایی (OOP) یعنی چه؟','شیء (Object) چیست؟','کلاس و رابطهٔ آن با شیء','چرا پایتون شیءگرا است؟','تمرین، آزمون و منابع'],src:'منابع: <b style="color:#fff">Harvard · Cornell · MIT</b>',code:'<span style="color:#FFD43B">class</span> Student:\n    <span style="color:#FFD43B">def</span> __init__(self, n):\n        self.name = n\ns1 = Student(<span style="color:#7dd3a8">"Sara"</span>)'}
@@ -2296,7 +2308,7 @@ async function run(pid){
 /* chooser (home) */
 var ch=el('div');ch.id='pdfchoose';ch.hidden=true;
 ch.innerHTML='<div class="glass pcard" role="dialog" aria-modal="true" aria-labelledby="pct"><h3 id="pct">کدام محتوا را دانلود کنم؟</h3>'
- +[['today-notes','📒','جزوه امروز: منابع و مطالب','دوشنبه ۲ آذر ۱۴۰۵'],['today-binary','🔢','سؤال امروز','مبنای ۲ یک عدد'],['today-gcd','➗','سؤال امروز','ب.م.م دو عدد'],['today-lcm','✖️','سؤال امروز','ک.م.م دو عدد'],['today-collections','🧩','سؤال امروز','لیست، تاپل، دیکشنری، مجموعه'],['python-course','📘','جزوه جلسه اول','برنامه‌نویسی پایتون'],['compiled-vs-interpreted','⚙️','جلسه اول','مفسری و کامپایلری'],['python-oop','🐍','جلسه اول','آیا پایتون شیءگرا است؟'],['student-avg','🎓','سؤال جدید','کارنامهٔ دانش‌آموزان و سه معدل برتر']].map(function(c){return '<button type="button" data-p="'+c[0]+'"><i>'+c[1]+'</i><span><b>'+c[2]+'</b><small>'+c[3]+'</small></span></button>'}).join('')
+ +[['today-notes','📒','جزوه هفته اول: منابع و مطالب','دوشنبه ۲ آذر ۱۴۰۵'],['today-binary','🔢','سؤال هفته اول','مبنای ۲ یک عدد'],['today-gcd','➗','سؤال هفته اول','ب.م.م دو عدد'],['today-lcm','✖️','سؤال هفته اول','ک.م.م دو عدد'],['today-collections','🧩','سؤال هفته اول','لیست، تاپل، دیکشنری، مجموعه'],['python-course','📘','جزوه جلسه اول','برنامه‌نویسی پایتون'],['compiled-vs-interpreted','⚙️','جلسه اول','مفسری و کامپایلری'],['python-oop','🐍','جلسه اول','آیا پایتون شیءگرا است؟'],['student-avg','🎓','سؤال جدید','کارنامهٔ دانش‌آموزان و سه معدل برتر']].map(function(c){return '<button type="button" data-p="'+c[0]+'"><i>'+c[1]+'</i><span><b>'+c[2]+'</b><small>'+c[3]+'</small></span></button>'}).join('')
  +'<button type="button" class="x" data-x>انصراف</button></div>';
 document.body.appendChild(ch);
 function showC(o){ch.hidden=!o;if(o)ch.querySelector('button').focus();else btn.focus()}
