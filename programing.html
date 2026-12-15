@@ -478,6 +478,16 @@ body{padding-bottom:calc(var(--fh) + env(safe-area-inset-bottom,0px) + 12px)}
 .tm-chip{font:600 .82rem ui-monospace,Consolas,monospace;direction:ltr;padding:6px 14px;border-radius:var(--r-pill,22px);border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:inherit;cursor:pointer}
 @media(max-width:560px){.tm{font-size:.8rem}.tm-row.t5{grid-template-columns:2.4ch minmax(0,1fr) minmax(0,1fr) max-content;gap:0 8px;margin-bottom:4px}.tm-row.t5>:nth-child(2){grid-column:2/-1}.tm-row.t5>:nth-child(3){grid-column:2;grid-row:2}.tm-row.t5>:nth-child(4){grid-column:3;grid-row:2}.tm-row.t5>:nth-child(5){grid-column:4;grid-row:2}.tm-row.t5>:nth-child(1){grid-row:1}}
 @media(prefers-reduced-motion:reduce){.tm-cur{animation:none}}
+
+/* ===== copy-code box ===== */
+.cb-h{display:flex;align-items:center;justify-content:space-between;gap:10px;direction:ltr}
+.cb-lang{font:700 .72rem ui-monospace,Consolas,monospace;letter-spacing:.08em;text-transform:uppercase;opacity:.6}
+.cpy{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border:1px solid rgba(255,255,255,.3);border-radius:var(--r-pill,22px);background:rgba(255,255,255,.14);color:inherit;cursor:pointer;direction:rtl;font:700 .82rem 'Vazirmatn',system-ui,sans-serif;box-shadow:0 3px 0 rgba(0,0,0,.28);transition:transform .2s cubic-bezier(.34,1.56,.64,1),background .2s,box-shadow .2s}
+.cpy:hover{transform:translateY(-2px);background:rgba(255,255,255,.24)}
+.cpy:active{transform:translateY(3px);box-shadow:0 0 0 rgba(0,0,0,.28)}
+.cpy.ok{background:linear-gradient(180deg,#9dffd0,#2ed68a);color:#04301d;border-color:transparent;box-shadow:0 3px 0 #0a7a52}
+.cpy:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.cpy{transition:none}}
 </style>
 </head>
 <body>
@@ -485,8 +495,9 @@ body{padding-bottom:calc(var(--fh) + env(safe-area-inset-bottom,0px) + 12px)}
 <h1>کلاس پایتون دانشگاه <span style="white-space:nowrap">مهاجر |</span> استاد مجید جان‌نثاری</h1>
 <p class="lead">یکی را انتخاب کنید و وارد درس تعاملی‌اش شوید. هر درس تم و رنگ خودش را دارد.</p>
 <div class="pick">
-<a class="glass card2 k0" href="#day-9azar"><div class="ct"><span class="ci" aria-hidden="true">🗓️</span><span class="new3d">✦ جلسه سوم</span></div><h3>جزوه روز دوشنبه ۹ آذر ۱۴۰۵</h3><p>آموزش لیست و انواع مرتب‌سازی، مسئلهٔ قطعات خودرو با ترمینال تعاملی، و پاسخ سؤال کارنامهٔ دانش‌آموزان و سه معدل برتر، با کامپایلر آموزشی و trace.</p><span class="go">ورود به جزوه</span></a>
-<a class="glass card2 k0" href="#today"><div class="ct"><span class="ci" aria-hidden="true">🗓️</span><span class="new3d silver">✦ جلسه دوم</span></div><h3>جزوه امروز دوشنبه ۲ آذر ۱۴۰۵</h3><p>جزوهٔ منابع و مطالب به‌همراه پاسخ سؤال مبنای ۲ (باینری) با کامپایلر و trace.</p><span class="go">ورود به جزوه امروز</span></a>
+<a class="glass card2 k0" href="#day-23azar"><div class="ct"><span class="ci" aria-hidden="true">🗓️</span><span class="new3d">✦ جلسه چهارم</span></div><h3>جزوه امروز دوشنبه ۲۳ آذر ۱۴۰۵</h3><p>فیبوناتچی، بازگشتی و فاکتوریل، و همهٔ ترکیب‌های یک مجموعه؛ با آموزش نوشتن قدم‌به‌قدم، کد کامل و دکمهٔ کپی کد.</p><span class="go">ورود به جزوه امروز</span></a>
+<a class="glass card2 k0" href="#day-9azar"><div class="ct"><span class="ci" aria-hidden="true">🗓️</span><span class="new3d silver">✦ جلسه سوم</span></div><h3>جزوه روز دوشنبه ۹ آذر ۱۴۰۵</h3><p>آموزش لیست و انواع مرتب‌سازی، مسئلهٔ قطعات خودرو با ترمینال تعاملی، و پاسخ سؤال کارنامهٔ دانش‌آموزان و سه معدل برتر، با کامپایلر آموزشی و trace.</p><span class="go">ورود به جزوه</span></a>
+<a class="glass card2 k0" href="#today"><div class="ct"><span class="ci" aria-hidden="true">🗓️</span><span class="new3d white">✦ جلسه دوم</span></div><h3>جزوه امروز دوشنبه ۲ آذر ۱۴۰۵</h3><p>جزوهٔ منابع و مطالب به‌همراه پاسخ سؤال مبنای ۲ (باینری) با کامپایلر و trace.</p><span class="go">ورود به جزوه امروز</span></a>
 <a class="glass card2 k2" href="#session-1"><div class="ct"><span class="ci" aria-hidden="true">📚</span><span class="new3d white">✦ جلسه اول</span></div><h3>جلسه اول</h3><p>جزوه جلسه اول، تفاوت زبان‌های مفسری و کامپایلری، و شیءگرایی در پایتون.</p><span class="go">ورود به جلسه اول</span></a>
 </div></div></div><div class="view" id="v-python-oop"><main>
 <section class="hero">
@@ -839,6 +850,307 @@ print(format(13, "b"))     # 1101</pre></div>
 <a class="glass card2 k2" href="#compiled-vs-interpreted"><div class="ct"><span class="ci" aria-hidden="true">⚙️</span><span class="tag">بخش ۲</span></div><h3>زبان‌های برنامه‌نویسی مفسری و کامپایلری</h3><p>تفاوت دقیق، شبیه‌ساز اجرا، مزایا و معایب و حالت ترکیبی.</p><span class="go">پاسخ را ببین</span></a>
 <a class="glass card2 k1" href="#python-oop"><div class="ct"><span class="ci" aria-hidden="true">🐍</span><span class="tag">بخش ۳</span></div><h3>آیا پایتون شیءگرا <span style="white-space:nowrap">(Object-Oriented)</span> است؟ چرا؟</h3><p>شیء و کلاس را با مثال‌های دانشگاهی یاد بگیرید و خودتان شیء بسازید.</p><span class="go">پاسخ را ببین</span></a>
 </div></section></main><footer>جلسه اول</footer></div>
+<div class="view" id="v-day-23azar"><main>
+<section class="hero"><h1>جزوه امروز<br>دوشنبه ۲۳ آذر ۱۴۰۵</h1>
+<p class="lead">سه سؤال این جلسه، هر کدام در یک باکس جدا: آموزش نوشتن قدم‌به‌قدم، کد کامل و دکمهٔ «کپی کد».</p></section>
+<section class="step"><div class="num">۱</div><h2>یکی را انتخاب کنید</h2>
+<div class="pick" style="margin-top:14px">
+<a class="glass card2 k1" href="#fibonacci"><div class="ct"><span class="ci" aria-hidden="true">🌱</span><span class="tag">سؤال ۱</span></div><h3>فیبوناتچی</h3><p>جملهٔ n‌ام با تابع بازگشتی؛ از ایده و درخت صدا زدن‌ها تا کد کامل و نسخهٔ سریع با lru_cache.</p><span class="go">پاسخ و آموزش را ببین</span></a>
+<a class="glass card2 k2" href="#factorial"><div class="ct"><span class="ci" aria-hidden="true">🔢</span><span class="tag">سؤال ۲</span></div><h3>بازگشتی و فاکتوریل</h3><p>تابعی که خودش را صدا می‌زند: حالت پایه، دنبال کردن factorial(4)، کد کامل و راه‌های دیگر.</p><span class="go">پاسخ و آموزش را ببین</span></a>
+<a class="glass card2 k3" href="#combinations"><div class="ct"><span class="ci" aria-hidden="true">🎯</span><span class="tag">سؤال ۳</span></div><h3>همهٔ ترکیب‌های یک مجموعه</h3><p>n اسم یا عدد، همهٔ انتخاب‌های ۱ تایی تا n تایی با itertools.combinations و شمارش کل حالت‌ها.</p><span class="go">پاسخ و آموزش را ببین</span></a>
+</div></section></main><footer>جزوه امروز دوشنبه ۲۳ آذر ۱۴۰۵</footer></div>
+<div class="view" id="v-fibonacci"><main>
+<section class="hero"><h1>سؤال ۱: فیبوناتچی<br>جملهٔ n‌ام با تابع بازگشتی</h1>
+<p class="lead">دنبالهٔ ۰، ۱، ۱، ۲، ۳، ۵، ۸، … را با یک تابع بازگشتی می‌نویسیم؛ از ایده تا کد کامل و نسخهٔ سریع.</p>
+<div class="chips"><span>recursion</span><span>def</span><span>if / else</span><span>f-string</span></div>
+<p class="lead" style="margin:18px 0"><b>پاسخ کوتاه:</b> هر جمله جمع دو جملهٔ قبلی است: <code>fibonacci(n-1) + fibonacci(n-2)</code>، با حالت پایه‌ی <code>n &lt;= 1</code>.</p><a class="btn p" href="#fi1">شروع کنیم</a></section>
+<section class="step rv" id="fi1"><div class="num">۱</div><h2>فیبوناتچی چیست؟</h2>
+<p class="txt">دنبالهٔ فیبوناتچی با <b>۰ و ۱</b> شروع می‌شود و هر جمله‌ی بعدی، <b>جمع دو جملهٔ قبلی</b> است. شمارهٔ جمله‌ها (<code>n</code>) از صفر شروع می‌شود.</p><div class="glass box tw"><table class="cmp"><thead><tr><th class="c1">n</th><th class="c1">0</th><th class="c1">1</th><th class="c1">2</th><th class="c1">3</th><th class="c1">4</th><th class="c1">5</th><th class="c1">6</th><th class="c1">7</th><th class="c1">8</th><th class="c1">9</th><th class="c1">10</th></tr></thead><tbody><tr><th class="r">F(n)</th><td>0</td><td>1</td><td>1</td><td>2</td><td>3</td><td>5</td><td>8</td><td>13</td><td>21</td><td>34</td><td>55</td></tr></tbody></table></div><p class="tip" style="margin-top:14px">مثلاً جملهٔ شمارهٔ ۷ برابر <b>۱۳</b> است، چون ۵ + ۸ = ۱۳.</p></section>
+<section class="step rv" id="fi2"><div class="num">۲</div><h2>ایدهٔ بازگشتی (Recursion)</h2>
+<p class="txt">تابع <b>بازگشتی</b> یعنی تابعی که خودش را صدا می‌زند. دو چیز لازم دارد: یک <b>حالت پایه</b> که جواب را بدون صدا زدن دوباره می‌دهد (اینجا <code>n</code> صفر یا یک است و جوابش خود <code>n</code> است)، و یک <b>حالت بازگشتی</b> که مسئله را به دو مسئلهٔ کوچک‌تر می‌شکند: <code>fibonacci(n-1) + fibonacci(n-2)</code>.</p><h3 class="sh">درخت صدا زدن‌ها برای fibonacci(4)</h3><div class="glass box"><pre>fibonacci(4)
+├─ fibonacci(3)
+│  ├─ fibonacci(2)
+│  │  ├─ fibonacci(1) → 1
+│  │  └─ fibonacci(0) → 0
+│  └─ fibonacci(1) → 1
+└─ fibonacci(2)
+   ├─ fibonacci(1) → 1
+   └─ fibonacci(0) → 0
+# نتیجه: (1 + 0) + 1 + (1 + 0) = 3</pre></div></section>
+<section class="step rv" id="fi3"><div class="num">۳</div><h2>آموزش نوشتن، قدم‌به‌قدم</h2>
+<h3 class="sh">گام ۱: تابع</h3><p class="txt">اول تابع را می‌نویسیم. اگر <code>n</code> کوچک‌تر یا مساوی ۱ بود، همان را برمی‌گردانیم (حالت پایه)، وگرنه جمع دو جملهٔ قبل.</p><div class="glass box"><pre>def fibonacci(n):
+    if n &lt;= 1:
+        return n
+    return fibonacci(n - 1) + fibonacci(n - 2)</pre></div><h3 class="sh">گام ۲: تیتر زیبا</h3><p class="txt"><code>print</code> برای نمایش متن است. ضرب یک رشته در عدد آن را تکرار می‌کند، پس <code>"═" * 34</code> یک خط با ۳۴ علامت <code>═</code> می‌سازد.</p><div class="glass box"><pre>print("╔══════════════════════════════╗")
+print("       🌱 دنیای فیبوناچی")
+print("╚══════════════════════════════╝")</pre></div><h3 class="sh">گام ۳: گرفتن عدد از کاربر</h3><p class="txt"><code>input()</code> همیشه یک <b>رشته</b> می‌دهد و <code>int()</code> آن را به عدد صحیح تبدیل می‌کند.</p><div class="glass box"><pre>n = int(input("✨ دوست داری جمله چندم فیبوناچی رو پیدا کنیم؟ "))</pre></div><h3 class="sh">گام ۴: بررسی و چاپ نتیجه</h3><p class="txt">عدد منفی معنی ندارد؛ پس با <code>if</code> بررسی می‌کنیم. وگرنه تابع را صدا می‌زنیم و با <b>f-string</b> (رشته‌ای که با <code>f</code> شروع می‌شود و داخل <code>{ }</code> متغیر می‌پذیرد) چاپ می‌کنیم.</p><div class="glass box"><pre>if n &lt; 0:
+    print("❌ لطفاً یک عدد نامنفی وارد کن!")
+else:
+    result = fibonacci(n)
+
+    print("\n" + "═" * 34)
+    print(f"🎯 جمله شماره {n} فیبوناچی:")
+    print(f"💎 نتیجه نهایی: {result}")
+    print("═" * 34)</pre></div></section>
+<section class="step rv" id="fi4"><div class="num">۴</div><h2>کد کامل (آمادهٔ کپی)</h2>
+<p class="txt">همهٔ گام‌ها کنار هم. با دکمهٔ «کپی کد» آن را بردارید و در هر برنامه‌ای (PyCharm، VS Code، IDLE یا فایل <code>fib.py</code>) اجرا کنید.</p><div class="glass box cb"><div class="cb-h"><span class="cb-lang">python</span><button type="button" class="cpy" aria-label="کپی کد"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cpy-l">کپی کد</span></button></div><pre>def fibonacci(n):
+    if n &lt;= 1:
+        return n
+    return fibonacci(n - 1) + fibonacci(n - 2)
+
+
+print("╔══════════════════════════════╗")
+print("       🌱 دنیای فیبوناچی")
+print("╚══════════════════════════════╝")
+
+n = int(input("✨ دوست داری جمله چندم فیبوناچی رو پیدا کنیم؟ "))
+
+if n &lt; 0:
+    print("❌ لطفاً یک عدد نامنفی وارد کن!")
+else:
+    result = fibonacci(n)
+
+    print("\n" + "═" * 34)
+    print(f"🎯 جمله شماره {n} فیبوناچی:")
+    print(f"💎 نتیجه نهایی: {result}")
+    print("═" * 34)</pre></div></section>
+<section class="step rv" id="fi5"><div class="num">۵</div><h2>نمونهٔ اجرا</h2>
+<p class="txt">ورودی <code>7</code>:</p><div class="glass box"><pre>✨ دوست داری جمله چندم فیبوناچی رو پیدا کنیم؟ 7
+
+══════════════════════════════════
+🎯 جمله شماره 7 فیبوناچی:
+💎 نتیجه نهایی: 13
+══════════════════════════════════</pre></div></section>
+<section class="step rv" id="fi6"><div class="num">۶</div><h2>نکته‌ها و نسخهٔ سریع</h2>
+<p class="txt">این نسخه برای عددهای کوچک عالی است، ولی <b>هر صدا زدن دو صدا زدن دیگر می‌سازد</b> و تعداد صدا زدن‌ها خیلی سریع زیاد می‌شود:</p><div class="glass box tw"><table class="cmp"><thead><tr><th class="c1">n</th><th class="c1">5</th><th class="c1">10</th><th class="c1">20</th><th class="c1">30</th></tr></thead><tbody><tr><th class="r">تعداد صدا زدن‌ها</th><td>15</td><td>177</td><td>21,891</td><td>2,692,537</td></tr></tbody></table></div><p class="txt">پس برای <code>n</code> حدود ۳۵ به بالا کند می‌شود. راه حل یک خط است: به تابع «حافظه» بدهید تا جواب هر <code>n</code> را فقط یک بار حساب کند.</p><div class="glass box cb"><div class="cb-h"><span class="cb-lang">python</span><button type="button" class="cpy" aria-label="کپی کد"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cpy-l">کپی کد</span></button></div><pre>from functools import lru_cache
+
+
+@lru_cache(maxsize=None)      # جواب‌های قبلی را به خاطر می‌سپارد
+def fibonacci(n):
+    if n &lt;= 1:
+        return n
+    return fibonacci(n - 1) + fibonacci(n - 2)
+
+
+print(fibonacci(300))</pre></div><p class="tip" style="margin-top:14px">⚠️ اگر کاربر حرف یا عدد اعشاری بنویسد، <code>int()</code> خطای <code>ValueError</code> می‌دهد. برای جلوگیری، ورودی را داخل <code>try / except ValueError</code> بگیرید. همچنین بازگشتی خیلی عمیق (حدود هزار سطح) <code>RecursionError</code> می‌دهد.</p><p class="src"><span>📚 منابع:</span><a href="https://docs.python.org/3/tutorial/controlflow.html#defining-functions" target="_blank" rel="noopener noreferrer">Python Docs · Defining Functions ↗</a><a href="https://docs.python.org/3/library/functools.html#functools.lru_cache" target="_blank" rel="noopener noreferrer">Python Docs · functools.lru_cache ↗</a></p></section>
+</main><footer>سؤال ۱: فیبوناتچی</footer></div>
+<div class="view" id="v-factorial"><main>
+<section class="hero"><h1>سؤال ۲: تابع بازگشتی و فاکتوریل<br>n! با صدا زدن خود تابع</h1>
+<p class="lead">تابعی که خودش را صدا می‌زند: حالت پایه، حالت بازگشتی، دنبال کردن مرحله‌به‌مرحله و کد کامل.</p>
+<div class="chips"><span>recursion</span><span>factorial</span><span>base case</span><span>int()</span></div>
+<p class="lead" style="margin:18px 0"><b>پاسخ کوتاه:</b> <code>factorial(n) = n * factorial(n - 1)</code> و حالت پایه: فاکتوریل ۰ و ۱ برابر ۱ است.</p><a class="btn p" href="#fa1">شروع کنیم</a></section>
+<section class="step rv" id="fa1"><div class="num">۱</div><h2>فاکتوریل چیست؟</h2>
+<p class="txt">فاکتوریل عدد <code>n</code> (می‌نویسیم <code>n!</code>) یعنی حاصل‌ضرب همهٔ عددهای صحیح از ۱ تا <code>n</code>. قرارداد مهم: <b>۰! = ۱</b>.</p><div class="glass box tw"><table class="cmp"><thead><tr><th class="c1">n</th><th class="c1">0</th><th class="c1">1</th><th class="c1">2</th><th class="c1">3</th><th class="c1">4</th><th class="c1">5</th><th class="c1">6</th><th class="c1">7</th><th class="c1">8</th></tr></thead><tbody><tr><th class="r">n!</th><td>1</td><td>1</td><td>2</td><td>6</td><td>24</td><td>120</td><td>720</td><td>5,040</td><td>40,320</td></tr></tbody></table></div><p class="tip" style="margin-top:14px">رابطهٔ کلیدی: <b>n! = n × (n−1)!</b> مثلاً ۵! = ۵ × ۴! . همین رابطه تابع بازگشتی را می‌سازد.</p></section>
+<section class="step rv" id="fa2"><div class="num">۲</div><h2>بازگشت یعنی چه؟ (دنبال کردن factorial(4))</h2>
+<p class="txt">تابع تا رسیدن به <b>حالت پایه</b> (۰ یا ۱) خودش را با عدد کوچک‌تر صدا می‌زند و منتظر جواب می‌ماند. وقتی به پایه رسید، جواب‌ها از پایین به بالا برمی‌گردند و ضرب می‌شوند.</p><div class="glass box"><pre>factorial(4)
+= 4 * factorial(3)
+= 4 * (3 * factorial(2))
+= 4 * (3 * (2 * factorial(1)))
+= 4 * (3 * (2 * 1))        ← حالت پایه: factorial(1) = 1
+= 4 * (3 * 2)
+= 4 * 6
+= 24</pre></div><p class="tip" style="margin-top:14px">بدون حالت پایه، تابع برای همیشه خودش را صدا می‌زند و پایتون <code>RecursionError</code> می‌دهد.</p></section>
+<section class="step rv" id="fa3"><div class="num">۳</div><h2>آموزش نوشتن، قدم‌به‌قدم</h2>
+<h3 class="sh">گام ۱: تابع</h3><p class="txt">حالت پایه: اگر <code>n</code> صفر یا یک بود جواب ۱ است. وگرنه <code>n</code> ضرب در فاکتوریلِ یکی کمتر.</p><div class="glass box"><pre>def factorial(n):
+    if n == 0 or n == 1:
+        return 1
+    return n * factorial(n - 1)</pre></div><h3 class="sh">گام ۲: تیتر و ورودی</h3><div class="glass box"><pre>print("╔══════════════════════════════╗")
+print("       🔢 ماشین حساب فاکتوریل")
+print("╚══════════════════════════════╝")
+
+n = int(input("🚀 چه عددی رو دوست داری فاکتوریلش رو حساب کنیم؟ "))</pre></div><h3 class="sh">گام ۳: بررسی و چاپ نتیجه</h3><p class="txt">فاکتوریل برای عدد منفی تعریف نشده، پس اول آن را با <code>if</code> رد می‌کنیم.</p><div class="glass box"><pre>if n &lt; 0:
+    print("❌ فاکتوریل برای اعداد منفی تعریف نشده!")
+else:
+    result = factorial(n)
+
+    print("\n" + "═" * 34)
+    print(f"🧮 فاکتوریل عدد {n}:")
+    print(f"💎 نتیجه نهایی: {result}")
+    print("═" * 34)</pre></div></section>
+<section class="step rv" id="fa4"><div class="num">۴</div><h2>کد کامل (آمادهٔ کپی)</h2>
+<p class="txt">کل برنامه؛ با دکمهٔ «کپی کد» بردارید و هرجا خواستید اجرا کنید.</p><div class="glass box cb"><div class="cb-h"><span class="cb-lang">python</span><button type="button" class="cpy" aria-label="کپی کد"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cpy-l">کپی کد</span></button></div><pre>def factorial(n):
+    if n == 0 or n == 1:
+        return 1
+    return n * factorial(n - 1)
+
+
+print("╔══════════════════════════════╗")
+print("       🔢 ماشین حساب فاکتوریل")
+print("╚══════════════════════════════╝")
+
+n = int(input("🚀 چه عددی رو دوست داری فاکتوریلش رو حساب کنیم؟ "))
+
+if n &lt; 0:
+    print("❌ فاکتوریل برای اعداد منفی تعریف نشده!")
+else:
+    result = factorial(n)
+
+    print("\n" + "═" * 34)
+    print(f"🧮 فاکتوریل عدد {n}:")
+    print(f"💎 نتیجه نهایی: {result}")
+    print("═" * 34)</pre></div></section>
+<section class="step rv" id="fa5"><div class="num">۵</div><h2>نمونهٔ اجرا</h2>
+<p class="txt">ورودی <code>5</code>:</p><div class="glass box"><pre>🚀 چه عددی رو دوست داری فاکتوریلش رو حساب کنیم؟ 5
+
+══════════════════════════════════
+🧮 فاکتوریل عدد 5:
+💎 نتیجه نهایی: 120
+══════════════════════════════════</pre></div></section>
+<section class="step rv" id="fa6"><div class="num">۶</div><h2>نکته‌ها و راه‌های دیگر</h2>
+<p class="txt">عددهای بزرگ مشکلی ندارند، چون عدد صحیح در پایتون محدودیت اندازه ندارد (مثلاً <code>25!</code> برابر <code>15511210043330985984000000</code> است). ولی بازگشتی هر بار یک «طبقه» به حافظهٔ صدا زدن‌ها اضافه می‌کند و پایتون به‌طور پیش‌فرض حدود هزار طبقه اجازه می‌دهد؛ در تست من <code>factorial(1100)</code> خطای <code>RecursionError</code> داد. دو راه دیگر:</p><div class="glass box cb"><div class="cb-h"><span class="cb-lang">python</span><button type="button" class="cpy" aria-label="کپی کد"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cpy-l">کپی کد</span></button></div><pre>import math
+
+# راه ۱: حلقه (بدون محدودیت عمق)
+def factorial_loop(n):
+    result = 1
+    for i in range(2, n + 1):
+        result *= i
+    return result
+
+# راه ۲: تابع آمادهٔ پایتون
+print(factorial_loop(5))        # 120
+print(math.factorial(5))        # 120</pre></div><p class="src"><span>📚 منابع:</span><a href="https://docs.python.org/3/library/math.html#math.factorial" target="_blank" rel="noopener noreferrer">Python Docs · math.factorial ↗</a><a href="https://docs.python.org/3/library/sys.html#sys.setrecursionlimit" target="_blank" rel="noopener noreferrer">Python Docs · sys.setrecursionlimit ↗</a><a href="https://docs.python.org/3/tutorial/controlflow.html#defining-functions" target="_blank" rel="noopener noreferrer">Python Docs · Defining Functions ↗</a></p></section>
+</main><footer>سؤال ۲: بازگشتی و فاکتوریل</footer></div>
+<div class="view" id="v-combinations"><main>
+<section class="hero"><h1>سؤال ۳: همهٔ ترکیب‌های یک مجموعه<br>از ۱ تایی تا n تایی</h1>
+<p class="lead">n اسم یا عدد از کاربر می‌گیریم و همهٔ انتخاب‌های ممکن (ترکیب‌ها) را با itertools.combinations می‌سازیم و می‌شماریم.</p>
+<div class="chips"><span>combinations</span><span>itertools</span><span>for</span><span>tuple</span></div>
+<p class="lead" style="margin:18px 0"><b>پاسخ کوتاه:</b> <code>combinations(items, r)</code> همهٔ انتخاب‌های r تایی را می‌دهد؛ با حلقهٔ <code>r</code> از ۱ تا n، همهٔ حالت‌ها (۲<sup>n</sup> − ۱) ساخته می‌شود.</p><a class="btn p" href="#co1">شروع کنیم</a></section>
+<section class="step rv" id="co1"><div class="num">۱</div><h2>ترکیب چیست؟</h2>
+<p class="txt"><b>ترکیب</b> یعنی انتخاب چند عضو از یک مجموعه که در آن <b>ترتیب مهم نیست</b>: انتخاب «علی و سارا» با «سارا و علی» یکی حساب می‌شود. اعضا می‌توانند اسم یا عدد باشند.</p><div class="glass box"><pre>مجموعه: {Ali, Sara, Reza}
+
+۱ تایی:  (Ali)  (Sara)  (Reza)             → 3 حالت
+۲ تایی:  (Ali, Sara)  (Ali, Reza)  (Sara, Reza) → 3 حالت
+۳ تایی:  (Ali, Sara, Reza)                  → 1 حالت
+جمع: 3 + 3 + 1 = 7</pre></div><div class="glass box tw"><table class="cmp"><thead><tr><th class="c1">n</th><th class="c1">1</th><th class="c1">2</th><th class="c1">3</th><th class="c1">4</th><th class="c1">5</th><th class="c1">10</th></tr></thead><tbody><tr><th class="r">همهٔ حالت‌ها (۱ تا n تایی)</th><td>1</td><td>3</td><td>7</td><td>15</td><td>31</td><td>1,023</td></tr></tbody></table></div><p class="tip" style="margin-top:14px">تعداد کل = <b>2<sup>n</sup> − 1</b>. تعداد انتخاب <code>r</code> تایی از <code>n</code> عضو هم <b>n! / (r! × (n−r)!)</b> است.</p></section>
+<section class="step rv" id="co2"><div class="num">۲</div><h2>ابزار اصلی: itertools.combinations</h2>
+<p class="txt">پایتون ماژول آمادهٔ <code>itertools</code> دارد. <code>combinations(items, r)</code> همهٔ انتخاب‌های <code>r</code> تایی را یکی‌یکی می‌دهد (هر کدام به شکل یک <b>تاپل</b>). برای دیدن همه‌شان آن را با <code>list()</code> بپیچید.</p><div class="glass box"><pre>from itertools import combinations
+
+print(list(combinations(["Ali", "Sara", "Reza"], 2)))
+# [('Ali', 'Sara'), ('Ali', 'Reza'), ('Sara', 'Reza')]
+
+print(list(combinations([5, 8, 9], 3)))
+# [(5, 8, 9)]</pre></div></section>
+<section class="step rv" id="co3"><div class="num">۳</div><h2>آموزش نوشتن، قدم‌به‌قدم</h2>
+<h3 class="sh">گام ۱: ایمپورت، تیتر و تعداد اعضا</h3><div class="glass box"><pre>from itertools import combinations
+
+print("╔══════════════════════════════╗")
+print("       🎯 کارخانه ساخت ترکیب")
+print("╚══════════════════════════════╝")
+
+n = int(input("👥 چند عضو می‌خوای وارد مجموعه کنی؟ "))</pre></div><h3 class="sh">گام ۲: اسم یا عدد؟</h3><p class="txt">اول مطمئن می‌شویم <code>n</code> مثبت است. بعد با <code>kind not in ["1", "2"]</code> بررسی می‌کنیم کاربر فقط ۱ یا ۲ زده باشد (<code>in</code> یعنی «داخل لیست هست؟»).</p><div class="glass box"><pre>if n &lt;= 0:
+    print("❌ تعداد اعضا باید بیشتر از صفر باشه!")
+
+else:
+    print("\n📌 نوع اعضای مجموعه رو انتخاب کن:")
+    print("1. 📝 اسم")
+    print("2. 🔢 عدد")
+
+    kind = input("✨ انتخاب تو (1 یا 2): ")
+
+    if kind not in ["1", "2"]:
+        print("❌ انتخاب نامعتبره!")
+
+    else:
+        ...      # ادامه در گام بعد</pre></div><h3 class="sh">گام ۳: گرفتن اعضا در یک حلقه</h3><p class="txt">یک لیست خالی می‌سازیم و <code>n</code> بار می‌پرسیم. <code>i + 1</code> چون <code>range</code> از صفر شروع می‌کند ولی ما می‌خواهیم «عضو شمارهٔ ۱» را ببینیم. اگر نوع «عدد» بود، <code>int()</code> می‌زنیم.</p><div class="glass box"><pre>        items = []
+
+        for i in range(n):
+            if kind == "1":
+                item = input(f"👤 اسم عضو شماره {i + 1} رو وارد کن: ")
+            else:
+                item = int(input(f"🔢 عدد عضو شماره {i + 1} رو وارد کن: "))
+
+            items.append(item)</pre></div><h3 class="sh">گام ۴: ساختن و چاپ همهٔ ترکیب‌ها</h3><p class="txt">حلقهٔ بیرونی اندازهٔ انتخاب <code>r</code> را از ۱ تا <code>n</code> عوض می‌کند (<code>range(1, n + 1)</code>)، حلقهٔ داخلی ترکیب‌های همان اندازه را چاپ می‌کند و <code>total</code> آن‌ها را می‌شمارد.</p><div class="glass box"><pre>        print("\n" + "═" * 38)
+        print("🎉 ترکیب‌های ممکن مجموعه تو")
+        print("═" * 38)
+
+        total = 0
+
+        for r in range(1, n + 1):
+            print(f"\n🌟 ترکیب‌های {r} تایی:")
+
+            for item in combinations(items, r):
+                print("  ➜", item)
+                total += 1
+
+        print("\n" + "═" * 38)
+        print(f"💎 تعداد کل ترکیب‌ها: {total}")
+        print("🏆 عملیات با موفقیت انجام شد!")
+        print("═" * 38)</pre></div></section>
+<section class="step rv" id="co4"><div class="num">۴</div><h2>کد کامل (آمادهٔ کپی)</h2>
+<p class="txt">کل برنامه یک‌جا. با دکمهٔ «کپی کد» بردارید و داخل هر برنامه‌ای اجرا کنید.</p><div class="glass box cb"><div class="cb-h"><span class="cb-lang">python</span><button type="button" class="cpy" aria-label="کپی کد"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cpy-l">کپی کد</span></button></div><pre>from itertools import combinations
+
+print("╔══════════════════════════════╗")
+print("       🎯 کارخانه ساخت ترکیب")
+print("╚══════════════════════════════╝")
+
+n = int(input("👥 چند عضو می‌خوای وارد مجموعه کنی؟ "))
+
+if n &lt;= 0:
+    print("❌ تعداد اعضا باید بیشتر از صفر باشه!")
+
+else:
+    print("\n📌 نوع اعضای مجموعه رو انتخاب کن:")
+    print("1. 📝 اسم")
+    print("2. 🔢 عدد")
+
+    kind = input("✨ انتخاب تو (1 یا 2): ")
+
+    if kind not in ["1", "2"]:
+        print("❌ انتخاب نامعتبره!")
+
+    else:
+        items = []
+
+        for i in range(n):
+            if kind == "1":
+                item = input(f"👤 اسم عضو شماره {i + 1} رو وارد کن: ")
+            else:
+                item = int(input(f"🔢 عدد عضو شماره {i + 1} رو وارد کن: "))
+
+            items.append(item)
+
+        print("\n" + "═" * 38)
+        print("🎉 ترکیب‌های ممکن مجموعه تو")
+        print("═" * 38)
+
+        total = 0
+
+        for r in range(1, n + 1):
+            print(f"\n🌟 ترکیب‌های {r} تایی:")
+
+            for item in combinations(items, r):
+                print("  ➜", item)
+                total += 1
+
+        print("\n" + "═" * 38)
+        print(f"💎 تعداد کل ترکیب‌ها: {total}")
+        print("🏆 عملیات با موفقیت انجام شد!")
+        print("═" * 38)</pre></div></section>
+<section class="step rv" id="co5"><div class="num">۵</div><h2>نمونهٔ اجرا</h2>
+<p class="txt">ورودی‌ها: <code>3</code> عضو، نوع <code>1</code> (اسم)، و اسم‌های Ali و Sara و Reza:</p><div class="glass box"><pre>══════════════════════════════════════
+🎉 ترکیب‌های ممکن مجموعه تو
+══════════════════════════════════
+
+🌟 ترکیب‌های 1 تایی:
+  ➜ ('Ali',)
+  ➜ ('Sara',)
+  ➜ ('Reza',)
+
+🌟 ترکیب‌های 2 تایی:
+  ➜ ('Ali', 'Sara')
+  ➜ ('Ali', 'Reza')
+  ➜ ('Sara', 'Reza')
+
+🌟 ترکیب‌های 3 تایی:
+  ➜ ('Ali', 'Sara', 'Reza')
+
+══════════════════════════════════════
+💎 تعداد کل ترکیب‌ها: 7
+🏆 عملیات با موفقیت انجام شد!
+══════════════════════════════════════</pre></div><p class="txt">اگر نوع «عدد» را با ۵ و ۸ و ۹ انتخاب کنید، اعضا عدد می‌شوند: <code>(5,)</code> و <code>(5, 8)</code> و <code>(5, 8, 9)</code> و بقیه.</p></section>
+<section class="step rv" id="co6"><div class="num">۶</div><h2>نکته‌ها</h2>
+<div class="gl"><div class="glass"><b>💥 رشد انفجاری</b><span>با n = 20 تعداد کل ترکیب‌ها <code>1,048,575</code> می‌شود. n را کوچک نگه دارید.</span></div><div class="glass"><b>🔁 ترتیب مهم باشد؟</b><span>اگر ترتیب مهم است (علی-سارا با سارا-علی فرق دارد)، به‌جای combinations از <code>permutations</code> استفاده کنید.</span></div><div class="glass"><b>👯 عضو تکراری</b><span>اگر دو عضو یکسان وارد کنید، پایتون آن‌ها را دو عضوِ جدا می‌شمارد. برای حذف تکراری‌ها لیست را با <code>set</code> بسازید.</span></div><div class="glass"><b>🧮 فقط شمارش</b><span>برای فقط شمردن بدون چاپ: <code>math.comb(n, r)</code>.</span></div></div><p class="tip" style="margin-top:14px">خطای <code>ValueError</code> اگر کاربر به‌جای عدد حرف بنویسد (در <code>int(input())</code>) رخ می‌دهد؛ برای جلوگیری از آن از <code>try / except</code> استفاده کنید.</p><p class="src"><span>📚 منابع:</span><a href="https://docs.python.org/3/library/itertools.html#itertools.combinations" target="_blank" rel="noopener noreferrer">Python Docs · itertools.combinations ↗</a><a href="https://docs.python.org/3/library/math.html#math.comb" target="_blank" rel="noopener noreferrer">Python Docs · math.comb ↗</a></p></section>
+</main><footer>سؤال ۳: ترکیب‌ها</footer></div>
 <div class="view" id="v-day-9azar"><main>
 <section class="hero"><h1>جزوه روز<br>دوشنبه ۹ آذر ۱۴۰۵</h1>
 <p class="lead">سه بخش برای این جلسه: آموزش لیست و انواع مرتب‌سازی، مسئلهٔ قطعات خودرو با ترمینال تعاملی، و پاسخ سؤال کارنامهٔ دانش‌آموزان و سه معدل برتر.</p></section>
@@ -1310,7 +1622,7 @@ q[1].forEach(function(o,oi){var b=document.createElement('button');b.className='
 </script>
 <script>(function(){
 var $=function(i){return document.getElementById(i)};
-var V={'home':'home','today':'py','today-notes':'py','today-binary':'py','today-gcd':'py','today-lcm':'py','today-collections':'py','python-oop':'py','compiled-vs-interpreted':'cc','python-course':'py','student-avg':'py','python-lists':'py','car-parts':'py','day-9azar':'py','session-1':'py'};
+var V={'home':'home','today':'py','today-notes':'py','today-binary':'py','today-gcd':'py','today-lcm':'py','today-collections':'py','python-oop':'py','compiled-vs-interpreted':'cc','python-course':'py','student-avg':'py','python-lists':'py','car-parts':'py','day-9azar':'py','day-23azar':'py','fibonacci':'py','factorial':'py','combinations':'py','session-1':'py'};
 function route(){var h=location.hash.slice(1);if(!V[h])h='home';
 Object.keys(V).forEach(function(k){$('v-'+k).classList.toggle('on',k===h)});
 document.body.dataset.page=V[h];$('back').hidden=h==='home';scrollTo({top:0,behavior:'instant'})}
@@ -1402,7 +1714,7 @@ document.querySelectorAll('#v-python-course .rv').forEach(function(){});
 <button class="btn dk" id="dnext" type="button" aria-label="بخش بعدی"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button></nav>
 <script>(function(){
 var $=function(i){return document.getElementById(i)};
-var LES=[['home','🏠','صفحه اصلی','انتخاب درس'],['today','🗓️','جزوه امروز ۲ آذر','جزوه امروز'],['today-notes','📒','جزوه منابع و مطالب','جزوه امروز'],['today-binary','🔢','مبنای ۲ یک عدد','سؤال امروز'],['today-gcd','➗','ب.م.م دو عدد','سؤال امروز'],['today-lcm','✖️','ک.م.م دو عدد','سؤال امروز'],['today-collections','🧩','لیست، تاپل، دیکشنری، مجموعه','سؤال امروز'],['session-1','1️⃣','جلسه اول','جلسه اول'],['python-course','📘','جزوه جلسه اول','جلسه اول'],['compiled-vs-interpreted','⚙️','مفسری و کامپایلری','جلسه اول'],['python-oop','🐍','آیا پایتون شیءگرا است؟','جلسه اول'],['day-9azar','🗓️','جزوه روز ۹ آذر','جزوه ۹ آذر'],['python-lists','📋','آموزش لیست و مرتب‌سازی','جزوه ۹ آذر'],['car-parts','🚗','مسئله: قطعات خودرو و sort','جزوه ۹ آذر'],['student-avg','🎓','کارنامه و سه معدل برتر','جزوه ۹ آذر']];
+var LES=[['home','🏠','صفحه اصلی','انتخاب درس'],['today','🗓️','جزوه امروز ۲ آذر','جزوه امروز'],['today-notes','📒','جزوه منابع و مطالب','جزوه امروز'],['today-binary','🔢','مبنای ۲ یک عدد','سؤال امروز'],['today-gcd','➗','ب.م.م دو عدد','سؤال امروز'],['today-lcm','✖️','ک.م.م دو عدد','سؤال امروز'],['today-collections','🧩','لیست، تاپل، دیکشنری، مجموعه','سؤال امروز'],['session-1','1️⃣','جلسه اول','جلسه اول'],['python-course','📘','جزوه جلسه اول','جلسه اول'],['compiled-vs-interpreted','⚙️','مفسری و کامپایلری','جلسه اول'],['python-oop','🐍','آیا پایتون شیءگرا است؟','جلسه اول'],['day-9azar','🗓️','جزوه روز ۹ آذر','جزوه ۹ آذر'],['python-lists','📋','آموزش لیست و مرتب‌سازی','جزوه ۹ آذر'],['car-parts','🚗','مسئله: قطعات خودرو و sort','جزوه ۹ آذر'],['student-avg','🎓','کارنامه و سه معدل برتر','جزوه ۹ آذر'],['day-23azar','🗓️','جزوه امروز ۲۳ آذر','جزوه ۲۳ آذر'],['fibonacci','🌱','فیبوناتچی','جزوه ۲۳ آذر'],['factorial','🔢','بازگشتی و فاکتوریل','جزوه ۲۳ آذر'],['combinations','🎯','همهٔ ترکیب‌ها','جزوه ۲۳ آذر']];
 var secs=[],ci=0,page='home';
 var fa=function(n){return Number(n).toLocaleString('fa-IR')};
 function pg(){var h=location.hash.slice(1);return LES.some(function(l){return l[0]===h})?h:'home'}
@@ -2550,6 +2862,18 @@ chips.addEventListener('click',function(e){
   await print('');
   shell();
 })();
+})();
+</script>
+<script>
+(function(){
+document.addEventListener('click',function(e){
+  var b=e.target.closest&&e.target.closest('.cpy');if(!b)return;
+  var box=b.closest('.cb'),pre=box&&box.querySelector('pre');if(!pre)return;
+  var txt=pre.textContent.replace(/\s+$/,'')+'\n';
+  function done(ok){var l=b.querySelector('.cpy-l');l.textContent=ok?'کپی شد ✓':'کپی نشد';b.classList.toggle('ok',ok);clearTimeout(b._t);b._t=setTimeout(function(){l.textContent='کپی کد';b.classList.remove('ok')},1800);if(ok&&window.TypeSfx&&TypeSfx.play)TypeSfx.play('bell',1.1)}
+  function fb(){var t=document.createElement('textarea');t.value=txt;t.setAttribute('readonly','');t.style.cssText='position:fixed;top:0;left:0;opacity:0';document.body.appendChild(t);t.select();t.setSelectionRange(0,txt.length);var ok=false;try{ok=document.execCommand('copy')}catch(x){}t.remove();done(ok)}
+  if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(txt).then(function(){done(true)},fb);else fb();
+});
 })();
 </script>
 </body>
