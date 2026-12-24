@@ -761,6 +761,8 @@ body{padding-bottom:calc(var(--fh) + env(safe-area-inset-bottom,0px) + 12px)}
 @keyframes fcrd{50%{transform:scale(1.5);opacity:.6}}
 @media(max-width:380px){.fcr em,.fcr-s{display:none}}
 @media(prefers-reduced-motion:reduce){.fcr b,.fcr-d{animation:none}}
+
+.pf-dl{display:flex;justify-content:center;margin:18px 0 8px}
 </style>
 <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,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">
 <link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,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">
@@ -973,8 +975,9 @@ requestAnimationFrame(frame);
 <h1>کلاس پایتون دانشگاه <span style="white-space:nowrap">مهاجر |</span> استاد مجید جان‌نثاری</h1>
 <p class="lead">یکی را انتخاب کنید و وارد درس تعاملی‌اش شوید. هر درس تم و رنگ خودش را دارد.</p>
 <div class="pick">
-<a class="glass card2 k0" href="#week-4azar"><div class="ct"><span class="ci" aria-hidden="true">🗓️</span><span class="new3d">✦ هفته چهارم</span></div><h3>جلسات این هفته پایتون (هفته چهارم آذر ۱۴۰۵)</h3><p>جلسهٔ اصلی: دوشنبه ۲۳ آذر، با سه سؤال فیبوناتچی، بازگشتی و فاکتوریل، ترکیب‌ها. جلسهٔ جبرانی: چهارشنبه ۲۵ آذر، با مسئلهٔ اعداد اول و مقایسهٔ کتابخانه‌های GUI.</p><span class="go">ورود به جلسات این هفته</span></a>
-<a class="glass card2 k0" href="#day-9azar"><div class="ct"><span class="ci" aria-hidden="true">🗓️</span><span class="new3d silver">✦ ۹ آذر</span></div><h3>جلسه دوشنبه ۹ آذر ۱۴۰۵</h3><p>آموزش لیست و انواع مرتب‌سازی، مسئلهٔ قطعات خودرو با ترمینال تعاملی، و پاسخ سؤال کارنامهٔ دانش‌آموزان و سه معدل برتر، با کامپایلر آموزشی و trace.</p><span class="go">ورود به جزوه</span></a>
+<a class="glass card2 k0" href="#week-5azar"><div class="ct"><span class="ci" aria-hidden="true">🗓️</span><span class="new3d">✦ هفته پنجم</span></div><h3>جلسات این هفته پایتون (هفته پنجم آذر ۱۴۰۵)</h3><p>جلسهٔ اصلی: دوشنبه ۳۰ آذر، شش مبحث (for، تابع، range، آرایه، iterator، ماژول) و پروژهٔ نهایی ماژولار. جلسهٔ جبرانی: هنوز مشخص نیست.</p><span class="go">ورود به جلسات این هفته</span></a>
+<a class="glass card2 k0" href="#week-4azar"><div class="ct"><span class="ci" aria-hidden="true">🗓️</span><span class="new3d silver">✦ هفته چهارم</span></div><h3>جلسات هفته چهارم آذر ۱۴۰۵</h3><p>جلسهٔ اصلی: دوشنبه ۲۳ آذر، با سه سؤال فیبوناتچی، بازگشتی و فاکتوریل، ترکیب‌ها. جلسهٔ جبرانی: چهارشنبه ۲۵ آذر، با مسئلهٔ اعداد اول و مقایسهٔ کتابخانه‌های GUI.</p><span class="go">ورود به جلسات هفته چهارم</span></a>
+<a class="glass card2 k0" href="#day-9azar"><div class="ct"><span class="ci" aria-hidden="true">🗓️</span><span class="new3d white">✦ ۹ آذر</span></div><h3>جلسه دوشنبه ۹ آذر ۱۴۰۵</h3><p>آموزش لیست و انواع مرتب‌سازی، مسئلهٔ قطعات خودرو با ترمینال تعاملی، و پاسخ سؤال کارنامهٔ دانش‌آموزان و سه معدل برتر، با کامپایلر آموزشی و trace.</p><span class="go">ورود به جزوه</span></a>
 <a class="glass card2 k0" href="#today"><div class="ct"><span class="ci" aria-hidden="true">🗓️</span><span class="new3d white">✦ ۲ آذر</span></div><h3>جلسه دوشنبه ۲ آذر ۱۴۰۵</h3><p>جزوهٔ منابع و مطالب به‌همراه پاسخ سؤال مبنای ۲ (باینری) با کامپایلر و trace.</p><span class="go">ورود به جلسه ۲ آذر</span></a>
 <a class="glass card2 k2" href="#session-1"><div class="ct"><span class="ci" aria-hidden="true">📚</span><span class="new3d white">✦ جلسه اول</span></div><h3>جلسه اول</h3><p>جزوه جلسه اول، تفاوت زبان‌های مفسری و کامپایلری، و شیءگرایی در پایتون.</p><span class="go">ورود به جلسه اول</span></a>
 </div></div></div><div class="view" id="v-python-oop"><main>
@@ -1329,9 +1332,9 @@ print(format(13, "b"))     # 1101</pre></div>
 <a class="glass card2 k1" href="#python-oop"><div class="ct"><span class="ci" aria-hidden="true">🐍</span><span class="tag">بخش ۳</span></div><h3>آیا پایتون شیءگرا <span style="white-space:nowrap">(Object-Oriented)</span> است؟ چرا؟</h3><p>شیء و کلاس را با مثال‌های دانشگاهی یاد بگیرید و خودتان شیء بسازید.</p><span class="go">پاسخ را ببین</span></a>
 </div></section></main><footer>جلسه اول</footer></div>
 <div class="view" id="v-week-4azar"><main>
-<section class="hero"><h1>جلسات این هفته پایتون<br>هفته چهارم آذر ۱۴۰۵</h1>
+<section class="hero"><h1>جلسات هفته چهارم آذر<br>۱۴۰۵</h1>
 <p class="lead">هر هفته دو جلسه داریم: جلسهٔ اصلی و جلسهٔ جبرانی. یکی را انتخاب کنید.</p></section>
-<section class="step"><div class="num">۱</div><h2>جلسه‌های این هفته</h2>
+<section class="step"><div class="num">۱</div><h2>جلسه‌های هفته چهارم</h2>
 <div class="pick" style="margin-top:14px">
 <a class="glass card2 k1" href="#day-23azar"><div class="ct"><span class="ci" aria-hidden="true">🗓️</span><span class="tag">جلسهٔ اصلی</span></div><h3>جلسهٔ اصلی · دوشنبه ۲۳ آذر ۱۴۰۵</h3><p>سه سؤال: فیبوناتچی، بازگشتی و فاکتوریل، و همهٔ ترکیب‌های یک مجموعه؛ با آموزش نوشتن قدم‌به‌قدم و کد کامل قابل کپی.</p><span class="go">ورود به جلسهٔ اصلی</span></a>
 <a class="glass card2 k3" href="#day-25azar"><div class="ct"><span class="ci" aria-hidden="true">🛠️</span><span class="tag">جلسهٔ جبرانی</span></div><h3>جلسهٔ جبرانی · چهارشنبه ۲۵ آذر ۱۴۰۵</h3><p>مسئله‌های حل‌شده در کلاس جبرانی. تا الان: اعداد اول بین دو عدد (با ترمینال اجرا) و تحقیق دربارهٔ کتابخانه‌های GUI (با ابزار مقایسه).</p><span class="go">ورود به جلسهٔ جبرانی</span></a>
@@ -1472,6 +1475,525 @@ else:
 <section class="step rv" id="gu7"><div class="num">۸</div><h2>نکته‌ها، لایسنس و منابع</h2>
 <div class="gl gu-notes"><div class="glass"><b>📜 PyQt6 یا PySide6؟</b><span>هر دو Qt هستند و کد شبیه هم دارند. PyQt6: GPL-3.0 یا لایسنس تجاری. PySide6: LGPL/GPL. برای نرم‌افزار بسته معمولاً PySide راحت‌تر است، ولی تفسیر لایسنس حقوقی است؛ قبل از انتشار تجاری بررسی کنید.</span></div><div class="glass"><b>🧩 ماجرای PySimpleGUI</b><span>نسخهٔ ۴ آزاد بود، نسخهٔ ۵ (بهمن ۱۴۰۲) تجاری شد و نسخهٔ ۶ (فروردین ۱۴۰۵) دوباره LGPL3 شد. شاخهٔ آزاد جدا هم هست: FreeSimpleGUI.</span></div><div class="glass"><b>🧪 دربارهٔ امتیازها</b><span>امتیازها برآورد ذهنی من‌اند. اگر برای پروژهٔ مشخصی انتخاب می‌کنید، یک Hello World از دو سه گزینه را اجرا کنید و خودتان مقایسه کنید.</span></div><div class="glass"><b>🧰 Toga</b><span>کد نمونه‌اش بین نسخه‌ها عوض می‌شود، پس به‌جای کد، لینک آموزش رسمی گذاشته‌ام تا اشتباه یاد نگیرید.</span></div></div><p class="src"><span>📚 منابع:</span><a href="https://exa.ai/exapedia/python-gui-libraries" target="_blank" rel="noopener noreferrer">آمار دانلود و ستاره · Exa (آذر ۱۴۰۵) ↗</a><a href="https://pypi.org/project/PySimpleGUI" target="_blank" rel="noopener noreferrer">تاریخچهٔ لایسنس PySimpleGUI · PyPI ↗</a><a href="https://pypi.org/project/PySide6/" target="_blank" rel="noopener noreferrer">PySide6 · PyPI ↗</a><a href="https://pypi.org/project/flet/" target="_blank" rel="noopener noreferrer">Flet · PyPI ↗</a><a href="https://github.com/wxWidgets/Phoenix" target="_blank" rel="noopener noreferrer">wxPython (Phoenix) · GitHub ↗</a></p></section>
 </main><footer>جلسهٔ جبرانی · چهارشنبه ۲۵ آذر ۱۴۰۵ · مسئله ۲: کتابخانه‌های GUI</footer></div>
+<div class="view" id="v-week-5azar"><main>
+<section class="hero"><h1>جلسات این هفته پایتون<br>هفته پنجم آذر ۱۴۰۵</h1>
+<p class="lead">هر هفته دو جلسه داریم: جلسهٔ اصلی و جلسهٔ جبرانی. یکی را انتخاب کنید.</p></section>
+<section class="step"><div class="num">۱</div><h2>جلسه‌های این هفته</h2>
+<div class="pick" style="margin-top:14px">
+<a class="glass card2 k1" href="#day-30azar"><div class="ct"><span class="ci" aria-hidden="true">🗓️</span><span class="tag">جلسهٔ اصلی</span></div><h3>جلسهٔ اصلی · دوشنبه ۳۰ آذر ۱۴۰۵</h3><p>شش مبحث (for، تابع، range، آرایه، iterator، ماژول) و پروژهٔ نهایی ماژولار، با آموزش، کد قابل‌کپی و ترمینال اجرا.</p><span class="go">ورود به جلسهٔ اصلی</span></a>
+<div class="glass card2 k3 soon" aria-disabled="true"><div class="ct"><span class="ci" aria-hidden="true">🛠️</span><span class="tag">جلسهٔ جبرانی</span></div><h3>جلسهٔ جبرانی · تاریخ مشخص نشده</h3><p>این جلسه هنوز مشخص یا برگزار نشده؛ بعد از برگزاری، آموزش و مسئله‌هایش همین‌جا اضافه می‌شود.</p><span class="go soon">به‌زودی</span></div>
+</div></section></main><footer>جلسات هفته پنجم آذر ۱۴۰۵</footer></div>
+<div class="view" id="v-day-30azar"><main>
+<section class="hero"><h1>جلسهٔ اصلی<br>دوشنبه ۳۰ آذر ۱۴۰۵</h1>
+<p class="lead">تکلیف جلسه: شش مبحث از W3Schools (for، تابع، range، آرایه، iterator، ماژول) و یک پروژهٔ نهایی که همه را در یک برنامهٔ ماژولار جمع می‌کند. هر مبحث یک باکس جدا دارد با آموزش، کد قابل‌کپی و ترمینال اجرا.<br><a href="#week-5azar" style="color:var(--a)">← جلسات هفته پنجم آذر</a></p></section>
+<section class="step"><div class="num">۱</div><h2>مبحث‌ها و پروژهٔ نهایی</h2>
+<div class="pick" style="margin-top:14px">
+<a class="glass card2 k1" href="#w-for"><div class="ct"><span class="ci" aria-hidden="true">🔁</span><span class="tag">مبحث ۱</span></div><h3>حلقهٔ for: شمارش تکرار کلمه‌ها</h3><p>یک متن می‌گیریم و با for و دیکشنری می‌شماریم هر کلمه چند بار آمده.</p><span class="go">ورود به آموزش</span></a>
+<a class="glass card2 k2" href="#w-func"><div class="ct"><span class="ci" aria-hidden="true">🧩</span><span class="tag">مبحث ۲</span></div><h3>تابع‌ها: بازنویسی شمارندهٔ کلمه و فیبوناتچی</h3><p>دو برنامه را به تابع‌های مستقل (def و return) تبدیل می‌کنیم.</p><span class="go">ورود به آموزش</span></a>
+<a class="glass card2 k3" href="#w-range"><div class="ct"><span class="ci" aria-hidden="true">📏</span><span class="tag">مبحث ۳</span></div><h3>range(): تعداد جمله‌های فیبوناتچی</h3><p>با range(n) به حلقه می‌گوییم دقیقاً n جمله بسازد.</p><span class="go">ورود به آموزش</span></a>
+<a class="glass card2 k1" href="#w-array"><div class="ct"><span class="ci" aria-hidden="true">🗃️</span><span class="tag">مبحث ۴</span></div><h3>آرایه‌ها: ذخیره و پیمایش کلمه‌ها</h3><p>کلمه‌های متن را در لیست (آرایه) می‌گذاریم و با for و enumerate می‌گردیم.</p><span class="go">ورود به آموزش</span></a>
+<a class="glass card2 k2" href="#w-iter"><div class="ct"><span class="ci" aria-hidden="true">🔗</span><span class="tag">مبحث ۵</span></div><h3>iterator: فیبوناتچی با iter() و next()</h3><p>کلاسی با __iter__ و __next__ که جمله‌ها را یکی‌یکی می‌دهد.</p><span class="go">ورود به آموزش</span></a>
+<a class="glass card2 k3" href="#w-mod"><div class="ct"><span class="ci" aria-hidden="true">📦</span><span class="tag">مبحث ۶</span></div><h3>ماژول‌ها: word_counter.py و fibonacci.py</h3><p>دو فایل جدا می‌سازیم و با import به کار می‌بریم.</p><span class="go">ورود به آموزش</span></a>
+<a class="glass card2 k0" href="#w-final"><div class="ct"><span class="ci" aria-hidden="true">🏁</span><span class="tag">پروژهٔ نهایی</span></div><h3>برنامهٔ ماژولار؛ ترکیب هر شش مبحث</h3><p>منوی کامل با سه فایل، ترمینال اجرا و دانلود پروژه (zip).</p><span class="go">ورود به پروژه</span></a>
+</div></section></main><footer>جلسهٔ اصلی · دوشنبه ۳۰ آذر ۱۴۰۵</footer></div>
+<div class="view" id="v-w-for"><main>
+<section class="hero"><h1>۱) حلقهٔ for<br>شمارش تکرار کلمه‌ها در یک متن</h1>
+<p class="lead">مسئله: یک متن بگیر و بگو هر کلمه چند بار آمده. با حلقهٔ <code>for</code>، یک لیست از کلمه‌ها و یک دیکشنری شمارنده این کار را می‌کنیم.<br><a href="#day-30azar" style="color:var(--a)">← جلسهٔ دوشنبه ۳۰ آذر</a></p>
+<div class="chips"><span>for</span><span>split()</span><span>dict</span><span>break / continue</span></div>
+<p class="lead" style="margin:18px 0"><b>پاسخ کوتاه:</b> کلمه‌ها را با <code>text.lower().split()</code> جدا کن، با <code>for</code> روی‌شان بچرخ و در دیکشنری <code>counts[word] = counts.get(word, 0) + 1</code> بنویس.</p><a class="btn p" href="#wf1">شروع کنیم</a></section>
+<section class="step rv" id="wf1"><div class="num">۱</div><h2>حلقهٔ for چیست؟</h2>
+<p class="txt"><code>for</code> یعنی «برای هر عضو از یک مجموعه، این کار را بکن». مجموعه می‌تواند لیست، رشته (حرف‌به‌حرف)، دیکشنری یا <code>range()</code> باشد. سه دستور کنترلی هم دارد:</p><div class="glass box tw"><table class="cmp"><thead><tr><th class="c1">دستور</th><th class="c1">کار</th></tr></thead><tbody><tr><th class="r"><code>break</code></th><td>همین‌جا از حلقه بیرون بیا</td></tr><tr><th class="r"><code>continue</code></th><td>این دور را رها کن و برو دور بعدی</td></tr><tr><th class="r"><code>else</code></th><td>اگر حلقه بدون break تمام شد، اجرا شود</td></tr></tbody></table></div><div class="glass box cb"><div class="cb-h"><span class="cb-lang">python</span><button type="button" class="cpy" aria-label="کپی کد"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cpy-l">کپی کد</span></button></div><pre>fruits = ["apple", "banana", "cherry"]
+for fruit in fruits:
+    print(fruit)
+for ch in "py":
+    print(ch)
+for i in range(3):
+    print(i)</pre></div><p class="txt">خروجی:</p><div class="glass box"><pre>apple
+banana
+cherry
+p
+y
+0
+1
+2</pre></div><div class="glass box cb"><div class="cb-h"><span class="cb-lang">python</span><button type="button" class="cpy" aria-label="کپی کد"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cpy-l">کپی کد</span></button></div><pre>for n in [1, 2, 3, 4, 5, 6]:
+    if n == 2:
+        continue
+    if n == 5:
+        break
+    print(n)
+else:
+    print("no break")</pre></div><p class="txt">خروجی:</p><div class="glass box"><pre>1
+3
+4</pre></div></section>
+<section class="step rv" id="wf2"><div class="num">۲</div><h2>مسئله را قدم‌به‌قدم حل می‌کنیم</h2>
+<h3 class="sh">گام ۱: متن را به کلمه تبدیل کن</h3><p class="txt"><code>input()</code> یک رشته می‌دهد. <code>lower()</code> همهٔ حروف را کوچک می‌کند (تا «To» و «to» یکی حساب شوند) و <code>split()</code> متن را با فاصله‌ها می‌شکند و یک لیست می‌دهد.</p><div class="glass box cb"><div class="cb-h"><span class="cb-lang">python</span><button type="button" class="cpy" aria-label="کپی کد"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cpy-l">کپی کد</span></button></div><pre>text = "To be or not to be"
+print(text.lower().split())</pre></div><div class="glass box"><pre>['to', 'be', 'or', 'not', 'to', 'be']</pre></div><h3 class="sh">گام ۲: دیکشنری شمارنده</h3><p class="txt">دیکشنری یک «جدول کلید-مقدار» است. کلید هر کلمه است و مقدارش تعداد دفعات دیدنش. <code>counts.get(word, 0)</code> مقدار فعلی را می‌دهد و اگر کلمه هنوز نیامده باشد <code>0</code> برمی‌گرداند؛ بعد یکی اضافه می‌کنیم.</p><div class="glass box cb"><div class="cb-h"><span class="cb-lang">python</span><button type="button" class="cpy" aria-label="کپی کد"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cpy-l">کپی کد</span></button></div><pre>counts = {}
+for word in ["to", "be", "to"]:
+    counts[word] = counts.get(word, 0) + 1
+print(counts)</pre></div><div class="glass box"><pre>{'to': 2, 'be': 1}</pre></div><h3 class="sh">گام ۳: کلمه‌ها را تمیز کن</h3><p class="txt">کلمه‌ای مثل «be،» یا «question.» علامت نگارشی دارد. <code>strip(".,!?;:")</code> این علامت‌ها را از دو سر کلمه برمی‌دارد. اگر چیزی نماند (مثلاً فقط «؟») با <code>continue</code> می‌گذریم.</p><h3 class="sh">گام ۴: نتیجه را با for چاپ کن</h3><p class="txt"><code>counts.items()</code> جفت‌های (کلمه، تعداد) را می‌دهد و ما با دو متغیر در حلقه آن‌ها را می‌گیریم: <code>for word, n in counts.items()</code>.</p></section>
+<section class="step rv" id="wf3"><div class="num">۳</div><h2>کد کامل</h2>
+<div class="glass box cb"><div class="cb-h"><span class="cb-lang">python · count_words_for.py</span><button type="button" class="cpy" aria-label="کپی کد"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cpy-l">کپی کد</span></button></div><pre>text = input("متن را وارد کنید: ")
+
+counts = {}
+for word in text.lower().split():
+    word = word.strip(".,!?;:")
+    if word == "":
+        continue
+    counts[word] = counts.get(word, 0) + 1
+
+for word, n in counts.items():
+    print(word, "-&gt;", n)</pre></div><p class="txt">نمونهٔ اجرا (ورودی: <code>To be or not to be, that is the question.</code>):</p><div class="glass box"><pre>متن را وارد کنید: To be or not to be, that is the question.
+to -&gt; 2
+be -&gt; 2
+or -&gt; 1
+not -&gt; 1
+that -&gt; 1
+is -&gt; 1
+the -&gt; 1
+question -&gt; 1</pre></div></section>
+<section class="step rv" id="wf4"><div class="num">۴</div><h2>ترمینال: خودت اجرا کن</h2>
+<p class="txt">بنویسید <code>python count_words_for.py</code> و یک متن بدهید. <code>type count_words_for.py</code> هم کد را نشان می‌دهد.</p><div class="tm" data-pyterm="for" dir="ltr">
+<div class="tm-bar"><span class="tm-ttl">C:\Windows\System32\cmd.exe</span><span class="tm-ctl"><i>&#8212;</i><i>&#9633;</i><i>&#10005;</i></span></div>
+<div class="tm-out"></div>
+<div class="tm-in" dir="auto" hidden><span class="tm-p"></span><span class="tm-t"></span><span class="tm-cur"></span></div>
+<input class="tm-x" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send" aria-label="ورودی ترمینال" readonly>
+</div>
+<div class="chips tm-chips" data-pychips="for"><button type="button" class="tm-chip" data-c="python count_words_for.py">python count_words_for.py</button><button type="button" class="tm-chip" data-c="type count_words_for.py">type count_words_for.py</button><button type="button" class="tm-chip" data-c="dir">dir</button><button type="button" class="tm-chip" data-c="help">help</button><button type="button" class="tm-chip" data-c="clear">clear</button></div></section>
+<section class="step rv" id="wf5"><div class="num">۵</div><h2>نکته‌ها و تمرین</h2>
+<div class="gl"><div class="glass"><b>💡 چرا دیکشنری؟</b><span>چون پیدا کردن «تعداد این کلمه» با کلید فوری است و لازم نیست هر بار کل لیست را بگردیم.</span></div><div class="glass"><b>🧪 تمرین ۱</b><span>کلمه‌ای را که بیشترین تکرار را دارد پیدا و چاپ کن (با یک حلقهٔ for دیگر).</span></div><div class="glass"><b>🧪 تمرین ۲</b><span>فقط کلمه‌هایی را چاپ کن که بیش از یک‌بار آمده‌اند (<code>if n &gt; 1</code>).</span></div><div class="glass"><b>🌐 فارسی هم کار می‌کند</b><span>متن فارسی را امتحان کن؛ فقط علامت‌های «،» و «؟» در لیست strip نیستند، خودت اضافه‌شان کن.</span></div></div><p class="src"><span>📚 منابع:</span><a href="https://www.w3schools.com/python/python_for_loops.asp" target="_blank" rel="noopener noreferrer">W3Schools · Python For Loops ↗</a><a href="https://docs.python.org/3/tutorial/controlflow.html#for-statements" target="_blank" rel="noopener noreferrer">Python Docs · for statements ↗</a></p></section>
+</main><footer>حلقهٔ for · شمارش کلمه‌ها</footer></div>
+<div class="view" id="v-w-func"><main>
+<section class="hero"><h1>۲) تابع‌ها<br>بازنویسی شمارندهٔ کلمه و فیبوناتچی</h1>
+<p class="lead">دو برنامهٔ قبلی (شمارش کلمه و فیبوناتچی) را به <b>تابع‌های مستقل</b> تبدیل می‌کنیم؛ هر کار یک تابع، با ورودی (پارامتر) و خروجی (<code>return</code>).<br><a href="#day-30azar" style="color:var(--a)">← جلسهٔ دوشنبه ۳۰ آذر</a></p>
+<div class="chips"><span>def</span><span>return</span><span>پارامتر</span><span>refactor</span></div>
+<p class="lead" style="margin:18px 0"><b>پاسخ کوتاه:</b> <code>count_words(text)</code> دیکشنری و <code>fibonacci(n)</code> لیست برمی‌گردانند؛ چاپ را بیرون از تابع انجام می‌دهیم.</p><a class="btn p" href="#wn1">شروع کنیم</a></section>
+<section class="step rv" id="wn1"><div class="num">۱</div><h2>تابع چیست؟</h2>
+<p class="txt">تابع تکه‌کدی است که یک‌بار می‌نویسیم و هرجا خواستیم با اسمش «صدا می‌زنیم». ورودی‌هایش پارامتر نام دارند و جوابش را با <code>return</code> پس می‌دهد.</p><div class="glass box cb"><div class="cb-h"><span class="cb-lang">python</span><button type="button" class="cpy" aria-label="کپی کد"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cpy-l">کپی کد</span></button></div><pre>def greet(name, greeting="سلام"):
+    return f"{greeting} {name}!"
+
+print(greet("علی"))
+print(greet("سارا", "درود"))</pre></div><p class="txt">خروجی:</p><div class="glass box"><pre>سلام علی!
+درود سارا!</pre></div><p class="tip" style="margin-top:14px">📌 تفاوت <code>return</code> و <code>print</code>: <code>print</code> فقط نشان می‌دهد، ولی <code>return</code> مقدار را به صدازننده می‌دهد تا بتواند با آن کار دیگری بکند (ذخیره، ترکیب، تست).</p></section>
+<section class="step rv" id="wn2"><div class="num">۲</div><h2>قبل و بعد از بازنویسی</h2>
+<p class="txt">قبلاً کدمان یک اسکریپت پشت‌سرهم بود و حساب و چاپ قاطی بودند. حالا هر کار را جدا می‌کنیم:</p><div class="gl"><div class="glass"><b>🧱 قبل</b><span>حلقه‌ها وسط اسکریپت بودند و برای استفادهٔ دوباره باید کپی می‌شدند.</span></div><div class="glass"><b>🧩 بعد</b><span><code>count_words(text)</code> و <code>fibonacci(n)</code> دو تابع مستقل‌اند؛ هرجا و هرچندبار صدا بزن.</span></div><div class="glass"><b>🎯 قاعده</b><span>یک تابع، یک کار. حساب‌کردن با تابع؛ ورودی و چاپ بیرون تابع.</span></div></div><p class="txt">نکته‌ی اصلی: توابع چیزی را چاپ نمی‌کنند، فقط <b>برمی‌گردانند</b>. چاپ را اسکریپت اصلی انجام می‌دهد:</p><div class="glass box cb"><div class="cb-h"><span class="cb-lang">python</span><button type="button" class="cpy" aria-label="کپی کد"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cpy-l">کپی کد</span></button></div><pre>def fibonacci(n):
+    terms = []
+    a, b = 0, 1
+    for _ in range(n):
+        terms.append(a)
+        a, b = b, a + b
+    return terms          # لیست را پس می‌دهد، چاپ نمی‌کند
+
+print(fibonacci(8))</pre></div></section>
+<section class="step rv" id="wn3"><div class="num">۳</div><h2>کد کامل</h2>
+<div class="glass box cb"><div class="cb-h"><span class="cb-lang">python · refactored.py</span><button type="button" class="cpy" aria-label="کپی کد"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cpy-l">کپی کد</span></button></div><pre>def count_words(text):
+    counts = {}
+    for word in text.lower().split():
+        word = word.strip(".,!?;:")
+        if word:
+            counts[word] = counts.get(word, 0) + 1
+    return counts
+
+
+def fibonacci(n):
+    terms = []
+    a, b = 0, 1
+    for _ in range(n):
+        terms.append(a)
+        a, b = b, a + b
+    return terms
+
+
+text = input("متن را وارد کنید: ")
+n = int(input("چند جمله از فیبوناتچی؟ "))
+
+print(count_words(text))
+print(fibonacci(n))</pre></div><p class="txt">نمونهٔ اجرا (ورودی‌ها: متن بالا و <code>8</code>):</p><div class="glass box"><pre>متن را وارد کنید: To be or not to be, that is the question.
+چند جمله از فیبوناتچی؟ 8
+{'to': 2, 'be': 2, 'or': 1, 'not': 1, 'that': 1, 'is': 1, 'the': 1, 'question': 1}
+[0, 1, 1, 2, 3, 5, 8, 13]</pre></div></section>
+<section class="step rv" id="wn4"><div class="num">۴</div><h2>ترمینال: خودت اجرا کن</h2>
+<div class="tm" data-pyterm="func" dir="ltr">
+<div class="tm-bar"><span class="tm-ttl">C:\Windows\System32\cmd.exe</span><span class="tm-ctl"><i>&#8212;</i><i>&#9633;</i><i>&#10005;</i></span></div>
+<div class="tm-out"></div>
+<div class="tm-in" dir="auto" hidden><span class="tm-p"></span><span class="tm-t"></span><span class="tm-cur"></span></div>
+<input class="tm-x" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send" aria-label="ورودی ترمینال" readonly>
+</div>
+<div class="chips tm-chips" data-pychips="func"><button type="button" class="tm-chip" data-c="python refactored.py">python refactored.py</button><button type="button" class="tm-chip" data-c="type refactored.py">type refactored.py</button><button type="button" class="tm-chip" data-c="dir">dir</button><button type="button" class="tm-chip" data-c="help">help</button><button type="button" class="tm-chip" data-c="clear">clear</button></div></section>
+<section class="step rv" id="wn5"><div class="num">۵</div><h2>نکته‌ها و تمرین</h2>
+<div class="gl"><div class="glass"><b>📝 docstring</b><span>زیر <code>def</code> یک توضیح بین سه کوتیشن بنویس تا کار تابع معلوم باشد.</span></div><div class="glass"><b>✅ قابل تست</b><span>تابع مستقل را راحت می‌شود تست کرد: <code>print(fibonacci(5))</code> باید <code>[0, 1, 1, 2, 3]</code> بدهد.</span></div><div class="glass"><b>🧪 تمرین ۱</b><span>تابع <code>unique_words(text)</code> بنویس که تعداد کلمه‌های یکتا را بدهد.</span></div><div class="glass"><b>🧪 تمرین ۲</b><span>پارامتر پیش‌فرض بده: <code>def fibonacci(n=10)</code>.</span></div></div><p class="src"><span>📚 منابع:</span><a href="https://www.w3schools.com/python/python_functions.asp" target="_blank" rel="noopener noreferrer">W3Schools · Python Functions ↗</a><a href="https://docs.python.org/3/tutorial/controlflow.html#defining-functions" target="_blank" rel="noopener noreferrer">Python Docs · Defining Functions ↗</a></p></section>
+</main><footer>تابع‌ها · بازنویسی</footer></div>
+<div class="view" id="v-w-range"><main>
+<section class="hero"><h1>۳) range()<br>تعیین تعداد جمله‌های فیبوناتچی</h1>
+<p class="lead"><code>range(n)</code> یک دنبالهٔ شمارشی می‌سازد. با آن به حلقه می‌گوییم «دقیقاً n بار تکرار کن»، یعنی همان تعداد جمله‌هایی که کاربر خواسته.<br><a href="#day-30azar" style="color:var(--a)">← جلسهٔ دوشنبه ۳۰ آذر</a></p>
+<div class="chips"><span>range</span><span>for</span><span>n جمله</span><span>step</span></div>
+<p class="lead" style="margin:18px 0"><b>پاسخ کوتاه:</b> <code>for _ in range(n):</code> فیبوناتچی را n بار می‌چرخاند و هر بار یک جمله به لیست اضافه می‌کند.</p><a class="btn p" href="#wr1">شروع کنیم</a></section>
+<section class="step rv" id="wr1"><div class="num">۱</div><h2>range چیست؟</h2>
+<p class="txt"><code>range</code> عددهای یک بازه را یکی‌یکی می‌دهد. سه شکل دارد: <code>range(stop)</code>، <code>range(start, stop)</code> و <code>range(start, stop, step)</code>. عدد <b>stop هرگز شامل نمی‌شود</b>. برای دیدنش از <code>list()</code> کمک می‌گیریم:</p><div class="glass box tw"><table class="cmp"><thead><tr><th class="c1">عبارت</th><th class="c1">نتیجه</th></tr></thead><tbody><tr><th class="r"><code>range(5)</code></th><td><code>[0, 1, 2, 3, 4]</code></td></tr><tr><th class="r"><code>range(2, 6)</code></th><td><code>[2, 3, 4, 5]</code></td></tr><tr><th class="r"><code>range(0, 10, 3)</code></th><td><code>[0, 3, 6, 9]</code></td></tr><tr><th class="r"><code>range(5, 0, -2)</code></th><td><code>[5, 3, 1]</code></td></tr><tr><th class="r"><code>range(0)</code></th><td><code>[]</code></td></tr></tbody></table></div><p class="tip" style="margin-top:14px">🔎 اگر <code>step</code> منفی باشد، شمارش برعکس است (باید <code>start</code> از <code>stop</code> بزرگ‌تر باشد).</p></section>
+<section class="step rv" id="wr2"><div class="num">۲</div><h2>فیبوناتچی با range</h2>
+<p class="txt">کاربر <code>n</code> را می‌دهد و <code>range(n)</code> به ما می‌گوید حلقه n بار بچرخد. در هر دور جملهٔ فعلی (<code>a</code>) را برمی‌داریم و با یک خط هر دو متغیر را جلو می‌بریم: <code>a, b = b, a + b</code>.</p><div class="glass box cb"><div class="cb-h"><span class="cb-lang">python</span><button type="button" class="cpy" aria-label="کپی کد"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cpy-l">کپی کد</span></button></div><pre>a, b = 0, 1
+for i in range(6):
+    print(i, a)
+    a, b = b, a + b</pre></div><div class="glass box"><pre>0 0
+1 1
+2 1
+3 2
+4 3
+5 5</pre></div><div class="glass box tw"><table class="cmp"><thead><tr><th class="c1">دور</th><th class="c1">a</th><th class="c1">b</th><th class="c1">کار</th></tr></thead><tbody><tr><th class="r">0</th><td>0</td><td>1</td><td>چاپ ۰</td></tr><tr><th class="r">1</th><td>1</td><td>1</td><td>چاپ ۱</td></tr><tr><th class="r">2</th><td>1</td><td>2</td><td>چاپ ۱</td></tr><tr><th class="r">3</th><td>2</td><td>3</td><td>چاپ ۲</td></tr><tr><th class="r">4</th><td>3</td><td>5</td><td>چاپ ۳</td></tr></tbody></table></div><p class="tip" style="margin-top:14px">✏️ <code>_</code> یعنی «شمارندهٔ حلقه را لازم ندارم». اگر شمارهٔ دور را می‌خواهید (مثل <code>i + 1</code> برای «جملهٔ شمارهٔ ۱») از <code>i</code> استفاده کنید.</p></section>
+<section class="step rv" id="wr3"><div class="num">۳</div><h2>کد کامل</h2>
+<div class="glass box cb"><div class="cb-h"><span class="cb-lang">python · range_fib.py</span><button type="button" class="cpy" aria-label="کپی کد"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cpy-l">کپی کد</span></button></div><pre>n = int(input("چند جمله از فیبوناتچی؟ "))
+
+a, b = 0, 1
+for i in range(n):
+    print(f"جملهٔ {i + 1}: {a}")
+    a, b = b, a + b</pre></div><p class="txt">نمونهٔ اجرا (ورودی: <code>5</code>):</p><div class="glass box"><pre>چند جمله از فیبوناتچی؟ 5
+جملهٔ 1: 0
+جملهٔ 2: 1
+جملهٔ 3: 1
+جملهٔ 4: 2
+جملهٔ 5: 3</pre></div></section>
+<section class="step rv" id="wr4"><div class="num">۴</div><h2>ترمینال: خودت اجرا کن</h2>
+<p class="txt">علاوه بر اجرای برنامه، دستور <code>range</code> را هم امتحان کنید: <code>range 5</code>، <code>range 2 10 3</code> یا <code>range 10 0 -3</code>.</p><div class="tm" data-pyterm="range" dir="ltr">
+<div class="tm-bar"><span class="tm-ttl">C:\Windows\System32\cmd.exe</span><span class="tm-ctl"><i>&#8212;</i><i>&#9633;</i><i>&#10005;</i></span></div>
+<div class="tm-out"></div>
+<div class="tm-in" dir="auto" hidden><span class="tm-p"></span><span class="tm-t"></span><span class="tm-cur"></span></div>
+<input class="tm-x" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send" aria-label="ورودی ترمینال" readonly>
+</div>
+<div class="chips tm-chips" data-pychips="range"><button type="button" class="tm-chip" data-c="python range_fib.py">python range_fib.py</button><button type="button" class="tm-chip" data-c="range 5">range 5</button><button type="button" class="tm-chip" data-c="range 2 10 3">range 2 10 3</button><button type="button" class="tm-chip" data-c="range 10 0 -3">range 10 0 -3</button><button type="button" class="tm-chip" data-c="help">help</button><button type="button" class="tm-chip" data-c="clear">clear</button></div></section>
+<section class="step rv" id="wr5"><div class="num">۵</div><h2>نکته‌ها و تمرین</h2>
+<div class="gl"><div class="glass"><b>0️⃣ n = 0</b><span><code>range(0)</code> خالی است؛ پس حلقه اصلاً نمی‌چرخد و هیچ جمله‌ای چاپ نمی‌شود.</span></div><div class="glass"><b>➖ n منفی</b><span><code>range(-3)</code> هم خالی است. در برنامهٔ واقعی ورودی منفی را رد کن.</span></div><div class="glass"><b>💤 تنبل است</b><span><code>range</code> همهٔ عددها را در حافظه نگه نمی‌دارد؛ هر بار یکی می‌سازد، پس برای عدد بزرگ هم سبک است.</span></div><div class="glass"><b>🧪 تمرین</b><span>فقط جمله‌های <b>زوج</b> فیبوناتچی را چاپ کن (<code>if a % 2 == 0</code>).</span></div></div><p class="src"><span>📚 منابع:</span><a href="https://www.w3schools.com/python/python_range.asp" target="_blank" rel="noopener noreferrer">W3Schools · Python Range ↗</a><a href="https://docs.python.org/3/library/stdtypes.html#range" target="_blank" rel="noopener noreferrer">Python Docs · range ↗</a></p></section>
+</main><footer>range · فیبوناتچی</footer></div>
+<div class="view" id="v-w-array"><main>
+<section class="hero"><h1>۴) آرایه‌ها<br>ذخیره و پیمایش کلمه‌های یک متن</h1>
+<p class="lead">در پایتون به‌جای آرایه معمولاً از <b>لیست</b> (<code>list</code>) استفاده می‌کنیم. کلمه‌های متن را در یک لیست می‌گذاریم و با <code>for</code> و <code>enumerate</code> می‌گردیم.<br><a href="#day-30azar" style="color:var(--a)">← جلسهٔ دوشنبه ۳۰ آذر</a></p>
+<div class="chips"><span>list</span><span>array</span><span>index</span><span>enumerate</span></div>
+<p class="lead" style="margin:18px 0"><b>پاسخ کوتاه:</b> <code>words = text.split()</code> کلمه‌ها را در یک لیست می‌ریزد؛ <code>words[0]</code> اولی و <code>words[-1]</code> آخری است.</p><a class="btn p" href="#wa1">شروع کنیم</a></section>
+<section class="step rv" id="wa1"><div class="num">۱</div><h2>آرایه در پایتون یعنی چه؟</h2>
+<p class="txt">پایتون نوع «آرایهٔ» جداگانه‌ای در هسته ندارد؛ لیست همان کار را می‌کند و می‌تواند هر نوعی را نگه دارد. اگر آرایهٔ فشردهٔ هم‌نوع (مثلاً فقط عدد صحیح) می‌خواهید، ماژول <code>array</code> هست:</p><div class="glass box cb"><div class="cb-h"><span class="cb-lang">python</span><button type="button" class="cpy" aria-label="کپی کد"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cpy-l">کپی کد</span></button></div><pre>from array import array
+nums = array("i", [10, 20, 30])
+nums.append(40)
+print(nums)
+print(nums[1], len(nums))</pre></div><p class="txt">خروجی:</p><div class="glass box"><pre>array('i', [10, 20, 30, 40])
+20 4</pre></div><div class="glass box tw"><table class="cmp"><thead><tr><th class="c1"></th><th class="c1">list</th><th class="c1">array</th></tr></thead><tbody><tr><th class="r"><b>نوع عضوها</b></th><td>هر چیزی</td><td>یک نوع ثابت (مثلاً <code>"i"</code> برای int)</td></tr><tr><th class="r"><b>نیاز به import</b></th><td>خیر</td><td>بله: <code>from array import array</code></td></tr><tr><th class="r"><b>کاربرد</b></th><td>کار روزمره (۹۹٪ موارد)</td><td>داده‌های عددی فشرده</td></tr></tbody></table></div></section>
+<section class="step rv" id="wa2"><div class="num">۲</div><h2>کلمه‌ها را در لیست نگه دار</h2>
+<p class="txt"><code>split()</code> متن را به لیستی از کلمه‌ها تبدیل می‌کند. شماره‌گذاری از <b>صفر</b> شروع می‌شود و شمارهٔ منفی از آخر می‌شمارد:</p><div class="glass box cb"><div class="cb-h"><span class="cb-lang">python</span><button type="button" class="cpy" aria-label="کپی کد"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cpy-l">کپی کد</span></button></div><pre>words = "to be or not to be".split()
+print(words)
+print(len(words))
+print(words[0], words[-1])
+print(words[1:4])</pre></div><p class="txt">خروجی:</p><div class="glass box"><pre>['to', 'be', 'or', 'not', 'to', 'be']
+6
+to be
+['be', 'or', 'not']</pre></div></section>
+<section class="step rv" id="wa3"><div class="num">۳</div><h2>پیمایش و کار با لیست</h2>
+<p class="txt"><code>for word in words</code> عضوها را می‌دهد؛ <code>enumerate</code> شماره را هم کنارش می‌دهد. با <code>append</code> اضافه، <code>remove</code> حذف و <code>sort</code> مرتب می‌کنیم.</p><div class="glass box cb"><div class="cb-h"><span class="cb-lang">python</span><button type="button" class="cpy" aria-label="کپی کد"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cpy-l">کپی کد</span></button></div><pre>words = ["to", "be", "or"]
+for i, word in enumerate(words):
+    print(i, word)
+words.append("not")
+words.remove("or")
+words.sort()
+print(words)</pre></div><p class="txt">خروجی:</p><div class="glass box"><pre>0 to
+1 be
+2 or
+['be', 'not', 'to']</pre></div></section>
+<section class="step rv" id="wa4"><div class="num">۴</div><h2>کد کامل</h2>
+<div class="glass box cb"><div class="cb-h"><span class="cb-lang">python · words_array.py</span><button type="button" class="cpy" aria-label="کپی کد"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cpy-l">کپی کد</span></button></div><pre>text = input("متن را وارد کنید: ")
+
+words = text.split()
+print("تعداد:", len(words))
+
+for i, word in enumerate(words):
+    print(i, word)
+
+print("اولین:", words[0], "| آخرین:", words[-1])
+words.sort()
+print("مرتب‌شده:", words)</pre></div><p class="txt">نمونهٔ اجرا (ورودی: <code>to be or not</code>):</p><div class="glass box"><pre>متن را وارد کنید: to be or not
+تعداد: 4
+0 to
+1 be
+2 or
+3 not
+اولین: to | آخرین: not
+مرتب‌شده: ['be', 'not', 'or', 'to']</pre></div><p class="tip" style="margin-top:14px">⚠️ اگر متن خالی باشد، <code>words[0]</code> خطای <code>IndexError</code> می‌دهد، چون لیست خالی عضوی ندارد. در ترمینال پایین خودتان امتحان کنید (فقط Enter بزنید).</p></section>
+<section class="step rv" id="wa5"><div class="num">۵</div><h2>ترمینال: خودت اجرا کن</h2>
+<div class="tm" data-pyterm="array" dir="ltr">
+<div class="tm-bar"><span class="tm-ttl">C:\Windows\System32\cmd.exe</span><span class="tm-ctl"><i>&#8212;</i><i>&#9633;</i><i>&#10005;</i></span></div>
+<div class="tm-out"></div>
+<div class="tm-in" dir="auto" hidden><span class="tm-p"></span><span class="tm-t"></span><span class="tm-cur"></span></div>
+<input class="tm-x" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send" aria-label="ورودی ترمینال" readonly>
+</div>
+<div class="chips tm-chips" data-pychips="array"><button type="button" class="tm-chip" data-c="python words_array.py">python words_array.py</button><button type="button" class="tm-chip" data-c="type words_array.py">type words_array.py</button><button type="button" class="tm-chip" data-c="dir">dir</button><button type="button" class="tm-chip" data-c="help">help</button><button type="button" class="tm-chip" data-c="clear">clear</button></div></section>
+<section class="step rv" id="wa6"><div class="num">۶</div><h2>نکته‌ها و تمرین</h2>
+<div class="gl"><div class="glass"><b>🛡️ جلوگیری از IndexError</b><span>قبل از <code>words[0]</code> بنویس <code>if words:</code>.</span></div><div class="glass"><b>🔤 مرتب‌سازی</b><span>مرتب‌سازی رشته‌ها بر اساس کد یونیکد است؛ «To» قبل از «be» می‌آید. برای یکسان‌سازی <code>key=str.lower</code> بده.</span></div><div class="glass"><b>🧪 تمرین ۱</b><span>کلمه‌های تکراری را حذف کن و فقط یکتاها را چاپ کن (<code>set</code>).</span></div><div class="glass"><b>🧪 تمرین ۲</b><span>طولانی‌ترین کلمه را پیدا کن: <code>max(words, key=len)</code>.</span></div></div><p class="src"><span>📚 منابع:</span><a href="https://www.w3schools.com/python/python_arrays.asp" target="_blank" rel="noopener noreferrer">W3Schools · Python Arrays ↗</a><a href="https://docs.python.org/3/library/array.html" target="_blank" rel="noopener noreferrer">Python Docs · array ↗</a><a href="https://docs.python.org/3/tutorial/datastructures.html#more-on-lists" target="_blank" rel="noopener noreferrer">Python Docs · Lists ↗</a></p></section>
+</main><footer>آرایه‌ها · لیست کلمه‌ها</footer></div>
+<div class="view" id="v-w-iter"><main>
+<section class="hero"><h1>۵) iterator<br>فیبوناتچی با iter() و next()</h1>
+<p class="lead">یک <b>iterator</b> جملهٔ بعدی را فقط وقتی می‌خواهید می‌سازد. با <code>iter()</code> آن را می‌گیریم و با <code>next()</code> یکی‌یکی جلو می‌رویم.<br><a href="#day-30azar" style="color:var(--a)">← جلسهٔ دوشنبه ۳۰ آذر</a></p>
+<div class="chips"><span>iter()</span><span>next()</span><span>StopIteration</span><span>class</span></div>
+<p class="lead" style="margin:18px 0"><b>پاسخ کوتاه:</b> یک کلاس با <code>__iter__</code> و <code>__next__</code> بساز که هر بار جملهٔ بعدی فیبوناتچی را بدهد و در آخر <code>StopIteration</code> بیندازد.</p><a class="btn p" href="#wi1">شروع کنیم</a></section>
+<section class="step rv" id="wi1"><div class="num">۱</div><h2>iterable و iterator</h2>
+<p class="txt"><b>iterable</b> چیزی است که می‌شود رویش حلقه زد (لیست، رشته، ...). <code>iter(x)</code> از آن یک <b>iterator</b> می‌سازد و <code>next(it)</code> هر بار عضو بعدی را می‌دهد. وقتی تمام شد، <code>StopIteration</code> پیش می‌آید. خود حلقهٔ <code>for</code> پشت صحنه همین کار را می‌کند.</p><div class="glass box cb"><div class="cb-h"><span class="cb-lang">python</span><button type="button" class="cpy" aria-label="کپی کد"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cpy-l">کپی کد</span></button></div><pre>colors = ["red", "green", "blue"]
+it = iter(colors)
+
+print(next(it))
+print(next(it))
+print(next(it))
+print(next(it))</pre></div><p class="txt">خروجی (بعد از سه عضو، چهارمی خطا می‌دهد):</p><div class="glass box"><pre>red
+green
+blue
+Traceback (most recent call last):
+  File "iter_basics.py", line 7, in &lt;module&gt;
+    print(next(it))
+StopIteration</pre></div></section>
+<section class="step rv" id="wi2"><div class="num">۲</div><h2>ساخت iterator خودمان</h2>
+<p class="txt">کلاس ما سه چیز لازم دارد: <code>__init__</code> برای وضعیت اولیه، <code>__iter__</code> که خود شیء را برمی‌گرداند، و <code>__next__</code> که یک مقدار می‌دهد یا <code>StopIteration</code> می‌اندازد. وضعیت (<code>a</code>, <code>b</code>, <code>count</code>) داخل شیء می‌ماند و به همین دلیل می‌تواند «ادامه بدهد».</p><div class="gl"><div class="glass"><b>🧠 __init__</b><span>حد (limit)، شمارنده و دو جملهٔ اول را ذخیره می‌کند.</span></div><div class="glass"><b>🔁 __iter__</b><span><code>return self</code>؛ یعنی خودم iterator هستم.</span></div><div class="glass"><b>➡️ __next__</b><span>اگر <code>count &gt;= limit</code> شد، <code>raise StopIteration</code>؛ وگرنه جملهٔ فعلی را بده و جلو برو.</span></div></div></section>
+<section class="step rv" id="wi3"><div class="num">۳</div><h2>کد کامل</h2>
+<div class="glass box cb"><div class="cb-h"><span class="cb-lang">python · fib_iter.py</span><button type="button" class="cpy" aria-label="کپی کد"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cpy-l">کپی کد</span></button></div><pre>class FibonacciIterator:
+    def __init__(self, limit):
+        self.limit = limit
+        self.count = 0
+        self.a, self.b = 0, 1
+
+    def __iter__(self):
+        return self
+
+    def __next__(self):
+        if self.count &gt;= self.limit:
+            raise StopIteration
+        value = self.a
+        self.a, self.b = self.b, self.a + self.b
+        self.count += 1
+        return value
+
+
+n = int(input("چند جمله از فیبوناتچی؟ "))
+it = iter(FibonacciIterator(n))
+
+print(next(it, "تمام شد"))
+print(next(it, "تمام شد"))
+for x in it:
+    print(x)
+print(next(it, "تمام شد"))</pre></div><p class="txt">نمونهٔ اجرا (ورودی: <code>5</code>):</p><div class="glass box"><pre>چند جمله از فیبوناتچی؟ 5
+0
+1
+1
+2
+3
+تمام شد</pre></div><p class="tip" style="margin-top:14px">🎁 <code>next(it, "تمام شد")</code> مقدار پیش‌فرض می‌دهد؛ پس به‌جای خطا، آخرش همان متن را می‌گیرید.</p></section>
+<section class="step rv" id="wi4"><div class="num">۴</div><h2>ترمینال: خودت اجرا کن</h2>
+<p class="txt">اول <code>python iter_basics.py</code> را اجرا کنید و خطای <code>StopIteration</code> را ببینید، بعد <code>python fib_iter.py</code>.</p><div class="tm" data-pyterm="iter" dir="ltr">
+<div class="tm-bar"><span class="tm-ttl">C:\Windows\System32\cmd.exe</span><span class="tm-ctl"><i>&#8212;</i><i>&#9633;</i><i>&#10005;</i></span></div>
+<div class="tm-out"></div>
+<div class="tm-in" dir="auto" hidden><span class="tm-p"></span><span class="tm-t"></span><span class="tm-cur"></span></div>
+<input class="tm-x" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send" aria-label="ورودی ترمینال" readonly>
+</div>
+<div class="chips tm-chips" data-pychips="iter"><button type="button" class="tm-chip" data-c="python iter_basics.py">python iter_basics.py</button><button type="button" class="tm-chip" data-c="python fib_iter.py">python fib_iter.py</button><button type="button" class="tm-chip" data-c="type fib_iter.py">type fib_iter.py</button><button type="button" class="tm-chip" data-c="dir">dir</button><button type="button" class="tm-chip" data-c="help">help</button><button type="button" class="tm-chip" data-c="clear">clear</button></div></section>
+<section class="step rv" id="wi5"><div class="num">۵</div><h2>جایگزین: generator</h2>
+<p class="txt">اگر نخواهید کلاس بنویسید، <code>yield</code> همین کار را کوتاه‌تر انجام می‌دهد (تابعی که «یکی‌یکی می‌دهد»):</p><div class="glass box cb"><div class="cb-h"><span class="cb-lang">python</span><button type="button" class="cpy" aria-label="کپی کد"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cpy-l">کپی کد</span></button></div><pre>def fib_gen(limit):
+    a, b = 0, 1
+    for _ in range(limit):
+        yield a
+        a, b = b, a + b
+
+print(list(fib_gen(8)))</pre></div><p class="txt">خروجی:</p><div class="glass box"><pre>[0, 1, 1, 2, 3, 5, 8, 13]</pre></div><div class="gl"><div class="glass"><b>🧪 تمرین ۱</b><span>با <code>iter(FibonacciIterator(10))</code> فقط جمله‌های زوج را چاپ کن.</span></div><div class="glass"><b>🧪 تمرین ۲</b><span>یک iterator بنویس که از ۱ تا n بشمارد.</span></div></div><p class="src"><span>📚 منابع:</span><a href="https://www.w3schools.com/python/python_iterators.asp" target="_blank" rel="noopener noreferrer">W3Schools · Python Iterators ↗</a><a href="https://docs.python.org/3/tutorial/classes.html#iterators" target="_blank" rel="noopener noreferrer">Python Docs · Iterators ↗</a><a href="https://docs.python.org/3/tutorial/classes.html#generators" target="_blank" rel="noopener noreferrer">Python Docs · Generators ↗</a></p></section>
+</main><footer>iterator · iter و next</footer></div>
+<div class="view" id="v-w-mod"><main>
+<section class="hero"><h1>۶) ماژول‌ها<br>word_counter.py و fibonacci.py</h1>
+<p class="lead">هر فایل <code>.py</code> یک ماژول است. کدها را در دو فایل جدا می‌گذاریم و با <code>import</code> در فایل سوم استفاده می‌کنیم.<br><a href="#day-30azar" style="color:var(--a)">← جلسهٔ دوشنبه ۳۰ آذر</a></p>
+<div class="chips"><span>import</span><span>from … import</span><span>module</span><span>.py</span></div>
+<p class="lead" style="margin:18px 0"><b>پاسخ کوتاه:</b> دو فایل <code>word_counter.py</code> و <code>fibonacci.py</code> بساز، بعد بنویس <code>import word_counter</code> و <code>from fibonacci import fibonacci</code>.</p><a class="btn p" href="#wm1">شروع کنیم</a></section>
+<section class="step rv" id="wm1"><div class="num">۱</div><h2>ماژول چیست؟</h2>
+<p class="txt">ماژول یعنی یک فایل پایتون که تابع و کلاس‌هایش را می‌شود در فایل دیگر به کار برد. سه شکل import:</p><div class="glass box tw"><table class="cmp"><thead><tr><th class="c1">شکل</th><th class="c1">استفاده</th></tr></thead><tbody><tr><th class="r"><code>import word_counter</code></th><td><code>word_counter.count_words(...)</code></td></tr><tr><th class="r"><code>from fibonacci import fibonacci</code></th><td><code>fibonacci(8)</code> (بدون پیشوند)</td></tr><tr><th class="r"><code>import fibonacci as fib</code></th><td><code>fib.fibonacci(8)</code> (اسم کوتاه)</td></tr></tbody></table></div><p class="tip" style="margin-top:14px">📌 فایل ماژول باید <b>کنار</b> فایل اصلی (یا در مسیر جست‌وجوی پایتون) باشد؛ وگرنه <code>ModuleNotFoundError</code> می‌گیرید.</p></section>
+<section class="step rv" id="wm2"><div class="num">۲</div><h2>دو ماژول را بسازیم</h2>
+<p class="txt">پوشه‌ای بسازید و این دو فایل را کنار هم در آن بگذارید:</p><div class="glass box"><pre>wordfib_app/
+├── word_counter.py
+├── fibonacci.py
+└── use_modules.py</pre></div><div class="glass box cb"><div class="cb-h"><span class="cb-lang">python · word_counter.py</span><button type="button" class="cpy" aria-label="کپی کد"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cpy-l">کپی کد</span></button></div><pre>def split_words(text):
+    words = []
+    for word in text.lower().split():
+        word = word.strip(".,!?;:\"'()")
+        if word:
+            words.append(word)
+    return words
+
+
+def count_words(text):
+    counts = {}
+    for word in split_words(text):
+        counts[word] = counts.get(word, 0) + 1
+    return counts
+
+
+def most_common(counts, n=3):
+    ranked = sorted(counts.items(), key=lambda item: item[1], reverse=True)
+    return ranked[:n]</pre></div><div class="glass box cb"><div class="cb-h"><span class="cb-lang">python · fibonacci.py</span><button type="button" class="cpy" aria-label="کپی کد"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cpy-l">کپی کد</span></button></div><pre>def fibonacci(n):
+    terms = []
+    a, b = 0, 1
+    for _ in range(n):
+        terms.append(a)
+        a, b = b, a + b
+    return terms
+
+
+class FibonacciIterator:
+    def __init__(self, limit):
+        self.limit = limit
+        self.count = 0
+        self.a, self.b = 0, 1
+
+    def __iter__(self):
+        return self
+
+    def __next__(self):
+        if self.count &gt;= self.limit:
+            raise StopIteration
+        value = self.a
+        self.a, self.b = self.b, self.a + self.b
+        self.count += 1
+        return value</pre></div></section>
+<section class="step rv" id="wm3"><div class="num">۳</div><h2>استفاده از ماژول‌ها</h2>
+<div class="glass box cb"><div class="cb-h"><span class="cb-lang">python · use_modules.py</span><button type="button" class="cpy" aria-label="کپی کد"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cpy-l">کپی کد</span></button></div><pre>import word_counter
+from fibonacci import fibonacci
+
+text = input("متن را وارد کنید: ")
+n = int(input("چند جمله از فیبوناتچی؟ "))
+
+print(word_counter.count_words(text))
+print(fibonacci(n))</pre></div><p class="txt">نمونهٔ اجرا (ورودی‌ها: متن بالا و <code>8</code>):</p><div class="glass box"><pre>متن را وارد کنید: To be or not to be, that is the question.
+چند جمله از فیبوناتچی؟ 8
+{'to': 2, 'be': 2, 'or': 1, 'not': 1, 'that': 1, 'is': 1, 'the': 1, 'question': 1}
+[0, 1, 1, 2, 3, 5, 8, 13]</pre></div></section>
+<section class="step rv" id="wm4"><div class="num">۴</div><h2>ترمینال: خودت اجرا کن</h2>
+<p class="txt">پوشهٔ این ترمینال هر سه فایل را دارد. <code>dir</code> را بزنید، با <code>type word_counter.py</code> کدش را ببینید و <code>python use_modules.py</code> را اجرا کنید.</p><div class="tm" data-pyterm="mod" dir="ltr">
+<div class="tm-bar"><span class="tm-ttl">C:\Windows\System32\cmd.exe</span><span class="tm-ctl"><i>&#8212;</i><i>&#9633;</i><i>&#10005;</i></span></div>
+<div class="tm-out"></div>
+<div class="tm-in" dir="auto" hidden><span class="tm-p"></span><span class="tm-t"></span><span class="tm-cur"></span></div>
+<input class="tm-x" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send" aria-label="ورودی ترمینال" readonly>
+</div>
+<div class="chips tm-chips" data-pychips="mod"><button type="button" class="tm-chip" data-c="dir">dir</button><button type="button" class="tm-chip" data-c="type word_counter.py">type word_counter.py</button><button type="button" class="tm-chip" data-c="python use_modules.py">python use_modules.py</button><button type="button" class="tm-chip" data-c="help">help</button><button type="button" class="tm-chip" data-c="clear">clear</button></div></section>
+<section class="step rv" id="wm5"><div class="num">۵</div><h2>نکته‌ها و تمرین</h2>
+<div class="gl"><div class="glass"><b>🏷️ __name__</b><span>اگر در یک ماژول بنویسید <code>if __name__ == "__main__":</code>، آن بخش فقط وقتی اجرا می‌شود که فایل مستقیم اجرا شود، نه وقتی import شود.</span></div><div class="glass"><b>📁 __pycache__</b><span>پایتون بعد از import یک پوشهٔ <code>__pycache__</code> می‌سازد؛ طبیعی است.</span></div><div class="glass"><b>🧪 تمرین ۱</b><span>یک ماژول سوم به اسم <code>text_tools.py</code> بساز که <code>reverse_words(text)</code> دارد.</span></div><div class="glass"><b>🧪 تمرین ۲</b><span>با <code>import fibonacci as fib</code> نسخهٔ کوتاه‌شده را امتحان کن.</span></div></div><p class="src"><span>📚 منابع:</span><a href="https://www.w3schools.com/python/python_modules.asp" target="_blank" rel="noopener noreferrer">W3Schools · Python Modules ↗</a><a href="https://docs.python.org/3/tutorial/modules.html" target="_blank" rel="noopener noreferrer">Python Docs · Modules ↗</a></p></section>
+</main><footer>ماژول‌ها</footer></div>
+<div class="view" id="v-w-final"><main>
+<section class="hero"><h1>🏁 پروژهٔ نهایی<br>برنامهٔ ماژولار پایتون</h1>
+<p class="lead">شش مبحث را در یک برنامهٔ منو‌دار جمع کرده‌ام: شمارش کلمه‌ها، فیبوناتچی با لیست، و فیبوناتچی با <code>iter()</code> و <code>next()</code>. سه فایل، هر کدام یک مسئولیت.<br><a href="#day-30azar" style="color:var(--a)">← جلسهٔ دوشنبه ۳۰ آذر</a></p>
+<div class="chips"><span>for</span><span>def</span><span>range</span><span>list</span><span>iter / next</span><span>import</span></div>
+<p class="lead" style="margin:18px 0"><b>پاسخ کوتاه:</b> <code>main.py</code> منو را نشان می‌دهد و از <code>word_counter.py</code> و <code>fibonacci.py</code> import می‌کند.</p><a class="btn p" href="#wp1">شروع کنیم</a></section>
+<section class="step rv" id="wp1"><div class="num">۱</div><h2>نقشهٔ پروژه</h2>
+<p class="txt">سه فایل داریم و هر شش مبحث در آن‌ها به کار رفته:</p><div class="glass box"><pre>wordfib_app/
+├── word_counter.py
+├── fibonacci.py
+└── main.py</pre></div><div class="glass box tw"><table class="cmp"><thead><tr><th class="c1">مبحث</th><th class="c1">کجا استفاده شد؟</th></tr></thead><tbody><tr><th class="r">🔁 حلقهٔ for</th><td><code>split_words</code> و <code>count_words</code> در word_counter.py</td></tr><tr><th class="r">🧩 تابع‌ها</th><td>همهٔ کارها تابع‌اند: <code>count_words</code>، <code>fibonacci</code>، <code>show_*</code></td></tr><tr><th class="r">📏 range</th><td><code>for _ in range(n)</code> در <code>fibonacci</code></td></tr><tr><th class="r">🗃️ آرایه (لیست)</th><td>لیست <code>words</code> و <code>terms</code></td></tr><tr><th class="r">🔗 iterator</th><td>کلاس <code>FibonacciIterator</code> با <code>iter()</code> و <code>next()</code></td></tr><tr><th class="r">📦 ماژول</th><td><code>import word_counter</code> و <code>from fibonacci import …</code> در main.py</td></tr></tbody></table></div></section>
+<section class="step rv" id="wp2"><div class="num">۲</div><h2>ماژول word_counter.py</h2>
+<p class="txt">سه تابع: <code>split_words</code> متن را به لیست کلمه‌های تمیز تبدیل می‌کند، <code>count_words</code> می‌شمارد، و <code>most_common</code> پرتکرارها را با <code>sorted</code> و یک <code>lambda</code> رتبه‌بندی می‌کند.</p><div class="glass box cb"><div class="cb-h"><span class="cb-lang">python · word_counter.py</span><button type="button" class="cpy" aria-label="کپی کد"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cpy-l">کپی کد</span></button></div><pre>def split_words(text):
+    words = []
+    for word in text.lower().split():
+        word = word.strip(".,!?;:\"'()")
+        if word:
+            words.append(word)
+    return words
+
+
+def count_words(text):
+    counts = {}
+    for word in split_words(text):
+        counts[word] = counts.get(word, 0) + 1
+    return counts
+
+
+def most_common(counts, n=3):
+    ranked = sorted(counts.items(), key=lambda item: item[1], reverse=True)
+    return ranked[:n]</pre></div></section>
+<section class="step rv" id="wp3"><div class="num">۳</div><h2>ماژول fibonacci.py</h2>
+<p class="txt">تابع <code>fibonacci(n)</code> با <code>range</code> یک لیست می‌سازد و کلاس <code>FibonacciIterator</code> همان دنباله را یکی‌یکی می‌دهد.</p><div class="glass box cb"><div class="cb-h"><span class="cb-lang">python · fibonacci.py</span><button type="button" class="cpy" aria-label="کپی کد"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cpy-l">کپی کد</span></button></div><pre>def fibonacci(n):
+    terms = []
+    a, b = 0, 1
+    for _ in range(n):
+        terms.append(a)
+        a, b = b, a + b
+    return terms
+
+
+class FibonacciIterator:
+    def __init__(self, limit):
+        self.limit = limit
+        self.count = 0
+        self.a, self.b = 0, 1
+
+    def __iter__(self):
+        return self
+
+    def __next__(self):
+        if self.count &gt;= self.limit:
+            raise StopIteration
+        value = self.a
+        self.a, self.b = self.b, self.a + self.b
+        self.count += 1
+        return value</pre></div></section>
+<section class="step rv" id="wp4"><div class="num">۴</div><h2>فایل اصلی main.py</h2>
+<p class="txt"><code>ask_int</code> تا وقتی ورودی عدد صحیح نباشد دوباره می‌پرسد (<code>try / except</code>). سه تابع <code>show_*</code> هر گزینهٔ منو را اجرا می‌کنند و حلقهٔ <code>while True</code> منو را تکرار می‌کند تا کاربر <code>0</code> بزند.</p><div class="glass box cb"><div class="cb-h"><span class="cb-lang">python · main.py</span><button type="button" class="cpy" aria-label="کپی کد"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="3"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cpy-l">کپی کد</span></button></div><pre>import word_counter
+from fibonacci import fibonacci, FibonacciIterator
+
+
+def ask_int(prompt):
+    while True:
+        try:
+            return int(input(prompt))
+        except ValueError:
+            print("لطفاً یک عدد صحیح وارد کنید.")
+
+
+def show_word_stats():
+    text = input("متن را وارد کنید: ")
+    counts = word_counter.count_words(text)
+    if not counts:
+        print("کلمه‌ای پیدا نشد.")
+        return
+    for word, n in counts.items():
+        print(f"{word}: {n}")
+    print("کل کلمه‌ها:", sum(counts.values()), "| یکتا:", len(counts))
+    print("پرتکرارها:", word_counter.most_common(counts))
+
+
+def show_fibonacci():
+    n = ask_int("چند جمله؟ ")
+    print(fibonacci(n))
+
+
+def show_iterator():
+    n = ask_int("چند جمله؟ ")
+    it = iter(FibonacciIterator(n))
+    print("اولی با next():", next(it, "تمام شد"))
+    print("بقیه با حلقه:", *it)
+    print("دوباره next():", next(it, "تمام شد"))
+
+
+while True:
+    print()
+    print("1) شمارش کلمه‌ها  2) فیبوناتچی  3) iter و next  0) خروج")
+    choice = input("انتخاب: ").strip()
+    if choice == "1":
+        show_word_stats()
+    elif choice == "2":
+        show_fibonacci()
+    elif choice == "3":
+        show_iterator()
+    elif choice == "0":
+        print("خدانگهدار!")
+        break
+    else:
+        print("گزینهٔ نامعتبر.")</pre></div></section>
+<section class="step rv" id="wp5"><div class="num">۵</div><h2>ترمینال: برنامه را اجرا کن</h2>
+<p class="txt">بنویسید <code>python main.py</code>. گزینهٔ <code>1</code> یک متن می‌گیرد، <code>2</code> و <code>3</code> تعداد جمله‌ها را می‌پرسند. به‌جای عدد چیز دیگری بنویسید تا <code>ask_int</code> را ببینید.</p><div class="tm" data-pyterm="final" dir="ltr">
+<div class="tm-bar"><span class="tm-ttl">C:\Windows\System32\cmd.exe</span><span class="tm-ctl"><i>&#8212;</i><i>&#9633;</i><i>&#10005;</i></span></div>
+<div class="tm-out"></div>
+<div class="tm-in" dir="auto" hidden><span class="tm-p"></span><span class="tm-t"></span><span class="tm-cur"></span></div>
+<input class="tm-x" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send" aria-label="ورودی ترمینال" readonly>
+</div>
+<div class="chips tm-chips" data-pychips="final"><button type="button" class="tm-chip" data-c="python main.py">python main.py</button><button type="button" class="tm-chip" data-c="dir">dir</button><button type="button" class="tm-chip" data-c="type main.py">type main.py</button><button type="button" class="tm-chip" data-c="type fibonacci.py">type fibonacci.py</button><button type="button" class="tm-chip" data-c="help">help</button><button type="button" class="tm-chip" data-c="clear">clear</button></div></section>
+<section class="step rv" id="wp6"><div class="num">۶</div><h2>دانلود پروژه</h2>
+<p class="txt">هر سه فایل را در یک فایل <b>zip</b> بگیرید، باز کنید و با <code>python main.py</code> اجرا کنید (پایتون ۳ لازم است).</p><div class="pf-dl"><button type="button" class="tm-dl" id="pf-zip" aria-label="دانلود پروژه به شکل zip"><span class="tm-dl-i"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg></span><span class="tm-dl-l">دانلود پروژه</span><small>wordfib_app.zip</small></button></div></section>
+<section class="step rv" id="wp7"><div class="num">۷</div><h2>ایده‌هایی برای توسعه</h2>
+<div class="gl"><div class="glass"><b>📄 خواندن از فایل</b><span>متن را به‌جای <code>input</code> از یک فایل بخوان (<code>open</code>).</span></div><div class="glass"><b>🔤 مرتب‌سازی الفبایی</b><span>خروجی شمارش را بر اساس حروف الفبا هم مرتب کن.</span></div><div class="glass"><b>♻️ generator</b><span><code>FibonacciIterator</code> را با <code>yield</code> بازنویسی کن.</span></div><div class="glass"><b>✅ تست</b><span>برای <code>fibonacci(5)</code> و <code>count_words</code> چند <code>assert</code> بنویس.</span></div></div><p class="src"><span>📚 منابع:</span><a href="https://www.w3schools.com/python/python_for_loops.asp" target="_blank" rel="noopener noreferrer">W3Schools · Python For Loops ↗</a><a href="https://www.w3schools.com/python/python_functions.asp" target="_blank" rel="noopener noreferrer">W3Schools · Functions ↗</a><a href="https://www.w3schools.com/python/python_range.asp" target="_blank" rel="noopener noreferrer">W3Schools · Range ↗</a><a href="https://www.w3schools.com/python/python_arrays.asp" target="_blank" rel="noopener noreferrer">W3Schools · Arrays ↗</a><a href="https://www.w3schools.com/python/python_iterators.asp" target="_blank" rel="noopener noreferrer">W3Schools · Iterators ↗</a><a href="https://www.w3schools.com/python/python_modules.asp" target="_blank" rel="noopener noreferrer">W3Schools · Modules ↗</a></p></section>
+</main><footer>پروژهٔ نهایی · برنامهٔ ماژولار</footer></div>
 <div class="view" id="v-day-23azar"><main>
 <section class="hero"><h1>جلسهٔ اصلی هفته چهارم آذر<br>دوشنبه ۲۳ آذر ۱۴۰۵</h1>
 <p class="lead">سه سؤال این جلسه، هر کدام در یک باکس جدا: آموزش نوشتن قدم‌به‌قدم، کد کامل و دکمهٔ «کپی کد».<br><a href="#week-4azar" style="color:var(--a)">← جلسات هفته چهارم آذر</a></p></section>
@@ -2244,7 +2766,7 @@ q[1].forEach(function(o,oi){var b=document.createElement('button');b.className='
 </script>
 <script>(function(){
 var $=function(i){return document.getElementById(i)};
-var V={'home':'home','today':'py','today-notes':'py','today-binary':'py','today-gcd':'py','today-lcm':'py','today-collections':'py','python-oop':'py','compiled-vs-interpreted':'cc','python-course':'py','student-avg':'py','python-lists':'py','car-parts':'py','day-9azar':'py','week-4azar':'py','day-23azar':'py','fibonacci':'py','factorial':'py','combinations':'py','day-25azar':'py','primes':'py','gui-libs':'py','session-1':'py'};
+var V={'home':'home','today':'py','today-notes':'py','today-binary':'py','today-gcd':'py','today-lcm':'py','today-collections':'py','python-oop':'py','compiled-vs-interpreted':'cc','python-course':'py','student-avg':'py','python-lists':'py','car-parts':'py','day-9azar':'py','week-4azar':'py','day-23azar':'py','fibonacci':'py','factorial':'py','combinations':'py','day-25azar':'py','primes':'py','gui-libs':'py','week-5azar':'py','day-30azar':'py','w-for':'py','w-func':'py','w-range':'py','w-array':'py','w-iter':'py','w-mod':'py','w-final':'py','session-1':'py'};
 function route(){var h=location.hash.slice(1);if(!V[h])h='home';
 Object.keys(V).forEach(function(k){$('v-'+k).classList.toggle('on',k===h)});
 document.body.dataset.page=V[h];$('back').hidden=h==='home';scrollTo({top:0,behavior:'instant'})}
@@ -2336,7 +2858,7 @@ document.querySelectorAll('#v-python-course .rv').forEach(function(){});
 <button class="btn dk" id="dnext" type="button" aria-label="بخش بعدی"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button></nav>
 <script>(function(){
 var $=function(i){return document.getElementById(i)};
-var LES=[['home','🏠','صفحه اصلی','انتخاب درس'],['today','🗓️','جلسه ۲ آذر','جلسه ۲ آذر'],['today-notes','📒','جزوه منابع و مطالب','جلسه ۲ آذر'],['today-binary','🔢','مبنای ۲ یک عدد','سؤال‌های جلسه ۲ آذر'],['today-gcd','➗','ب.م.م دو عدد','سؤال‌های جلسه ۲ آذر'],['today-lcm','✖️','ک.م.م دو عدد','سؤال‌های جلسه ۲ آذر'],['today-collections','🧩','لیست، تاپل، دیکشنری، مجموعه','سؤال‌های جلسه ۲ آذر'],['session-1','1️⃣','جلسه اول','جلسه اول'],['python-course','📘','جزوه جلسه اول','جلسه اول'],['compiled-vs-interpreted','⚙️','مفسری و کامپایلری','جلسه اول'],['python-oop','🐍','آیا پایتون شیءگرا است؟','جلسه اول'],['day-9azar','🗓️','جلسه ۹ آذر','جلسه ۹ آذر'],['python-lists','📋','آموزش لیست و مرتب‌سازی','جلسه ۹ آذر'],['car-parts','🚗','مسئله: قطعات خودرو و sort','جلسه ۹ آذر'],['student-avg','🎓','کارنامه و سه معدل برتر','جلسه ۹ آذر'],['week-4azar','🗓️','جلسات هفته چهارم آذر','هفته چهارم آذر'],['day-23azar','🗓️','جلسهٔ اصلی · ۲۳ آذر','هفته چهارم آذر'],['fibonacci','🌱','فیبوناتچی','هفته چهارم آذر'],['factorial','🔢','بازگشتی و فاکتوریل','هفته چهارم آذر'],['combinations','🎯','همهٔ ترکیب‌ها','هفته چهارم آذر'],['day-25azar','🛠️','جلسهٔ جبرانی · ۲۵ آذر','هفته چهارم آذر'],['primes','🔢','اعداد اول بین دو عدد','هفته چهارم آذر'],['gui-libs','🖼️','کتابخانه‌های GUI','هفته چهارم آذر']];
+var LES=[['home','🏠','صفحه اصلی','انتخاب درس'],['today','🗓️','جلسه ۲ آذر','جلسه ۲ آذر'],['today-notes','📒','جزوه منابع و مطالب','جلسه ۲ آذر'],['today-binary','🔢','مبنای ۲ یک عدد','سؤال‌های جلسه ۲ آذر'],['today-gcd','➗','ب.م.م دو عدد','سؤال‌های جلسه ۲ آذر'],['today-lcm','✖️','ک.م.م دو عدد','سؤال‌های جلسه ۲ آذر'],['today-collections','🧩','لیست، تاپل، دیکشنری، مجموعه','سؤال‌های جلسه ۲ آذر'],['session-1','1️⃣','جلسه اول','جلسه اول'],['python-course','📘','جزوه جلسه اول','جلسه اول'],['compiled-vs-interpreted','⚙️','مفسری و کامپایلری','جلسه اول'],['python-oop','🐍','آیا پایتون شیءگرا است؟','جلسه اول'],['day-9azar','🗓️','جلسه ۹ آذر','جلسه ۹ آذر'],['python-lists','📋','آموزش لیست و مرتب‌سازی','جلسه ۹ آذر'],['car-parts','🚗','مسئله: قطعات خودرو و sort','جلسه ۹ آذر'],['student-avg','🎓','کارنامه و سه معدل برتر','جلسه ۹ آذر'],['week-4azar','🗓️','جلسات هفته چهارم آذر','هفته چهارم آذر'],['day-23azar','🗓️','جلسهٔ اصلی · ۲۳ آذر','هفته چهارم آذر'],['fibonacci','🌱','فیبوناتچی','هفته چهارم آذر'],['factorial','🔢','بازگشتی و فاکتوریل','هفته چهارم آذر'],['combinations','🎯','همهٔ ترکیب‌ها','هفته چهارم آذر'],['day-25azar','🛠️','جلسهٔ جبرانی · ۲۵ آذر','هفته چهارم آذر'],['primes','🔢','اعداد اول بین دو عدد','هفته چهارم آذر'],['gui-libs','🖼️','کتابخانه‌های GUI','هفته چهارم آذر'],['week-5azar','🗓️','جلسات هفته پنجم آذر','هفته پنجم آذر'],['day-30azar','🗓️','جلسهٔ اصلی · ۳۰ آذر','هفته پنجم آذر'],['w-for','🔁','حلقهٔ for','هفته پنجم آذر'],['w-func','🧩','تابع‌ها','هفته پنجم آذر'],['w-range','📏','range()','هفته پنجم آذر'],['w-array','🗃️','آرایه‌ها','هفته پنجم آذر'],['w-iter','🔗','iterator','هفته پنجم آذر'],['w-mod','📦','ماژول‌ها','هفته پنجم آذر'],['w-final','🏁','پروژهٔ نهایی','هفته پنجم آذر']];
 var secs=[],ci=0,page='home';
 var fa=function(n){return Number(n).toLocaleString('fa-IR')};
 function pg(){var h=location.hash.slice(1);return LES.some(function(l){return l[0]===h})?h:'home'}
@@ -3995,6 +4517,178 @@ if($('gu-rank'))$('gu-rank').querySelectorAll('.gu-row').forEach(function(r){
 });
 show('tk');
 window.GUIDEMO={show:show,D:D};
+})();
+</script>
+<script>(function(){
+var SRC={"word_counter.py": "def split_words(text):\n    words = []\n    for word in text.lower().split():\n        word = word.strip(\".,!?;:\\\"'()\")\n        if word:\n            words.append(word)\n    return words\n\n\ndef count_words(text):\n    counts = {}\n    for word in split_words(text):\n        counts[word] = counts.get(word, 0) + 1\n    return counts\n\n\ndef most_common(counts, n=3):\n    ranked = sorted(counts.items(), key=lambda item: item[1], reverse=True)\n    return ranked[:n]\n", "fibonacci.py": "def fibonacci(n):\n    terms = []\n    a, b = 0, 1\n    for _ in range(n):\n        terms.append(a)\n        a, b = b, a + b\n    return terms\n\n\nclass FibonacciIterator:\n    def __init__(self, limit):\n        self.limit = limit\n        self.count = 0\n        self.a, self.b = 0, 1\n\n    def __iter__(self):\n        return self\n\n    def __next__(self):\n        if self.count >= self.limit:\n            raise StopIteration\n        value = self.a\n        self.a, self.b = self.b, self.a + self.b\n        self.count += 1\n        return value\n", "main.py": "import word_counter\nfrom fibonacci import fibonacci, FibonacciIterator\n\n\ndef ask_int(prompt):\n    while True:\n        try:\n            return int(input(prompt))\n        except ValueError:\n            print(\"لطفاً یک عدد صحیح وارد کنید.\")\n\n\ndef show_word_stats():\n    text = input(\"متن را وارد کنید: \")\n    counts = word_counter.count_words(text)\n    if not counts:\n        print(\"کلمه‌ای پیدا نشد.\")\n        return\n    for word, n in counts.items():\n        print(f\"{word}: {n}\")\n    print(\"کل کلمه‌ها:\", sum(counts.values()), \"| یکتا:\", len(counts))\n    print(\"پرتکرارها:\", word_counter.most_common(counts))\n\n\ndef show_fibonacci():\n    n = ask_int(\"چند جمله؟ \")\n    print(fibonacci(n))\n\n\ndef show_iterator():\n    n = ask_int(\"چند جمله؟ \")\n    it = iter(FibonacciIterator(n))\n    print(\"اولی با next():\", next(it, \"تمام شد\"))\n    print(\"بقیه با حلقه:\", *it)\n    print(\"دوباره next():\", next(it, \"تمام شد\"))\n\n\nwhile True:\n    print()\n    print(\"1) شمارش کلمه‌ها  2) فیبوناتچی  3) iter و next  0) خروج\")\n    choice = input(\"انتخاب: \").strip()\n    if choice == \"1\":\n        show_word_stats()\n    elif choice == \"2\":\n        show_fibonacci()\n    elif choice == \"3\":\n        show_iterator()\n    elif choice == \"0\":\n        print(\"خدانگهدار!\")\n        break\n    else:\n        print(\"گزینهٔ نامعتبر.\")\n", "count_words_for.py": "text = input(\"متن را وارد کنید: \")\n\ncounts = {}\nfor word in text.lower().split():\n    word = word.strip(\".,!?;:\")\n    if word == \"\":\n        continue\n    counts[word] = counts.get(word, 0) + 1\n\nfor word, n in counts.items():\n    print(word, \"->\", n)\n", "refactored.py": "def count_words(text):\n    counts = {}\n    for word in text.lower().split():\n        word = word.strip(\".,!?;:\")\n        if word:\n            counts[word] = counts.get(word, 0) + 1\n    return counts\n\n\ndef fibonacci(n):\n    terms = []\n    a, b = 0, 1\n    for _ in range(n):\n        terms.append(a)\n        a, b = b, a + b\n    return terms\n\n\ntext = input(\"متن را وارد کنید: \")\nn = int(input(\"چند جمله از فیبوناتچی؟ \"))\n\nprint(count_words(text))\nprint(fibonacci(n))\n", "range_fib.py": "n = int(input(\"چند جمله از فیبوناتچی؟ \"))\n\na, b = 0, 1\nfor i in range(n):\n    print(f\"جملهٔ {i + 1}: {a}\")\n    a, b = b, a + b\n", "words_array.py": "text = input(\"متن را وارد کنید: \")\n\nwords = text.split()\nprint(\"تعداد:\", len(words))\n\nfor i, word in enumerate(words):\n    print(i, word)\n\nprint(\"اولین:\", words[0], \"| آخرین:\", words[-1])\nwords.sort()\nprint(\"مرتب‌شده:\", words)\n", "fib_iter.py": "class FibonacciIterator:\n    def __init__(self, limit):\n        self.limit = limit\n        self.count = 0\n        self.a, self.b = 0, 1\n\n    def __iter__(self):\n        return self\n\n    def __next__(self):\n        if self.count >= self.limit:\n            raise StopIteration\n        value = self.a\n        self.a, self.b = self.b, self.a + self.b\n        self.count += 1\n        return value\n\n\nn = int(input(\"چند جمله از فیبوناتچی؟ \"))\nit = iter(FibonacciIterator(n))\n\nprint(next(it, \"تمام شد\"))\nprint(next(it, \"تمام شد\"))\nfor x in it:\n    print(x)\nprint(next(it, \"تمام شد\"))\n", "iter_basics.py": "colors = [\"red\", \"green\", \"blue\"]\nit = iter(colors)\n\nprint(next(it))\nprint(next(it))\nprint(next(it))\nprint(next(it))\n", "use_modules.py": "import word_counter\nfrom fibonacci import fibonacci\n\ntext = input(\"متن را وارد کنید: \")\nn = int(input(\"چند جمله از فیبوناتچی؟ \"))\n\nprint(word_counter.count_words(text))\nprint(fibonacci(n))\n"};
+var CFG={
+ for:{shell:'C:\\week5\\for>',files:['count_words_for.py'],run:{'count_words_for.py':'for'}},
+ func:{shell:'C:\\week5\\functions>',files:['refactored.py'],run:{'refactored.py':'func'}},
+ range:{shell:'C:\\week5\\range>',files:['range_fib.py'],run:{'range_fib.py':'range'},range:true},
+ array:{shell:'C:\\week5\\arrays>',files:['words_array.py'],run:{'words_array.py':'array'}},
+ iter:{shell:'C:\\week5\\iterators>',files:['iter_basics.py','fib_iter.py'],run:{'iter_basics.py':'iterbasics','fib_iter.py':'fibiter'}},
+ mod:{shell:'C:\\week5\\modules>',files:['word_counter.py','fibonacci.py','use_modules.py'],run:{'use_modules.py':'mod'}},
+ final:{shell:'C:\\week5\\wordfib_app>',files:['word_counter.py','fibonacci.py','main.py'],run:{'main.py':'main'}}
+};
+var P1='.,!?;:',P2='.,!?;:"\'()';
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+function sleep(ms){return new Promise(function(r){setTimeout(r,ms)})}
+function digits(s){return s.replace(/[\u06F0-\u06F9]/g,function(c){return String(c.charCodeAt(0)-0x06F0)}).replace(/[\u0660-\u0669]/g,function(c){return String(c.charCodeAt(0)-0x0660)})}
+function pySplit(s){return s.split(/\s+/).filter(Boolean)}
+function stripw(w,ch){var a=0,b=w.length;while(a<b&&ch.indexOf(w.charAt(a))>-1)a++;while(b>a&&ch.indexOf(w.charAt(b-1))>-1)b--;return w.slice(a,b)}
+function countMap(text,ch){var m=new Map(),ws=pySplit(text.toLowerCase());for(var i=0;i<ws.length;i++){var w=stripw(ws[i],ch);if(!w)continue;m.set(w,(m.get(w)||0)+1)}return m}
+function rs(s){var q=(s.indexOf("'")>-1&&s.indexOf('"')===-1)?'"':"'";var e=s.replace(/\\/g,'\\\\');if(q==="'")e=e.replace(/'/g,"\\'");e=e.replace(/\n/g,'\\n').replace(/\t/g,'\\t');return q+e+q}
+function rdict(m){return '{'+Array.from(m).map(function(p){return rs(p[0])+': '+p[1]}).join(', ')+'}'}
+function rlist(a){return '['+a.map(function(x){return typeof x==='string'?rs(x):String(x)}).join(', ')+']'}
+function rtup(a){return '['+a.map(function(p){return '('+rs(p[0])+', '+p[1]+')'}).join(', ')+']'}
+function pyInt(raw){var v=digits(raw.trim());if(!/^[+-]?\d+(_\d+)*$/.test(v))return null;return BigInt(v.replace(/_/g,''))}
+function fibList(n){var a=0n,b=1n,t=[];for(var i=0n;i<n;i++){t.push(a);var c=a+b;a=b;b=c}return t}
+function FibIt(limit){this.limit=limit;this.count=0n;this.a=0n;this.b=1n}
+FibIt.prototype.next=function(){if(this.count>=this.limit)return null;var v=this.a,c=this.a+this.b;this.a=this.b;this.b=c;this.count++;return v};
+function lineOf(file,needle){var ls=SRC[file].split('\n');for(var i=0;i<ls.length;i++)if(ls[i].indexOf(needle)>-1)return i+1;return 1}
+var CAP=5000n;
+var PROG={
+ for:async function(io){var t=await io.ask('متن را وارد کنید: ');var m=countMap(t,P1);for(var e of m)await io.print(e[0]+' -> '+e[1])},
+ func:async function(io){var f='refactored.py',t=await io.ask('متن را وارد کنید: ');var n=await io.askInt('چند جمله از فیبوناتچی؟ ',f,'n = int(input(');if(n>CAP)return io.print('ترمینال آموزشی: حداکثر ۵۰۰۰ جمله','tm-err');await io.print(rdict(countMap(t,P1)));await io.print(rlist(fibList(n)))},
+ range:async function(io){var f='range_fib.py',n=await io.askInt('چند جمله از فیبوناتچی؟ ',f,'n = int(input(');if(n>CAP)return io.print('ترمینال آموزشی: حداکثر ۵۰۰۰ جمله','tm-err');var a=0n,b=1n;for(var i=0n;i<n;i++){await io.print('جملهٔ '+(i+1n)+': '+a,'',true);var c=a+b;a=b;b=c}},
+ array:async function(io){var f='words_array.py',t=await io.ask('متن را وارد کنید: ');var w=pySplit(t);await io.print('تعداد: '+w.length);for(var i=0;i<w.length;i++)await io.print(i+' '+w[i]);
+   if(!w.length){await io.tb(f,lineOf(f,'words[0]'),'IndexError: list index out of range');throw 'exit'}
+   await io.print('اولین: '+w[0]+' | آخرین: '+w[w.length-1]);var s=w.slice().sort();await io.print('مرتب‌شده: '+rlist(s))},
+ iterbasics:async function(io){var f='iter_basics.py';['red','green','blue'].forEach(function(x){});for(var x of ['red','green','blue'])await io.print(x);await io.tb(f,lineOf(f,'print(next(it))')+3,'StopIteration');throw 'exit'},
+ fibiter:async function(io){var f='fib_iter.py',n=await io.askInt('چند جمله از فیبوناتچی؟ ',f,'n = int(input(');if(n>CAP)return io.print('ترمینال آموزشی: حداکثر ۵۰۰۰ جمله','tm-err');var it=new FibIt(n),v;
+   for(var k=0;k<2;k++){v=it.next();await io.print(v===null?'تمام شد':String(v))}
+   while((v=it.next())!==null)await io.print(String(v),'',true);
+   v=it.next();await io.print(v===null?'تمام شد':String(v))},
+ mod:async function(io){var f='use_modules.py',t=await io.ask('متن را وارد کنید: ');var n=await io.askInt('چند جمله از فیبوناتچی؟ ',f,'n = int(input(');if(n>CAP)return io.print('ترمینال آموزشی: حداکثر ۵۰۰۰ جمله','tm-err');await io.print(rdict(countMap(t,P2)));await io.print(rlist(fibList(n)))},
+ main:async function(io){
+   async function askInt2(p){for(;;){var r=await io.ask(p),v=pyInt(r);if(v!==null)return v;await io.print('لطفاً یک عدد صحیح وارد کنید.')}}
+   for(;;){
+     await io.print('');await io.print('1) شمارش کلمه‌ها  2) فیبوناتچی  3) iter و next  0) خروج');
+     var c=(await io.ask('انتخاب: ')).trim();
+     if(c==='1'){var t=await io.ask('متن را وارد کنید: '),m=countMap(t,P2);
+       if(!m.size){await io.print('کلمه‌ای پیدا نشد.');continue}
+       var tot=0,e;for(e of m){await io.print(e[0]+': '+e[1]);tot+=e[1]}
+       await io.print('کل کلمه‌ها: '+tot+' | یکتا: '+m.size);
+       var rk=Array.from(m).map(function(p,i){return[p,i]}).sort(function(a,b){return b[0][1]-a[0][1]||a[1]-b[1]}).map(function(x){return x[0]}).slice(0,3);
+       await io.print('پرتکرارها: '+rtup(rk))}
+     else if(c==='2'){var n=await askInt2('چند جمله؟ ');if(n>CAP){await io.print('ترمینال آموزشی: حداکثر ۵۰۰۰ جمله','tm-err');continue}await io.print(rlist(fibList(n)))}
+     else if(c==='3'){var n2=await askInt2('چند جمله؟ ');if(n2>CAP){await io.print('ترمینال آموزشی: حداکثر ۵۰۰۰ جمله','tm-err');continue}
+       var it=new FibIt(n2),v=it.next();await io.print('اولی با next(): '+(v===null?'تمام شد':v));
+       var rest=[];while((v=it.next())!==null)rest.push(String(v));await io.print(('بقیه با حلقه: '+rest.join(' ')).replace(/ $/,''));
+       v=it.next();await io.print('دوباره next(): '+(v===null?'تمام شد':v))}
+     else if(c==='0'){await io.print('خدانگهدار!');return}
+     else await io.print('گزینهٔ نامعتبر.');
+   }}
+};
+/* ---------- zip (store) ---------- */
+function crc32(b){var t=crc32.t;if(!t){t=crc32.t=[];for(var n=0;n<256;n++){var c=n;for(var k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0}}var r=0xFFFFFFFF;for(var i=0;i<b.length;i++)r=(r>>>8)^t[(r^b[i])&255];return (r^0xFFFFFFFF)>>>0}
+function makeZip(files){
+  var enc=new TextEncoder(),parts=[],cen=[],off=0;
+  files.forEach(function(f){
+    var nm=enc.encode(f.name),d=f.data,crc=crc32(d),h=new DataView(new ArrayBuffer(30));
+    h.setUint32(0,0x04034b50,true);h.setUint16(4,20,true);h.setUint16(6,0x0800,true);h.setUint16(8,0,true);h.setUint16(10,0,true);h.setUint16(12,0x21,true);h.setUint32(14,crc,true);h.setUint32(18,d.length,true);h.setUint32(22,d.length,true);h.setUint16(26,nm.length,true);h.setUint16(28,0,true);
+    parts.push(new Uint8Array(h.buffer),nm,d);
+    var c=new DataView(new ArrayBuffer(46));
+    c.setUint32(0,0x02014b50,true);c.setUint16(4,20,true);c.setUint16(6,20,true);c.setUint16(8,0x0800,true);c.setUint16(10,0,true);c.setUint16(12,0,true);c.setUint16(14,0x21,true);c.setUint32(16,crc,true);c.setUint32(20,d.length,true);c.setUint32(24,d.length,true);c.setUint16(28,nm.length,true);c.setUint32(42,off,true);
+    cen.push(new Uint8Array(c.buffer),nm);off+=30+nm.length+d.length;
+  });
+  var csz=0;cen.forEach(function(x){csz+=x.length});
+  var e=new DataView(new ArrayBuffer(22));e.setUint32(0,0x06054b50,true);e.setUint16(8,files.length,true);e.setUint16(10,files.length,true);e.setUint32(12,csz,true);e.setUint32(16,off,true);
+  return new Blob(parts.concat(cen,[new Uint8Array(e.buffer)]),{type:'application/zip'});
+}
+var zb=document.getElementById('pf-zip');
+if(zb)zb.addEventListener('click',function(){
+  var enc=new TextEncoder(),names=['word_counter.py','fibonacci.py','main.py'];
+  var blob=makeZip(names.map(function(n){return{name:'wordfib_app/'+n,data:enc.encode(SRC[n])}}));
+  var url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='wordfib_app.zip';a.style.display='none';document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(url);a.remove()},2000);
+  if(window.TypeSfx&&TypeSfx.play)TypeSfx.play('ok',1);
+});
+/* ---------- terminal engine ---------- */
+function create(root,chips,id){
+  var cfg=CFG[id];if(!cfg)return;
+  var out=root.querySelector('.tm-out'),row=root.querySelector('.tm-in'),pr=root.querySelector('.tm-p'),tx=root.querySelector('.tm-t'),inp=root.querySelector('.tm-x');
+  var hist=[],hi=0,pend=null,busy=true,intr=false,running=false;
+  function down(){out.scrollTop=out.scrollHeight}
+  function snd(i){if(i%3===0&&window.TypeSfx&&TypeSfx.play)TypeSfx.play('tick',1.5+Math.random()*.3,true)}
+  function line(cls){var d=document.createElement('div');d.className='tm-l'+(cls?' '+cls:'');d.dir='auto';out.appendChild(d);return d}
+  async function print(text,cls,fast){
+    var d=line(cls);
+    if(!text){d.textContent='\u00a0';down();return d}
+    if(reduce||fast||text.length>140){d.textContent=text;down();return d}
+    var sp=text.length>46?4:9;
+    for(var i=0;i<text.length;i++){d.textContent+=text.charAt(i);snd(i);if(i%2===0||text.length<30)await sleep(sp);down()}
+    down();return d;
+  }
+  function mirror(){tx.textContent=inp.value;var n=inp.value.length;try{inp.setSelectionRange(n,n)}catch(e){}}
+  async function typePrompt(label,kind,instant){
+    busy=true;inp.readOnly=true;inp.value='';tx.textContent='';pr.textContent='';pr.className='tm-p'+(kind==='sh'?' tm-sh':'');row.hidden=false;
+    if(instant||reduce)pr.textContent=label;else for(var i=0;i<label.length;i++){pr.textContent+=label.charAt(i);snd(i);await sleep(8)}
+    busy=false;inp.readOnly=false;down();
+    if(document.activeElement!==inp&&root.dataset.f==='1')inp.focus({preventScroll:true});
+  }
+  function ask(label,kind,instant){return new Promise(function(res,rej){pend={res:res,rej:rej,kind:kind};typePrompt(label,kind,instant)})}
+  function echo(extra){var d=line('');var p=document.createElement('span');p.className=pr.className;p.textContent=pr.textContent;d.appendChild(p);d.appendChild(document.createTextNode(inp.value+(extra||'')));down()}
+  function submit(){if(busy||!pend)return;var v=inp.value,p=pend;pend=null;busy=true;echo();row.hidden=true;inp.value='';tx.textContent='';p.res(v)}
+  function interrupt(){if(pend){var p=pend;pend=null;busy=true;echo('^C');row.hidden=true;inp.value='';tx.textContent='';p.rej('int')}else if(running)intr=true}
+  inp.addEventListener('input',mirror);
+  inp.addEventListener('keydown',function(e){
+    var k=e.key;
+    if(k==='Enter'){e.preventDefault();submit();return}
+    if((e.ctrlKey||e.metaKey)&&(k==='c'||k==='C')){var sel=window.getSelection&&String(getSelection());if(!sel){e.preventDefault();interrupt()}return}
+    if(k==='ArrowUp'||k==='ArrowDown'){e.preventDefault();if(busy||!pend||pend.kind!=='sh')return;
+      if(k==='ArrowUp'){if(hi>0){hi--;inp.value=hist[hi];mirror()}}else{if(hi<hist.length-1){hi++;inp.value=hist[hi]}else{hi=hist.length;inp.value=''}mirror()}return}
+    if(k==='ArrowLeft'||k==='ArrowRight'||k==='Home'||k==='End')e.preventDefault();
+  });
+  root.addEventListener('focusin',function(){root.dataset.f='1'});
+  root.addEventListener('click',function(){inp.focus({preventScroll:true})});
+  document.addEventListener('pointerdown',function(e){if(!root.contains(e.target)&&!(chips&&chips.contains(e.target)))root.dataset.f=''},true);
+  var io={print:print,ask:function(l){return ask(l,'q')},
+    tb:async function(file,ln,exc){var code=(SRC[file].split('\n')[ln-1]||'').trim();await print('Traceback (most recent call last):','tm-err',true);await print('  File "'+file+'", line '+ln+', in <module>','tm-err',true);await print('    '+code,'tm-err',true);await print(exc,'tm-err',true)},
+    askInt:async function(label,file,needle){var raw=await ask(label,'q'),v=pyInt(raw);if(v===null){await io.tb(file,lineOf(file,needle),'ValueError: invalid literal for int() with base 10: '+rs(raw));throw 'exit'}return v}};
+  async function runProg(file){
+    running=true;intr=false;
+    try{await PROG[cfg.run[file]](io);await print('');await print('Process finished with exit code 0','tm-dim')}
+    catch(e){if(e==='int'){await print('Traceback (most recent call last):','tm-err');await print('KeyboardInterrupt','tm-err')}else if(e==='exit'){await print('');await print('Process finished with exit code 1','tm-dim')}else throw e}
+    running=false;
+  }
+  function size(n){return new TextEncoder().encode(SRC[n]).length}
+  async function exec(c){
+    var t=c.trim(),l=t.toLowerCase();if(!t)return;
+    if(hist[hist.length-1]!==t)hist.push(t);hi=hist.length;
+    if(l==='help'||l==='?'){
+      await print('دستورهای موجود:');
+      var H=[];Object.keys(cfg.run).forEach(function(f){H.push(['python '+f,'اجرای برنامه'])});
+      H.push(['type FILE','نمایش کد یک فایل (مثلاً type '+cfg.files[0]+')']);if(cfg.range)H.push(['range a [b [c]]','مثل list(range(...))']);
+      H.push(['dir','فهرست فایل‌ها'],['clear | cls','پاک کردن صفحه'],['help','همین راهنما'],['↑  ↓','تاریخچهٔ دستورها'],['Ctrl+C','توقف برنامه']);
+      for(var i=0;i<H.length;i++){var r=document.createElement('div');r.className='tm-row t2';H[i].forEach(function(x,k){var s=document.createElement('span');s.dir='auto';s.textContent=x;if(k===0)s.className='tm-key';r.appendChild(s)});out.appendChild(r);down();snd(0);if(!reduce)await sleep(60)}
+      return}
+    if(l==='clear'||l==='cls'){out.innerHTML='';return}
+    if(l==='dir'||l==='ls'){await print(' Directory of '+cfg.shell.replace(/>$/,''),'tm-dim');await print('');cfg.files.forEach(function(n){var d=line('');d.textContent='2026-12-21  09:00  '+String(size(n)).padStart(6,' ')+'  '+n});await print('               '+cfg.files.length+' File(s)','tm-dim');return}
+    var m=t.match(/^(?:python|py)\s+(\S+)$/i);
+    if(m){var f=m[1];if(cfg.run[f]){await runProg(f)}else if(cfg.files.indexOf(f)>-1){await print('این فایل مستقل اجرا نمی‌شود؛ فقط import می‌شود. «'+Object.keys(cfg.run)[0]+'» را اجرا کنید.','tm-dim')}else await print("python: can't open file '"+f+"': [Errno 2] No such file or directory",'tm-err');return}
+    if(/^(python|py)$/i.test(t)){await print('برای اجرا بنویسید: python '+Object.keys(cfg.run)[0],'tm-err');return}
+    m=t.match(/^type\s+(\S+)$/i);
+    if(m){if(cfg.files.indexOf(m[1])<0){await print('The system cannot find the file specified.','tm-err');return}SRC[m[1]].replace(/\n$/,'').split('\n').forEach(function(x){var d=line('tm-code');d.textContent=x||'\u00a0'});down();return}
+    if(cfg.range&&/^range\b/i.test(t)){
+      var a=t.split(/\s+/).slice(1).map(function(x){return pyInt(x)});
+      if(a.length<1||a.length>3||a.some(function(x){return x===null})){await print('استفاده: range 5  |  range 2 10 3  |  range 10 0 -3','tm-err');return}
+      var st=a.length===1?0n:a[0],sp=a.length===3?a[2]:1n,en=a.length===1?a[0]:a[1];
+      if(sp===0n){await print('ValueError: range() arg 3 must not be zero','tm-err');return}
+      var r2=[];for(var x=st;sp>0n?x<en:x>en;x+=sp){r2.push(String(x));if(r2.length>400)break}
+      await print(r2.length>400?'[... بیش از ۴۰۰ عضو؛ بازهٔ کوچک‌تری بدهید]':'['+r2.join(', ')+']');return}
+    if(l==='exit'){await print('این ترمینال آموزشی بسته نمی‌شود. برای تمیز کردن صفحه clear بزنید.','tm-dim');return}
+    await print("'"+t.split(/\s+/)[0]+"' is not recognized as an internal or external command,",'tm-err');await print('operable program or batch file.','tm-err');
+  }
+  async function shell(){for(;;){var c;try{c=await ask(cfg.shell,'sh',true)}catch(e){continue}try{await exec(c)}catch(e){if(e!=='int'&&e!=='exit')await print(String(e),'tm-err')}}}
+  if(chips)chips.addEventListener('click',function(e){var b=e.target.closest('.tm-chip');if(!b||busy||!pend||pend.kind!=='sh')return;root.dataset.f='1';inp.value=b.dataset.c;mirror();submit();inp.focus({preventScroll:true})});
+  (async function(){
+    await print('Class Terminal [Version 1.0]','tm-dim',true);await print('Mohajer University \u00B7 Python class','tm-dim',true);await print('');
+    await print('برای شروع بنویسید: help   |   python '+Object.keys(cfg.run)[0],'tm-ok',true);await print('');shell();
+  })();
+}
+document.querySelectorAll('[data-pyterm]').forEach(function(r){var id=r.dataset.pyterm;create(r,document.querySelector('[data-pychips="'+id+'"]'),id)});
+window.PYT30={src:SRC};
 })();
 </script>
 </body>
